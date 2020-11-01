@@ -30,7 +30,12 @@ The following entries are also available to configure through the `homebridge-co
 <td><code>debugReqRes</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>If set to <code>true</code> then HTTP messages will be added to the log. Not recommended for long-term use</td>
+<td>If set to <code>true</code> then HTTP messages will be added to the log. Not recommended for long-term use.</td>
+</tr>
+<td><code>disablePlugin</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If set to <code>true</code> the plugin will remove all Govee accessories from Homebridge and not load the plugin on Homebridge restart.</td>
 </tr>
 <tr>
 <td><code>refreshTime</code></td>
