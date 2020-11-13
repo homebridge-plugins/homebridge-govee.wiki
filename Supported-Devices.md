@@ -1,0 +1,20 @@
+⚠️ Your devices will need have a stable connection to your Wi-Fi as this plugin uses the internet to control your devices. This plugin does **not** use a Bluetooth connection to control your devices.
+
+⚠️ There are some light modes in which the plugin is unable to determine the current state and/or control your device. If you experience any issues then please enable "Debug Logging" from the plugin settings and useful information will be added to the Homebridge logs.
+
+That said, in most situations this plugin allows you to control:
+
+* On/Off state
+* Brightness
+* Colour
+
+For the following Govee models:
+
+* `H50**`
+  * `H5081`
+* `H60**`
+  * `H6002`, `H6003`, `H6083`, `H6085`, `H6086`, `H6089` 
+* `H61**`
+  * `H6104`, `H6109`, `H6110`, `H6117`, `H6135`, `H6137`, `H6141`, `H6142`, `H6148`, `H6159`, `H6160`, `H6163`, `H6182`, `H6188`, `H6195`, `H6196`
+* `H70**`
+  * `H7005`, `H7014`, `H7021`, `H7022` 
