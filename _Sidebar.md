@@ -9,4 +9,5 @@
 
 **About**
 * [About Me](https://github.com/sponsors/bwp91)
+* [Changelog](https://github.com/bwp91/homebridge-govee/releases)
 * [Support Request](https://github.com/bwp91/homebridge-deebot/issues/new/choose)
