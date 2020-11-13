@@ -9,6 +9,12 @@ Add the following to your Homebridge configuration file in the appropriate place
 ```
 > Please note the `"platform" : "Govee",` line **must not** be changed.
 
+### Obtaining Your API Key
+You will need to retrieve an API key which you can obtain through the Govee mobile app.
+* Go to your account tab → "About us" → "Apply for API key"
+* Fill out your name and your reason - I'm sure "Control through Homebridge" would be sufficient
+* You'll receive your API key to your Govee registered email address normally within minutes
+
 ### Additional Configuration
 All of these settings are optional - just pick and choose the ones you require.
 
