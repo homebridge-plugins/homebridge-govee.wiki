@@ -15,8 +15,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 * Fill out your name and your reason - I'm sure "Control through Homebridge" would be sufficient
 * You'll receive your API key to your Govee registered email address normally within minutes
 
-### Additional Configuration
-All of these settings are optional - just pick and choose the ones you want.
+### Optional Configuration
 <table>
 <thead>
 <th>Entry</th>
