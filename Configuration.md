@@ -2,9 +2,9 @@
 Add the following to your Homebridge configuration file in the appropriate place. These following are the basic required fields.
 ```json
 {
-   "platform": "Govee",
    "name": "Govee",
-   "apiKey": "your-govee-api-key"
+   "apiKey": "your-govee-api-key",
+   "platform": "Govee"
 }
 ```
 > Please note the `"platform": "Govee",` line **must not** be changed.
