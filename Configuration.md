@@ -7,7 +7,7 @@ Add the following to your Homebridge configuration file in the appropriate place
    "platform": "Govee"
 }
 ```
-> Please note the `"platform": "Govee",` line **must not** be changed.
+> Please note the `"platform": "Govee"` line **must not** be changed.
 
 ### Obtaining Your API Key
 You will need to retrieve an API key which you can obtain through the Govee mobile app.
