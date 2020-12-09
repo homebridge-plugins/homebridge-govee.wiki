@@ -1,5 +1,5 @@
-### Required Configuration
-Add the following to your Homebridge configuration file in the appropriate place. These following are the basic required fields.
+### Required Settings
+Add the following to your configuration file in the appropriate place. These following are the basic required fields.
 ```json
 {
    "name": "Govee",
@@ -15,7 +15,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 * Fill out your name and your reason - I'm sure "Control through Homebridge" would be sufficient
 * You'll receive your API key to your Govee registered email address normally within minutes
 
-### Optional Configuration
+### Optional Settings
 <table>
 <thead>
 <th>Entry</th>
