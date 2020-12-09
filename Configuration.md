@@ -7,7 +7,7 @@ Add the following to your Homebridge configuration file in the appropriate place
    "apiKey": "your-govee-api-key"
 }
 ```
-> Please note the `"platform" : "Govee",` line **must not** be changed.
+> Please note the `"platform": "Govee",` line **must not** be changed.
 
 ### Obtaining Your API Key
 You will need to retrieve an API key which you can obtain through the Govee mobile app.
@@ -16,9 +16,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 * You'll receive your API key to your Govee registered email address normally within minutes
 
 ### Additional Configuration
-All of these settings are optional - just pick and choose the ones you require.
-
-The following entries are also available to configure through the `homebridge-config-ui-x` plugin settings interface.
+All of these settings are optional - just pick and choose the ones you want.
 <table>
 <thead>
 <th>Entry</th>
