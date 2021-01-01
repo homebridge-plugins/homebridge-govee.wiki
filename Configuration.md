@@ -35,12 +35,6 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td align="center"><code>false</code></td>
 <td>If <code>true</code>, more information will be added to the log.</td>
 </tr>
-<tr>
-<td><code>debugReqRes</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, HTTP messages will be added to the log. Not recommended for long-term use.</td>
-</tr>
 <td><code>disablePlugin</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
