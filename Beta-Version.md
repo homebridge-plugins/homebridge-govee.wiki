@@ -30,7 +30,7 @@ sudo npm install homebridge-govee@latest -g
 
 ### HOOBS
 
-** Please make sure you have already installed the latest version of the plugin through the HOOBS user interface.**
+**Please make sure you have already installed the latest version of the plugin through the HOOBS user interface.**
 
 First stop the HOOBS service. Then using the HOOBS terminal run these commands separately:
 
