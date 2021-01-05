@@ -27,7 +27,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td><code>refreshTime</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>15</code></td>
-<td>An interval (in seconds) in which your devices will refresh with Govee.</td>
+<td>An interval (in seconds) in which your devices will refresh with Govee. Must be between 15 and 300.</td>
 </tr>
 <tr>
 <td><code>debug</code></td>
