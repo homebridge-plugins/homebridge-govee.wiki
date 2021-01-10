@@ -33,7 +33,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td><code>ignoredDevices</code></td>
 <td align="center"><code>string</code></td>
 <td align="center"><code>""</code></td>
-<td>"A list of devices to ignore by device id. For example <code>"12:AB:A1:C5:A8:99:D2:17"</code> or multiple separated with a comma.</td>
+<td>A list of devices to ignore by device id. For example <code>"12:AB:A1:C5:A8:99:D2:17"</code> or multiple separated with a comma.</td>
 </tr>
 <tr>
 <td><code>debug</code></td>
