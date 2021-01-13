@@ -1,6 +1,6 @@
 ## 1. Install
 
-### Using HOOBS
+### Using HOOBS UI
 
 * From the "Plugins" tab, click on "Search" and search for `homebridge-govee`.
 * Find the `homebridge-govee` entry and click "Install".
