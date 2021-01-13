@@ -1,4 +1,4 @@
-### Required Settings
+## Required Settings
 Add the following to your configuration file in the appropriate place. These following are the basic required fields.
 ```json
 {
@@ -7,7 +7,7 @@ Add the following to your configuration file in the appropriate place. These fol
    "platform": "Govee"
 }
 ```
-> Please note the `"platform": "Govee"` line **must not** be changed.
+⚠️ The `"platform": "Govee"` line **must not** be changed.
 
 ### Obtaining Your API Key
 You will need to retrieve an API key which you can obtain through the Govee mobile app.
@@ -15,7 +15,8 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 * Fill out your name and your reason - I'm sure "Control through Homebridge" would be sufficient
 * You'll receive your API key to your Govee registered email address normally within minutes
 
-### Optional Settings
+## Optional Settings
+
 <table>
 <thead>
 <th>Entry</th>
