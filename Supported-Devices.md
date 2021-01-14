@@ -12,7 +12,7 @@ Your devices will need have a stable connection to your Wi-Fi as this plugin use
 
 There are some light modes in which the plugin is unable to determine the current state and/or control your device. If you experience any issues then please enable "Debug Logging" from the plugin settings and useful information will be added to the Homebridge logs.
 
-### Other Models
+## Other Models
 There are a number of Govee plugins that state support for other models.
 
 * [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee)
