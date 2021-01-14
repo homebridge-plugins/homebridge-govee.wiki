@@ -16,6 +16,6 @@ There are some light modes in which the plugin is unable to determine the curren
 There are a number of Govee plugins that state support for other models.
 
 * [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee)
-  * `H5072` `H5075`
+  * `H5072` `H5075` `5101` `5102`
 * [homebridge-govee-water-detectors](https://www.npmjs.com/package/homebridge-govee-water-detectors)
   * `H5054` 
