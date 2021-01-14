@@ -1,19 +1,12 @@
-This plugin allows you to control:
+This plugin allows you to control the on/off state for the following Govee switches:
 
-* On/Off state
-* Brightness
-* Colour
+* `H5001` `H5081` `H7014`
 
-For the following Govee models:
+This plugin allows you to control the on/off state, brightness and colour for the following Govee RGB strips/bulbs:
 
-* `H50**`
-  * `H5001`, `H5081`
-* `H60**`
-  * `H6002`, `H6003`, `H6050`, `H6052`, `H6054`, `H6083`, `H6085`, `H6086`, `H6089` 
-* `H61**`
-  * `H6104`, `H6109`, `H6110`, `H6117`, `H6135`, `H6137`, `H6141`, `H6142`, `H6143`, `H6144`,`H6148`, `H6159`, `H6160`, `H6163`, `H6182`, `H6188`, `H6195`, `H6199`
-* `H70**`
-  * `H7005`, `H7014`, `H7021`, `H7022` 
+* `H6002` `H6003` `H6050` `H6052` `H6054` `H6083` `H6085` `H6086` `H6089` 
+* `H6104` `H6109` `H6110` `H6117` `H6135` `H6137` `H6141` `H6142` `H6143` `H6144` `H6148` `H6159` `H6160` `H6163` `H6182` `H6188` `H6195` `H6199`
+* `H7005` `H7021` `H7022` 
 
 Your devices will need have a stable connection to your Wi-Fi as this plugin uses the internet to control your devices. This plugin does **not** use a Bluetooth connection to control your devices.
 
@@ -23,6 +16,6 @@ There are some light modes in which the plugin is unable to determine the curren
 There are a number of Govee plugins that state support for other models.
 
 * [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee)
-  * `H5072`, `H5075`
+  * `H5072` `H5075`
 * [homebridge-govee-water-detectors](https://www.npmjs.com/package/homebridge-govee-water-detectors)
   * `H5054` 
