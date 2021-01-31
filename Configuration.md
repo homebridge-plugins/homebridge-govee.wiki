@@ -53,7 +53,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td align="center"><code>[]</code></td>
 <td>
 
-A list of devices to ignore by device id. For example:
+A list of devices to ignore by Govee Device ID. For example:
 
 ```json
 [
