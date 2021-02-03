@@ -1,9 +1,9 @@
 **Setup**
 * [[Installation (Homebridge)]]
 * [[Installation (HOOBS)]]
-* [[Configuration]]
 
 **Features**
+* [[Configuration]]
 * [[Supported Devices]]
 * [[Beta Version]]
 
