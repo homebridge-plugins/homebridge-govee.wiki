@@ -1,3 +1,5 @@
+## Supported Models
+
 This plugin allows you to control the on/off state for the following Govee switches:
 
 * `H5001` `H5081` `H7014`
