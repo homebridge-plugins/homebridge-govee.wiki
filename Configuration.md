@@ -37,12 +37,6 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td>A minimum delay (in milliseconds) between device updates being sent. Increasing this may help if you find device updates are not working or if you use HomeKit scenes/groupings. Must be 500 or more.</td>
 </tr>
 <tr>
-<td><code>adaptiveLightingShift</code></td>
-<td align="center"><code>integer</code></td>
-<td align="center"><code>0</code></td>
-<td>*beta* An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. Must be 0 or more.</td>
-</tr>
-<tr>
 <td><code>disableDeviceLogging</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
@@ -58,6 +52,31 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
 <td>If <code>true</code>, the plugin will remove all accessories and not load the plugin on restart.</td>
+</tr>
+<tr>
+<td><code>lightDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+**beta**
+
+An array of objects to define custom options for your Govee light devices.
+* `deviceId` - Govee Device ID
+* `adaptiveLightingShift` - An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. Must be 0 or more.
+
+Example:
+
+```json
+[
+   {
+      "deviceId": "12:AB:A1:C5:A8:99:D2:17",
+      "adaptiveLightingShift": 15
+   }
+]
+```
+
+</td>
 </tr>
 <tr>
 <td><code>ignoredDevices</code></td>
