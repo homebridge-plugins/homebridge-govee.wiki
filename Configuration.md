@@ -37,6 +37,12 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td>A minimum delay (in milliseconds) between device updates being sent. Increasing this may help if you find device updates are not working or if you use HomeKit scenes/groupings. Must be 500 or more.</td>
 </tr>
 <tr>
+<td><code>adaptiveLightingShift</code></td>
+<td align="center"><code>integer</code></td>
+<td align="center"><code>0</code></td>
+<td>**[beta]** An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. Must be 0 or more.</td>
+</tr>
+<tr>
 <td><code>disableDeviceLogging</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
