@@ -34,7 +34,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td><code>controlInterval</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>500</code></td>
-<td>A minimum delay (in milliseconds) between device updates being sent. Must be 500 or more.</td>
+<td>A minimum delay (in milliseconds) between device updates being sent. Increasing this may help if you find device updates are not working or if you use HomeKit scenes/groupings. Must be 500 or more.</td>
 </tr>
 <tr>
 <td><code>disableDeviceLogging</code></td>
