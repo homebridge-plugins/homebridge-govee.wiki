@@ -31,6 +31,12 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td>An interval (in seconds) in which your devices will refresh with Govee. Must be 15 or more.</td>
 </tr>
 <tr>
+<td><code>controlInterval</code></td>
+<td align="center"><code>integer</code></td>
+<td align="center"><code>500</code></td>
+<td>A minimum delay (in milliseconds) between device updates being sent. Must be 500 or more.</td>
+</tr>
+<tr>
 <td><code>disableDeviceLogging</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
