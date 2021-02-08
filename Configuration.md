@@ -40,7 +40,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td><code>adaptiveLightingShift</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>0</code></td>
-<td>**[beta]** An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. Must be 0 or more.</td>
+<td>*beta* An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. Must be 0 or more.</td>
 </tr>
 <tr>
 <td><code>disableDeviceLogging</code></td>
