@@ -54,6 +54,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td align="center"><code>false</code></td>
 <td>If <code>true</code>, the included Fakegato library will debug to the log.</td>
 </tr>
+<tr>
 <td><code>disablePlugin</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
