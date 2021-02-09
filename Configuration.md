@@ -48,6 +48,12 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td align="center"><code>false</code></td>
 <td>If <code>true</code>, more information will be added to the log.</td>
 </tr>
+<tr>
+<td><code>debugFakegato</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If <code>true</code>, the included Fakegato library will debug to the log.</td>
+</tr>
 <td><code>disablePlugin</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
@@ -93,23 +99,5 @@ A list of devices to ignore by Govee Device ID. For example:
 ```
 
 </td>
-</tr>
-</table>
-
-## Manual Settings
-The following entries are not available to configure through the Homebridge UI interface. They can only be added by directly editing the config json file.
-
-<table>
-<thead>
-<th>Entry</th>
-<th>Type</th>
-<th>Default</th>
-<th>Explanation</th>
-</thead>
-<tr>
-<td><code>debugFakegato</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, the included Fakegato library will debug to the log.</td>
 </tr>
 </table>
