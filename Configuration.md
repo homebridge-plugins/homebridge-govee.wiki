@@ -95,3 +95,21 @@ A list of devices to ignore by Govee Device ID. For example:
 </td>
 </tr>
 </table>
+
+## Manual Settings
+The following entries are not available to configure through the Homebridge UI interface. They can only be added by directly editing the config json file.
+
+<table>
+<thead>
+<th>Entry</th>
+<th>Type</th>
+<th>Default</th>
+<th>Explanation</th>
+</thead>
+<tr>
+<td><code>debugFakegato</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If <code>true</code>, the included Fakegato library will debug to the log.</td>
+</tr>
+</table>
