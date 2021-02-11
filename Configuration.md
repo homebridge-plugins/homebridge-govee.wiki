@@ -68,7 +68,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 
 An array of objects to define custom options for your Govee light devices.
 * `deviceId` - Govee Device ID
-* `adaptiveLightingShift` - An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. Must be 0 or more.
+* `adaptiveLightingShift` - An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. A value between 50-200 should be appropriate. Must be 0 or more.
 
 Example:
 
