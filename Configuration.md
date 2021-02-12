@@ -37,6 +37,12 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td>A minimum delay (in milliseconds) between device updates being sent. Increasing this may help if you find device updates are not working or if you use HomeKit scenes/groupings. Must be 500 or more.</td>
 </tr>
 <tr>
+<td><code>disableDeviceLogging</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>If <code>true</code>, updates for all devices will not be added to the log when they are controlled.</td>
+</tr>
+<tr>
 <td><code>debug</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
@@ -62,7 +68,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 
 An array of objects to define custom options for your Govee switch devices.
 * `deviceId` - Govee Device ID
-* `disableDeviceLogging` - If <code>true</code>, updates for this device will not be added to the log when it is controlled.
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.
 
 Example:
 
@@ -70,7 +76,7 @@ Example:
 [
    {
       "deviceId": "12:AB:A1:C5:A8:99:D2:17",
-      "disableDeviceLogging": true
+      "overrideDisabledLogging": true
    }
 ]
 ```
@@ -87,7 +93,7 @@ An array of objects to define custom options for your Govee light devices.
 * `deviceId` - Govee Device ID
 * `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be 1 or more.
 * `adaptiveLightingShift` - An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. A value between 50-200 should be appropriate. Must be 0 or more.
-* `disableDeviceLogging` - If <code>true</code>, updates for this device will not be added to the log when it is controlled.
+* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true.
 
 Example:
 
@@ -96,7 +102,7 @@ Example:
    {
       "deviceId": "12:AB:A1:C5:A8:99:D2:17",
       "adaptiveLightingShift": 15,
-      "disableDeviceLogging": true
+      "overrideDisabledLogging": true
    }
 ]
 ```
