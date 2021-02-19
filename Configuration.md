@@ -102,6 +102,7 @@ Example:
    {
       "deviceId": "12:AB:A1:C5:A8:99:D2:17",
       "adaptiveLightingShift": 15,
+      "brightnessStep": 10,
       "overrideDisabledLogging": true
    }
 ]
