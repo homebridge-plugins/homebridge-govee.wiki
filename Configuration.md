@@ -68,6 +68,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 
 An array of objects to define custom options for your Govee switch devices.
 * `deviceId` - Govee Device ID
+* `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
@@ -76,6 +77,7 @@ Example:
 [
    {
       "deviceId": "12:AB:A1:C5:A8:99:D2:17",
+      "label": "Kitchen Lights",
       "overrideDisabledLogging": true
    }
 ]
@@ -91,6 +93,7 @@ Example:
 
 An array of objects to define custom options for your Govee light devices.
 * `deviceId` - Govee Device ID
+* `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be 1 or more
 * `adaptiveLightingShift` - An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. A value between 50-200 should be appropriate. Must be 0 or more
 * `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
@@ -101,6 +104,7 @@ Example:
 [
    {
       "deviceId": "12:AB:A1:C5:A8:99:D2:17",
+      "label": "TV LED Strip",
       "brightnessStep": 10,
       "adaptiveLightingShift": 15,
       "overrideDisabledLogging": true
