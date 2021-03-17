@@ -30,13 +30,13 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td><code>refreshTime</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>15</code></td>
-<td>An interval (in seconds) in which your devices will refresh with Govee. Must be 15 or more.</td>
+<td>An interval (in seconds) in which your devices will refresh with Govee. Must be <code>15</code> or more.</td>
 </tr>
 <tr>
 <td><code>controlInterval</code></td>
 <td align="center"><code>integer</code></td>
 <td align="center"><code>500</code></td>
-<td>A minimum delay (in milliseconds) between device updates being sent. Increasing this may help if you find device updates are not working or if you use HomeKit scenes/groupings. Must be 500 or more.</td>
+<td>A minimum delay (in milliseconds) between device updates being sent. Increasing this may help if you find device updates are not working or if you use HomeKit scenes/groupings. Must be <code>500</code> or more.</td>
 </tr>
 <tr>
 <td><code>disableDeviceLogging</code></td>
@@ -96,8 +96,8 @@ Example:
 An array of objects to define custom options for your Govee light devices.
 * `deviceId` - Govee Device ID
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be 1 or more
-* `adaptiveLightingShift` - An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. A value between 50-200 should be appropriate. Must be 0 or more
+* `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be <code>1</code> or more
+* `adaptiveLightingShift` - An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. A value between 50-200 should be appropriate. Must be <code>0</code> or more
 * `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
 
 Example:
