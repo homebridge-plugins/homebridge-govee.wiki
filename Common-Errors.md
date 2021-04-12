@@ -1,6 +1,11 @@
 Here are some of the common errors you may experience with the plugin and how to resolve.
 
-## Error 401
+## Refresh Error
+
+Entries in the log may display as:
+
+* `[Device] could not be refreshed as a problem occurred with the Govee server, will try again.`
+## 401 Error
 
 Entries in the log may display as:
 
