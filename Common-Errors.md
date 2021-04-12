@@ -5,6 +5,14 @@ Here are some of the common errors you may experience with the plugin and how to
 Entries in the log may display as:
 
 * `[Device] could not be refreshed as a problem occurred with the Govee server, will try again.`
+
+This message appears in the log when the plugin (i.e. your Homebridge instance) has difficulty communicating with the Govee servers for the device sync that occurs in the background every 15 seconds (unless configured differently). It is very normal to see this message every now and then in the log, and is of no concern, since the plugin will try the connection and device sync on the next 'run'.
+
+If you see this message appear multiple times in a short period of time it could be due to:
+
+* Your internet connection down or for some reason not being able to access the Govee server
+* The Govee server having an temporary issue
+
 ## 401 Error
 
 Entries in the log may display as:
