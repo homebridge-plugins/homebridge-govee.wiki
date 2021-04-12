@@ -10,7 +10,7 @@ This message appears in the log when the plugin (i.e. your Homebridge instance) 
 
 If you see this message appear multiple times in a short period of time it could be due to:
 
-* Your internet connection down or for some reason not being able to access the Govee server
+* Your internet connection being down or for some reason not being able to access the Govee server
 * The Govee server having an temporary issue
 
 ## 401 Error
