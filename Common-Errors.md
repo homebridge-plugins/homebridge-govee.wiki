@@ -1,5 +1,13 @@
 Here are some of the common errors you may experience with the plugin and how to resolve.
 
+## Control Error
+
+Entries in the log may display as:
+
+* `[Device] could not be updated as device cannot currently be controlled`
+
+![no wifi pic](https://user-images.githubusercontent.com/43026681/114700750-cc2a4e80-9d19-11eb-9c01-60e400904376.png)
+
 ## Refresh Error
 
 Entries in the log may display as:
