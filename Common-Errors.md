@@ -6,7 +6,11 @@ Entries in the log may display as:
 
 * `[Device] could not be updated as device cannot currently be controlled`
 
+This message will appear in the log when you try to control a device but Govee has reported it as offline. You should verify the device is connected to wifi, you can check this via the Govee app on the device list page. If you see a red icon as below, then the device is not connected to wifi and so will not be able to receive updates from this plugin.
+
 ![no wifi pic](https://user-images.githubusercontent.com/43026681/114700750-cc2a4e80-9d19-11eb-9c01-60e400904376.png)
+
+In some circumstances, Govee is incorrectly reporting devices as offline. You can enable the `forceUpdates` configuration setting which will 'force' the plugin to send updates to the device even if it has been reported as offline.
 
 ## Refresh Error
 
