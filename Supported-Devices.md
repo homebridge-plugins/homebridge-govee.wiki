@@ -1,3 +1,5 @@
+This plugin uses the official [Govee API (v1.1)](https://govee-public.s3.amazonaws.com/developer-docs/GoveeAPIReference.pdf) which specifies which models are supported.
+
 ## Supported Models
 
 This plugin allows you to control the on/off state for the following Govee switches:
