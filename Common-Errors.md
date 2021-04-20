@@ -5,6 +5,7 @@ Here are some of the common errors you may experience with the plugin and how to
 Entries in the log may display as:
 
 * `[Device] could not be updated as device cannot currently be controlled`
+* `[Device] could not be updated as device is reported offline, see http://bit.ly/hb-govee-errors for info
 
 This message will appear in the log when you try to control a device but Govee has reported it as offline. You should verify the device is connected to wifi, you can check this via the Govee app on the device list page. If you see a red icon as below, then the device is not connected to wifi and so will not be able to receive updates from this plugin.
 
