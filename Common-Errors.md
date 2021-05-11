@@ -1,7 +1,5 @@
 Here are some of the common errors you may experience with the plugin and how to resolve.
 
-## Device Not Updating
-
 ## Refresh Error
 
 Entries in the log may display as:
