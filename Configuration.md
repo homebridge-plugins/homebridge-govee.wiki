@@ -71,6 +71,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 An array of objects to define custom options for your Govee switch devices.
 * `deviceId` - Govee Device ID
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
+* `showAsType` - Expose this device as either a `switch` or an `outlet` in HomeKit
 * `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
 
 Example:
@@ -80,6 +81,7 @@ Example:
    {
       "deviceId": "12:AB:A1:C5:A8:99:D2:17",
       "label": "Kitchen Lights",
+      "showAsType": "outlet",
       "overrideLogging": "debug"
    }
 ]
