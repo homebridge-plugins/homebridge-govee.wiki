@@ -42,13 +42,13 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td><code>disableDeviceLogging</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>If <code>true</code>, updates for all devices will not be added to the log when they are controlled.</td>
+<td>Global logging setting for accessory status changes. If <code>true</code> then accessory status changes will not be logged. This can also be set per accessory later in the config.</td>
 </tr>
 <tr>
 <td><code>debug</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>If <code>true</code>, more information will be added to the log.</td>
+<td>Global logging setting for the plugin. If <code>true</code> then debug information will be added to the log. This can also be set per accessory later in the config.</td>
 </tr>
 <tr>
 <td><code>debugFakegato</code></td>
@@ -71,7 +71,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 An array of objects to define custom options for your Govee switch devices.
 * `deviceId` - Govee Device ID
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
+* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
 
 Example:
 
@@ -80,7 +80,7 @@ Example:
    {
       "deviceId": "12:AB:A1:C5:A8:99:D2:17",
       "label": "Kitchen Lights",
-      "overrideDisabledLogging": true
+      "overrideLogging": "debug"
    }
 ]
 ```
@@ -98,7 +98,7 @@ An array of objects to define custom options for your Govee light devices.
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be <code>1</code> or more
 * `adaptiveLightingShift` - An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. A value between 50-200 should be appropriate. Must be <code>0</code> or more
-* `overrideDisabledLogging` - If <code>true</code>, updates for this device will be added to the log, even if the general 'Disable Device Logging' setting is true
+* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
 
 Example:
 
@@ -109,7 +109,7 @@ Example:
       "label": "TV LED Strip",
       "brightnessStep": 10,
       "adaptiveLightingShift": 15,
-      "overrideDisabledLogging": true
+      "overrideLogging": "default"
    }
 ]
 ```
