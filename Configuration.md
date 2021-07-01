@@ -99,7 +99,7 @@ An array of objects to define custom options for your Govee light devices.
 * `deviceId` - Govee Device ID
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
 * `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be <code>1</code> or more
-* `adaptiveLightingShift` - An adjustment factor for Adaptive Lighting. The mired value for each update will be increased by this setting, making the light appear warmer. A value between 50-200 should be appropriate. Must be <code>0</code> or more
+* `adaptiveLightingShift` - The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Set to <code>-1</code> to remove Adaptive Lighting feature. Must be <code>-1</code> or more
 * `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
 
 Example:
