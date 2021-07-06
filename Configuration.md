@@ -70,7 +70,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 
 An array of objects to define custom options for your Govee switch devices.
 * `deviceId` - Govee Device ID
-* `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
+* `label` - This setting has no effect except to help identify this device
 * `showAs` - Expose this device as an 'Outlet' (<code>default</code>), 'Switch' (<code>switch</code>) or 'Air Purifier' (<code>purifier</code>)
 * `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
 
@@ -97,7 +97,7 @@ Example:
 
 An array of objects to define custom options for your Govee light devices.
 * `deviceId` - Govee Device ID
-* `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
+* `label` - This setting has no effect except to help identify this device
 * `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be <code>1</code> or more
 * `adaptiveLightingShift` - The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Set to <code>-1</code> to remove Adaptive Lighting feature. Must be <code>-1</code> or more
 * `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
