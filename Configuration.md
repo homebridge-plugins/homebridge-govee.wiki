@@ -71,7 +71,7 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 An array of objects to define custom options for your Govee switch devices.
 * `deviceId` - Govee Device ID
 * `label` - This setting has no effect except to be a helpful label for identifying which device this is when editing the configuration
-* `showAs` - Expose this device as an 'Outlet' (<code>"default"</code>), 'Switch' (<code>"switch"</code>) or 'Air Purifier' (<code>"purifier"</code>)
+* `showAs` - Expose this device as an 'Outlet' (<code>default</code>), 'Switch' (<code>switch</code>) or 'Air Purifier' (<code>purifier</code>)
 * `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
 
 Example:
