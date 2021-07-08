@@ -1,5 +1,3 @@
-⚠️ This configuration assumes the latest version of the plugin.
-
 ## Required Settings
 Add the following to your configuration file in the appropriate place. The following are the basic required fields.
 ```json
@@ -9,7 +7,7 @@ Add the following to your configuration file in the appropriate place. The follo
    "platform": "Govee"
 }
 ```
-* ⚠️ The `"platform": "Govee"` line **must not** be changed.
+* ⚠️ The `"platform": "Govee"` line **must not** be changed
 
 ### Obtaining Your API Key
 You will need to retrieve an API key which you can obtain through the Govee mobile app.
