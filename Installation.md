@@ -16,7 +16,7 @@ sudo npm i homebridge-govee -g
 
 If you use the Homebridge UI or HOOBS then a configuration screen will appear after installing the plugin where you can enter your Govee API key.
 
-Please see the [[Configuration]] page for JSON configuration templates and other optional settings if editing the configuration manually.
+See the [[Configuration]] page for JSON configuration templates and other optional settings if editing the configuration manually.
 
 ## 3. Restart
 
