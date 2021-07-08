@@ -14,7 +14,7 @@ This plugin allows you to control the on/off state, brightness and colour for th
 
 Your devices will need have a stable connection to your Wi-Fi as this plugin uses the internet to control your devices. This plugin does **not** use a Bluetooth connection to control your devices.
 
-There are some light modes in which the plugin is unable to determine the current state and/or control your device. If you experience any issues then please enable "Debug Logging" from the plugin settings and useful information will be added to the Homebridge logs.
+There are some light modes in which the plugin is unable to determine the current state and/or control your device. If you experience any issues then enable "Debug Logging" from the plugin settings and useful information will be added to the Homebridge logs.
 
 ## Other Models
 There are a number of Govee plugins that state support for other models.
