@@ -67,8 +67,9 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td>
 
 An array of objects to define custom options for your Govee switch devices.
-* `deviceId` - Govee Device ID
 * `label` - This setting has no effect except to help identify this device
+* `deviceId` - Govee Device ID
+* `ignoreDevice` - If <code>true</code>, this accessory will be removed and ignored from HomeKit
 * `showAs` - Expose this device as an 'Outlet' (<code>default</code>), 'Switch' (<code>switch</code>) or 'Air Purifier' (<code>purifier</code>)
 * `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
 
@@ -94,8 +95,9 @@ Example:
 <td>
 
 An array of objects to define custom options for your Govee light devices.
-* `deviceId` - Govee Device ID
 * `label` - This setting has no effect except to help identify this device
+* `deviceId` - Govee Device ID
+* `ignoreDevice` - If <code>true</code>, this accessory will be removed and ignored from HomeKit
 * `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be <code>1</code> or more
 * `adaptiveLightingShift` - The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Set to <code>-1</code> to remove Adaptive Lighting feature. Must be <code>-1</code> or more
 * `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
@@ -111,22 +113,6 @@ Example:
       "adaptiveLightingShift": 15,
       "overrideLogging": "default"
    }
-]
-```
-
-</td>
-</tr>
-<tr>
-<td><code>ignoredDevices</code></td>
-<td align="center"><code>array</code></td>
-<td align="center"><code>[]</code></td>
-<td>
-
-A list of devices to ignore by Govee Device ID. For example:
-
-```json
-[
-   "12:AB:A1:C5:A8:99:D2:17"
 ]
 ```
 
