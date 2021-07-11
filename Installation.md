@@ -2,6 +2,8 @@
 
 This step is required if you wish to control your devices via bluetooth. The plugin uses the [noble](https://github.com/abandonware/noble) bluetooth package which requires extra packages to be installed on your system for it to work.
 
+If you **already** have the plugin installed, follow the instructions below then reinstall the plugin via the Homebridge/HOOBS UI.
+
 ### Homebridge RPi Image
 
 Run these commands in the Homebridge terminal:
