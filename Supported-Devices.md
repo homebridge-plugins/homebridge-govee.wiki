@@ -16,7 +16,7 @@ There are some light modes in which the plugin is unable to determine the curren
 
 ## Supported Models (via Bluetooth)
 
-* `H6181`
+* `H6159` `H6181` `H6199`
 
 ## Other Models
 There are a number of Govee plugins that state support for other models.
