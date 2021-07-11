@@ -1,6 +1,6 @@
 ## 0. Install Bluetooth Packages
 
-This step is required if you wish to control your devices via bluetooth
+This step is required if you wish to control your devices via bluetooth.
 
 ## 1. Install
 
