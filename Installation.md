@@ -1,4 +1,4 @@
-## 0. Install Bluetooth Packages
+## 1. Install Bluetooth Packages
 
 This step is required if you wish to control your devices via bluetooth. The plugin uses the [noble](https://github.com/abandonware/noble) bluetooth package which requires extra packages to be installed on your system for it to work.
 
@@ -22,7 +22,7 @@ Then restart Homebridge.
 
 See the [noble documentation](https://github.com/abandonware/noble#installation) for instructions specific to your system.
 
-## 1. Install
+## 2. Install
 
 ### Homebridge UI & HOOBS
 
@@ -36,12 +36,12 @@ This will only work if you are using a platform which installs plugins globally.
 sudo npm i homebridge-govee -g
 ```
 
-## 2. Configure
+## 3. Configure
 
 If you use the Homebridge UI or HOOBS then a configuration screen will appear after installing the plugin where you can enter your Govee API key.
 
 See the [[Configuration]] page for JSON configuration templates and other optional settings if editing the configuration manually.
 
-## 3. Restart
+## 4. Restart
 
 And voila your supported Govee devices *should* be added to your Homebridge/HOOBS instance.
