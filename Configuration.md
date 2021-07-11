@@ -3,15 +3,15 @@ Add the following to your configuration file in the appropriate place. The follo
 ```json
 {
    "name": "Govee",
-   "apiKey": "your-govee-api-key",
-   "usernam": "your-govee-username",
+   "username": "your-govee-username",
    "password": "your-govee-password",
+   "apiKey": "your-govee-api-key",
    "platform": "Govee"
 }
 ```
 * ⚠️ The `"platform": "Govee"` line **must not** be changed
-* `apiKey` is required if you wish to enable support for cloud devices
 * `username` and `password` is required if you wish to enable support for bluetooth devices
+* `apiKey` is required if you wish to enable support for cloud devices
 
 ### Obtaining Your API Key
 You will need to retrieve an API key which you can obtain through the Govee mobile app.
