@@ -6,7 +6,7 @@ This plugin allows you to control the on/off state, brightness and colour for th
 
 This is an incomplete list of confirmed models that work via bluetooth connection.
 
-## Supported Models (via API)
+## Supported Models (via Cloud API)
 
 This plugin allows you to control the on/off state for the following Govee switches:
 
