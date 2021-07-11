@@ -65,34 +65,6 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 <td>If <code>true</code>, the plugin will remove all accessories and not load the plugin on restart.</td>
 </tr>
 <tr>
-<td><code>switchDevices</code></td>
-<td align="center"><code>array</code></td>
-<td align="center"><code>[]</code></td>
-<td>
-
-An array of objects to define custom options for your Govee switch devices.
-* `label` - This setting has no effect except to help identify this device
-* `deviceId` - Govee Device ID
-* `ignoreDevice` - If <code>true</code>, this accessory will be removed and ignored from HomeKit
-* `showAs` - Expose this device as an 'Outlet' (<code>default</code>), 'Switch' (<code>switch</code>) or 'Air Purifier' (<code>purifier</code>)
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
-
-Example:
-
-```json
-[
-   {
-      "deviceId": "12:AB:A1:C5:A8:99:D2:17",
-      "label": "Kitchen Lights",
-      "showAsType": "outlet",
-      "overrideLogging": "debug"
-   }
-]
-```
-
-</td>
-</tr>
-<tr>
 <td><code>lightDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
@@ -118,6 +90,34 @@ Example:
       "brightnessStep": 10,
       "adaptiveLightingShift": 15,
       "overrideLogging": "default"
+   }
+]
+```
+
+</td>
+</tr>
+<tr>
+<td><code>switchDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+An array of objects to define custom options for your Govee switch devices.
+* `label` - This setting has no effect except to help identify this device
+* `deviceId` - Govee Device ID
+* `ignoreDevice` - If <code>true</code>, this accessory will be removed and ignored from HomeKit
+* `showAs` - Expose this device as an 'Outlet' (<code>default</code>), 'Switch' (<code>switch</code>) or 'Air Purifier' (<code>purifier</code>)
+* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
+
+Example:
+
+```json
+[
+   {
+      "deviceId": "12:AB:A1:C5:A8:99:D2:17",
+      "label": "Kitchen Lights",
+      "showAsType": "outlet",
+      "overrideLogging": "debug"
    }
 ]
 ```
