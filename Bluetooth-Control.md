@@ -24,7 +24,7 @@
 ## Eve 'Bluetooth' Control
 
 * An extra 'Bluetooth' on/off switch will be visible in the Eve HomeKit app for your device:
-  * 'On' will instruct the plugin to enable a bluetooth connection between your Govee device and your Homebridge/HOOBS system
+  * 'On' will instruct the plugin to enable a bluetooth connection between your Govee device and your Homebridge/HOOBS system (this does not necessarily mean the connection is established, only to allow for it)
   * 'Off' will instruct the plugin to disconnect from your Govee device - can be useful when wanting to use the Govee app to connect to your device via bluetooth
 
 ## Limitations
