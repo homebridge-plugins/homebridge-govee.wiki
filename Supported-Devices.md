@@ -4,7 +4,7 @@ This plugin allows you to control the on/off state, brightness and colour for th
 
 * `H6159` `H6181` `H6199`
 
-This is an incomplete list of confirmed models that work via bluetooth connection.
+This is an incomplete list of confirmed models that work via bluetooth connection. If you own a model that isn't on this list, let me know so the model can be tested and added to this list.
 
 ## Supported Models (via Cloud API)
 
