@@ -1,21 +1,34 @@
-The plugin uses the [noble](https://github.com/abandonware/noble) bluetooth package which may require extra packages to be installed on your system for it to work.
+## System Requirements
 
-If you **already** have the plugin installed, follow the instructions below then reinstall the plugin via the Homebridge/HOOBS UI.
+* Your system running Homebridge/HOOBS must have an available bluetooth module
+* Prerequisites for `noble` bluetooth package:
 
-### Homebridge RPi Image
+    #### Homebridge RPi Image
 
-Run these commands in the Homebridge terminal:
+    Run these commands in the Homebridge terminal:
 
-```bash
-sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev
-```
+    ```bash
+    sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev
+    sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
+    ```
 
-```bash
-sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
-```
+    #### Other Systems
 
-Then restart Homebridge.
+    See the [noble documentation](https://github.com/abandonware/noble#installation) for instructions specific to your system.
 
-### Other Systems
+## Plugin Setup
 
-See the [noble documentation](https://github.com/abandonware/noble#installation) for instructions specific to your system.
+* You need to enter your Govee username and password into the configuration
+* You need to add an entry for your device in the 'Light Devices' configuration section with at least the device id and the 'Enable Bluetooth Control' ticked
+
+## Eve 'Bluetooth' Control
+
+* An extra 'Bluetooth' on/off switch will be visible in the Eve HomeKit app for your device:
+  * 'On' will instruct the plugin to enable a bluetooth connection between your Govee device and your Homebridge/HOOBS system
+  * 'Off' will instruct the plugin to disconnect from your Govee device - can be useful when wanting to use the Govee app to connect to your device via bluetooth
+
+## Limitations
+
+* The plugin cannot determine the current state of your device via the bluetooth connection
+  * If your model also allows for cloud control then the state of the device will be refreshed this way
+  * If your model **only** allows for bluetooth control then any changes to the state made outside of HomeKit will not be reflected in HomeKit
