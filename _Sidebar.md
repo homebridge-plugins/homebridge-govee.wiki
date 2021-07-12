@@ -8,6 +8,7 @@
 **Features**
 * [[Supported Devices]]
 * [[Bluetooth Control]]
+* [[Cloud Control]]
 
 **Help/About**
 * [[Common Errors]]
