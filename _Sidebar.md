@@ -7,6 +7,7 @@
 
 **Features**
 * [[Supported Devices]]
+* [[Bluetooth Control]]
 
 **Help/About**
 * [[Common Errors]]
