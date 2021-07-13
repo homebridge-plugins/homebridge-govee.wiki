@@ -21,12 +21,6 @@
 * You need to enter your Govee username and password into the configuration
 * You need to add an entry for your device in the 'Light Devices' configuration section with at least the device id and the 'Enable Bluetooth Control' ticked
 
-## Eve 'Bluetooth' Control
-
-* An extra 'Bluetooth' on/off switch will be visible in the Eve HomeKit app for your device:
-  * 'On' will instruct the plugin to enable a bluetooth connection between your Govee device and your Homebridge/HOOBS system - this does not necessarily mean the connection is established
-  * 'Off' will instruct the plugin to disconnect from your Govee device - can be useful when wanting to use the Govee app to connect to your device via bluetooth
-
 ## Limitations
 
 * The plugin cannot determine the current state of your device via the bluetooth connection
