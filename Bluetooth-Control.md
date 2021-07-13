@@ -32,4 +32,4 @@
 * The plugin cannot determine the current state of your device via the bluetooth connection
   * If your model also allows for cloud control then the state of the device will be refreshed this way
   * If your model **only** allows for bluetooth control then any changes to the state made outside of HomeKit will not be reflected in HomeKit
-* Whilst the device is connected to your Homebridge/HOOBS instance via bluetooth, the Govee app will be unable to connect to the device via bluetooth
+* The plugin will be unable to control your device via bluetooth whilst you have the device connected to a phone via bluetooth (i.e. using the Govee app)
