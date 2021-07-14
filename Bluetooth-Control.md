@@ -11,6 +11,9 @@
     sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev
     sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
     ```
+    #### macOS Systems
+
+    Unfortunately the bluetooth control does not work on the latest versions of macOS (even if `noble` is correctly installed)
 
     #### Other Systems
 
