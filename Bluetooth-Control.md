@@ -5,7 +5,7 @@
 
     #### Homebridge RPi Image
 
-    Run these commands in the Homebridge terminal:
+    If the bluetooth does not initially work then you may need to run these commands in the Homebridge terminal:
 
     ```bash
     sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev
