@@ -8,6 +8,7 @@
 **Features**
 * [[Supported Devices]]
 * [[API Control]]
+* [[AWS Control]]
 * [[Bluetooth Control]]
 
 **Help/About**
