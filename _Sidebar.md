@@ -7,9 +7,11 @@
 
 **Features**
 * [[Supported Devices]]
-* [[API Control]]
-* [[AWS Control]]
-* [[Bluetooth Control]]
+* [[Connection Methods]]
+  * [[API Control]]
+  * [[AWS Control]]
+  * [[Bluetooth Control]]
+* [[Scene/Music/DIY Modes]]
 
 **Help/About**
 * [[Common Errors]]
