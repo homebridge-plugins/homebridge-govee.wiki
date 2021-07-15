@@ -45,7 +45,7 @@ Homebridge plugin to control certain Govee devices
   - [API Control](https://github.com/bwp91/homebridge-govee/wiki/API-Control)
   - [AWS Control](https://github.com/bwp91/homebridge-govee/wiki/AWS-Control)
   - [Bluetooth Control](https://github.com/bwp91/homebridge-govee/wiki/Bluetooth-Control)
-- [Scene, Music, DIY Modes](https://github.com/bwp91/homebridge-govee/wiki/Scene,-Music,-DIY Modes)
+- [Scene, Music, DIY Modes](https://github.com/bwp91/homebridge-govee/wiki/Scene%2C-Music%2C-DIY-Modes)
 
 ### Help/About
 
