@@ -11,7 +11,7 @@
   * [[API Control]]
   * [[AWS Control]]
   * [[Bluetooth Control]]
-* [[Scene, Music & DIY Modes]]
+* [[Scene, Music, DIY Modes]]
 
 **Help/About**
 * [[Common Errors]]
