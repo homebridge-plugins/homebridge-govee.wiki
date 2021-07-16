@@ -10,8 +10,9 @@ Add the following to your configuration file in the appropriate place. The follo
 }
 ```
 * ⚠️ The `"platform": "Govee"` line **must not** be changed
-* `username` and `password` is required if you wish to enable support for bluetooth devices
-* `apiKey` is required if you wish to enable support for cloud devices
+* both `username` and `password` are required if you wish to enable support for certain wifi/bluetooth models
+* `apiKey` is required if you wish to enable support for certain wifi models
+* See [[Supported Devices]] to see what is required for your device model
 
 ### Obtaining Your API Key
 You will need to retrieve an API key which you can obtain through the Govee mobile app.
