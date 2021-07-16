@@ -40,7 +40,9 @@ This is an incomplete list of confirmed models that work via bluetooth connectio
 
 ✅ You must have your Govee username and password in the plugin settings
 
-Coming soon
+Coming soon:
+
+* `H5179`
 
 ### Thermo-Hygrometer Sensors (Bluetooth)
 
