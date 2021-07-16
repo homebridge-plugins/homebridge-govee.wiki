@@ -22,6 +22,8 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 
 ## Optional Settings
 
+⚠️ It is easier to use the Homebridge/HOOBS UI to configure these settings
+
 <table>
 <thead>
 <th>Entry</th>
@@ -114,7 +116,7 @@ An array of objects to define custom options for your Govee switch devices.
 Example:
 
 ```json
-"switchDevice": [
+"switchDevices": [
    {
       "deviceId": "12:AB:A1:C5:A8:99:D2:17",
       "label": "Kitchen Lights",
