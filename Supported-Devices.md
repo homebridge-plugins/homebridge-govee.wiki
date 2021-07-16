@@ -1,4 +1,10 @@
-## Supported Models (via Bluetooth)
+## Govee Outlets (via API - API token needed)
+
+This plugin allows you to control the on/off state for the following Govee switches:
+
+* `H5001` `H5080` `H5081` `H7014`
+
+## Govee Lights (via bluetooth)
 
 This plugin allows you to control the on/off state, brightness and colour for the following Govee RGB strips/bulbs:
 
@@ -6,11 +12,7 @@ This plugin allows you to control the on/off state, brightness and colour for th
 
 This is an incomplete list of confirmed models that work via bluetooth connection. If you own a model that isn't on this list, let me know so the model can be tested and added to this list.
 
-## Supported Models (via Cloud API)
-
-This plugin allows you to control the on/off state for the following Govee switches:
-
-* `H5001` `H5080` `H5081` `H7014`
+### Govee Lights (via API - API token needed)
 
 This plugin allows you to control the on/off state, brightness and colour for the following Govee RGB strips/bulbs:
 
@@ -22,10 +24,16 @@ Your devices will need have a stable connection to your Wi-Fi as this plugin use
 
 There are some light modes in which the plugin is unable to determine the current state and/or control your device. If you experience any issues then enable "Debug Logging" from the plugin settings and useful information will be added to the Homebridge logs.
 
-## Other Models
-There are a number of Govee plugins that state support for other models.
+## Govee Leak Sensors (via HTTP - credentials needed)
 
-* [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee) for Thermometer/Hygrometer devices
-  * `H5072` `H5074` `H5075` `H5101` `H5102` `H5179`
-* [homebridge-govee-water-detectors](https://www.npmjs.com/package/homebridge-govee-water-detectors) for Water Detector devices
-  * `H5054` 
+* `H5054` 
+
+## Govee Thermo-Hygrometer Sensors (via HTTP - credentials needed)
+
+Coming soon
+
+## Govee Thermo-Hygrometer Sensors (via bluetooth)
+
+See [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee) for support for the following models:
+
+* `H5072` `H5074` `H5075` `H5101` `H5102` `H5179`
