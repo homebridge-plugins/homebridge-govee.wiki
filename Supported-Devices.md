@@ -12,7 +12,7 @@ This plugin allows you to control the on/off state, brightness and colour for th
 
 This is an incomplete list of confirmed models that work via bluetooth connection. If you own a model that isn't on this list, let me know so the model can be tested and added to this list.
 
-### Govee Lights (via API - API token needed)
+## Govee Lights (via API - API token needed)
 
 This plugin allows you to control the on/off state, brightness and colour for the following Govee RGB strips/bulbs:
 
