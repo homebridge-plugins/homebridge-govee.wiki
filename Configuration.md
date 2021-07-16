@@ -83,7 +83,7 @@ An array of objects to define custom options for your Govee light devices.
 Example:
 
 ```json
-[
+"lightDevices": [
    {
       "label": "TV LED Strip",
       "deviceId": "12:AB:A1:C5:A8:99:D2:17",
@@ -114,11 +114,11 @@ An array of objects to define custom options for your Govee switch devices.
 Example:
 
 ```json
-[
+"switchDevice": [
    {
       "deviceId": "12:AB:A1:C5:A8:99:D2:17",
       "label": "Kitchen Lights",
-      "ignoreDevice": False,
+      "ignoreDevice": false,
       "showAsType": "outlet",
       "overrideLogging": "debug"
    }
