@@ -85,8 +85,9 @@ Example:
 ```json
 [
    {
-      "deviceId": "12:AB:A1:C5:A8:99:D2:17",
       "label": "TV LED Strip",
+      "deviceId": "12:AB:A1:C5:A8:99:D2:17",
+      "ignoreDevice": false,
       "enableBT": true,
       "brightnessStep": 10,
       "adaptiveLightingShift": 15,
@@ -117,6 +118,7 @@ Example:
    {
       "deviceId": "12:AB:A1:C5:A8:99:D2:17",
       "label": "Kitchen Lights",
+      "ignoreDevice": False,
       "showAsType": "outlet",
       "overrideLogging": "debug"
    }
