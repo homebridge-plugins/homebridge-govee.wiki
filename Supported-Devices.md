@@ -1,18 +1,14 @@
-## Govee Outlets (via API - API token needed)
+### Outlets (Wi-Fi)
+
+✅ You must have your Govee API token in the plugin settings
 
 This plugin allows you to control the on/off state for the following Govee switches:
 
 * `H5001` `H5080` `H5081` `H7014`
 
-## Govee Lights (via bluetooth)
+### Lights (Wi-Fi)
 
-This plugin allows you to control the on/off state, brightness and colour for the following Govee RGB strips/bulbs:
-
-* `H6159` `H6181` `H6199`
-
-This is an incomplete list of confirmed models that work via bluetooth connection. If you own a model that isn't on this list, let me know so the model can be tested and added to this list.
-
-## Govee Lights (via API - API token needed)
+✅ You must have your Govee API token in the plugin settings
 
 This plugin allows you to control the on/off state, brightness and colour for the following Govee RGB strips/bulbs:
 
@@ -24,15 +20,29 @@ Your devices will need have a stable connection to your Wi-Fi as this plugin use
 
 There are some light modes in which the plugin is unable to determine the current state and/or control your device. If you experience any issues then enable "Debug Logging" from the plugin settings and useful information will be added to the Homebridge logs.
 
-## Govee Leak Sensors (via HTTP - credentials needed)
+### Lights (Bluetooth)
+
+✅ You must have your Govee username and password in the plugin settings
+
+This plugin allows you to control the on/off state, brightness and colour for the following Govee RGB strips/bulbs:
+
+* `H6159` `H6181` `H6199`
+
+This is an incomplete list of confirmed models that work via bluetooth connection. If you own a model that isn't on this list, let me know so the model can be tested and added to this list.
+
+### Leak Sensors (Wi-Fi)
+
+✅ You must have your Govee username and password in the plugin settings
 
 * `H5054` 
 
-## Govee Thermo-Hygrometer Sensors (via HTTP - credentials needed)
+### Thermo-Hygrometer Sensors (Wi-Fi)
+
+✅ You must have your Govee username and password in the plugin settings
 
 Coming soon
 
-## Govee Thermo-Hygrometer Sensors (via bluetooth)
+### Thermo-Hygrometer Sensors (Bluetooth)
 
 See [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee) for support for the following models:
 
