@@ -71,6 +71,13 @@ I am unable to help finding other scenes or modes that aren't in this list. You 
 
 ### Step 2: Configure The Code
 
-You can use the plugin settings within Homebridge/HOOBS UI to enter the code found above.
+You can use the plugin settings within Homebridge/HOOBS UI to enter the code found above. Within the 'Light Devices' section you should setup an entry for your device and then configure your code as shown:
 
-* The plugin allows for two configured music modes, two configured scenes and two configured DIY modes
+![Example settings screen](https://user-images.githubusercontent.com/43026681/126038631-b73a4cb8-00df-4c60-a1ba-7f3fe9dd6adf.png)
+
+The plugin offers the option for six different codes with a naming scheme for two music modes, two scenes and two DIY modes. This is just a naming scheme for ease - any code can go in any section.
+
+Save your config and restart the plugin.
+
+### Step 3: The Eve App
+
