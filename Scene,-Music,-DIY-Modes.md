@@ -93,6 +93,8 @@ You can create scenes within the Eve app so you can access these Govee modes fro
 
 * Click the 'Automation' tab at the bottom of the app and make sure you are then on the 'Scenes' tab at the top
 * Click on 'Add Scene'
+* Click on 'Add Actions', choose the accessory, and click on the button for the scene and make sure the value is 'ON'
+* Click on 'Add' at the top of the screen
 * Click on 'Next' at the top of the screen
 * Enter a name for the scene (and an icon!) and click on 'Done' at the top of the screen
-* 
+* The scene should now be created and if you open the Home app the scene should be visible in the room where the device is located
