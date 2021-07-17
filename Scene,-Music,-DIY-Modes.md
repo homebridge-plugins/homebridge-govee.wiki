@@ -81,3 +81,18 @@ Save your config and restart the plugin.
 
 ### Step 3: The Eve App
 
+When the plugin restarts, it will add buttons for each of the codes that you have entered in the configuration. These buttons are **only** visible in the Eve app and can be seen when clicking on the corresponding accessory.
+
+The plugin will also add an extra button called 'Colour Mode' that can be used to revert the device back to colour mode.
+
+These buttons are **stateless** which means they do not reflect the current state of the device. Turning one of the buttons ON will simply send a command to the device to switch to this mode. After three seconds, the button will revert back to OFF (although this only seems apparent when refreshing the accessory page).
+
+### Step 4: Creating HomeKit scenes
+
+You can create scenes within the Eve app so you can access these Govee modes from within the Home app itself. From the Eve app:
+
+* Click the 'Automation' tab at the bottom of the app and make sure you are then on the 'Scenes' tab at the top
+* Click on 'Add Scene'
+* Click on 'Next' at the top of the screen
+* Enter a name for the scene (and an icon!) and click on 'Done' at the top of the screen
+* 
