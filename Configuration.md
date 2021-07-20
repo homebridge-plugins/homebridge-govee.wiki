@@ -10,8 +10,8 @@ Add the following to your configuration file in the appropriate place. The follo
 }
 ```
 * ⚠️ The `"platform": "Govee"` line **must not** be changed
-* both `username` and `password` are required if you wish to enable support for certain wifi/bluetooth models
-* `apiKey` is required if you wish to enable support for certain wifi models
+* both `username` and `password` are required for most device models and AWS/BLE connections
+* `apiKey` is required for certain light models
 * See [[Supported Devices]] to see what is required for your device model
 
 ### Obtaining Your API Key
