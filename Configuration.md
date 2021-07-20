@@ -77,7 +77,8 @@ An array of objects to define custom options for your Govee light devices.
 * `label` - This setting has no effect except to help identify this device
 * `deviceId` - Govee Device ID
 * `ignoreDevice` - If <code>true</code>, this accessory will be removed and ignored from HomeKit
-* `enableBT` - If <code>true</code>, the plugin will try and control this device via bluetooth
+* `enableAWS` - If <code>true</code>, the plugin will try and control this device via AWS connection
+* `enableBT` - If <code>true</code>, the plugin will try and control this device via bluetooth connection
 * `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be <code>1</code> or more
 * `adaptiveLightingShift` - The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Set to <code>-1</code> to remove Adaptive Lighting feature. Must be <code>-1</code> or more
 * `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
@@ -118,11 +119,69 @@ Example:
 ```json
 "switchDevices": [
    {
-      "deviceId": "12:AB:A1:C5:A8:99:D2:17",
       "label": "Kitchen Lights",
+      "deviceId": "12:AB:A1:C5:A8:99:D2:17",
       "ignoreDevice": false,
       "showAsType": "outlet",
       "overrideLogging": "debug"
+   }
+]
+```
+
+</td>
+</tr>
+<tr>
+<td><code>leakDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+An array of objects to define custom options for your Govee leak sensor devices.
+* `label` - This setting has no effect except to help identify this device
+* `deviceId` - Govee Device ID
+* `ignoreDevice` - If <code>true</code>, this accessory will be removed and ignored from HomeKit
+* `lowBattThreshold` - HomeKit will set the low battery status for this device when the battery reaches this percentage level. Must be `1` or more
+* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
+
+Example:
+
+```json
+"leakDevices": [
+   {
+      "label": "Bathroom Sensor",
+      "deviceId": "12AB34CD56EF78009F",
+      "ignoreDevice": false,
+      "lowBattThreshold": 15,
+      "overrideLogging": "default"
+   }
+]
+```
+
+</td>
+</tr>
+<tr>
+<td><code>thermoDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>
+
+An array of objects to define custom options for your Govee thermo-hygrometer devices.
+* `label` - This setting has no effect except to help identify this device
+* `deviceId` - Govee Device ID
+* `ignoreDevice` - If <code>true</code>, this accessory will be removed and ignored from HomeKit
+* `lowBattThreshold` - HomeKit will set the low battery status for this device when the battery reaches this percentage level. Must be `1` or more
+* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
+
+Example:
+
+```json
+"thermoDevices": [
+   {
+      "label": "Garden Sensor",
+      "deviceId": "12:AB:A1:C5:A8:99:D2:17",
+      "ignoreDevice": false,
+      "lowBattThreshold": 20,
+      "overrideLogging": "standard"
    }
 ]
 ```
