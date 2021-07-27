@@ -26,7 +26,7 @@ There are some light modes in which the plugin is unable to determine the curren
 
 This plugin allows you to control the on/off state, brightness and colour for the following Govee RGB strips/bulbs:
 
-* `H6053` `H6159` `H6181` `H6199`
+* `H6053` `H6139` `H6141` `H6159` `H6181` `H6199`
 
 This is an incomplete list of confirmed models that work via bluetooth connection. If you own a model that isn't on this list, let me know so the model can be tested and added to this list.
 
