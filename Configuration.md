@@ -1,3 +1,5 @@
+⚠️ It is recommended (and easier) to use the Homebridge/HOOBS UI plugin settings screen to configure the plugin
+
 ## Required Settings
 Add the following to your configuration file in the appropriate place. The following are the basic required fields.
 ```json
@@ -21,8 +23,6 @@ You will need to retrieve an API key which you can obtain through the Govee mobi
 * You'll receive your API key to your Govee registered email address normally within minutes
 
 ## Optional Settings
-
-⚠️ It is easier to use the Homebridge/HOOBS UI to configure these settings
 
 <table>
 <thead>
