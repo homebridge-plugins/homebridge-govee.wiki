@@ -77,7 +77,7 @@ An array of objects to define custom options for your Govee light devices.
 * `label` - This setting has no effect except to help identify this device
 * `deviceId` - Govee Device ID
 * `ignoreDevice` - If <code>true</code>, this accessory will be removed and ignored from HomeKit
-* `enableAWS` - If <code>true</code>, the plugin will try and control this device via AWS connection
+* `disableAWS` - If <code>true</code>, the plugin will disable the AWS connection for this device
 * `enableBT` - If <code>true</code>, the plugin will try and control this device via bluetooth connection
 * `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be <code>1</code> or more
 * `adaptiveLightingShift` - The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Set to <code>-1</code> to remove Adaptive Lighting feature. Must be <code>-1</code> or more
