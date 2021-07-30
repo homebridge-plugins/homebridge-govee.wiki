@@ -3,7 +3,7 @@ If your Govee light supports AWS or bluetooth control, it is possible to setup H
 ### Requirements
 
 * A model that supports AWS or bluetooth control:
-  * For models that support AWS connection, you will need to enable the AWS connection in the configuration
+  * For models that support AWS connection, you will need to make sure you haven't disabled the AWS connection in the configuration
   * For models that support bluetooth control, you will need to enable the bluetooth connection in the configuration
 * The Eve app on your iPhone to create the scenes that will then appear in the Home app
 
