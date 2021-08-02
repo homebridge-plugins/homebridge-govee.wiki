@@ -15,6 +15,6 @@
 
 **Help/About**
 * [[Common Errors]]
-* [Support Request](https://github.com/bwp91/homebridge-deebot/issues/new/choose)
+* [Support Request](https://github.com/bwp91/homebridge-govee/issues/new/choose)
 * [Changelog](https://github.com/bwp91/homebridge-govee/blob/latest/CHANGELOG.md)
 * [About Me](https://github.com/sponsors/bwp91)
