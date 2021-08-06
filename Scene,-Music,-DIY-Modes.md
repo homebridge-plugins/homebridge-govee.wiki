@@ -20,12 +20,12 @@ You will need to find a specific code that you can later enter into the configur
 * Look in the Homebridge/HOOBS log, you should see an **yellow** entry appear like this:
     ```
     [Govee] [Device] the AWS code for this scene/mode is shown on the next line(s):
-    MwUECAAAAAAAAAAAAAAAAAAAADo=
+    MwUECAAAAAAAAAAAAAAAAAAAADo=||pt||opcode
     ```
     or
     ```
     [Govee] [Device] the AWS code for this scene/mode is shown on the next line(s):
-    owABBAGTBv/1AAIA/wAA//X/AjI=,owEA/wAA//UAAgD/AAD/9f8CAF0=,owL/AAD/9QACAP8AAP/w/woAAFM=,o/8A/wAAAAAAAAAAAAAAAAAAAKM=,MwUEhQAAAAAAAAAAAAAAAAAAALc=
+    owABBAGTBv/1AAIA/wAA//X/AjI=,owEA/wAA//UAAgD/AAD/9f8CAF0=,owL/AAD/9QACAP8AAP/w/woAAFM=,o/8A/wAAAAAAAAAAAAAAAAAAAKM=,MwUEhQAAAAAAAAAAAAAAAAAAALc=||pt||op
     ```
 * Copy the entire code which is needed in the next step
 
