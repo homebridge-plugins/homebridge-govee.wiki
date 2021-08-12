@@ -8,7 +8,7 @@
     If the bluetooth does not initially work then you may need to run these commands in the Homebridge terminal:
 
     ```bash
-    sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev
+    sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev pi-bluetooth
     sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
     ```
     #### macOS Systems
