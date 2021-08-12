@@ -85,6 +85,8 @@ When the plugin restarts, it will add buttons for each of the codes that you hav
 
 The plugin will also add an extra button called 'Colour Mode' that can be used to revert the device back to colour mode.
 
+![Eve App](https://user-images.githubusercontent.com/43026681/129170922-466a296b-b098-4cfc-9164-3ef45f48242e.jpg)
+
 These buttons are **stateless** which means they do not reflect the current state of the device. Turning one of the buttons ON will simply send a command to the device to switch to this mode. After three seconds, the button will revert back to OFF (although this only seems apparent when refreshing the accessory page).
 
 ### Step 4: Creating HomeKit scenes
