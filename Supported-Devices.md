@@ -52,3 +52,7 @@ These bluetooth models will show in the plugin but may show old information as t
 See [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee) for support for the following models:
 
 * `H5072` `H5074` `H5075` `H5101` `H5102` `H5179`
+
+### Unsupported
+
+* `H6001`
