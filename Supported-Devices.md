@@ -55,4 +55,4 @@ See [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-go
 
 ### Unsupported
 
-* `H6001`
+* `H5072` `H6001`
