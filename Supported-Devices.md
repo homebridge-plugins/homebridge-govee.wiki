@@ -6,6 +6,14 @@ This plugin allows you to control the on/off state for the following Govee switc
 
 * `H5001` `H5080` `H5081` `H7014`
 
+### Dual Outlets (Wi-Fi)
+
+🛠 You must have your Govee username and password in the plugin settings
+
+This plugin allows you to control the on/off state for both channels for the following Govee switches:
+
+* `H5082`
+
 ### Lights (Wi-Fi)
 
 🛠 You must have your Govee API token in the plugin settings
