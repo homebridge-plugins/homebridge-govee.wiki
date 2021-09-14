@@ -75,7 +75,7 @@ You can use the plugin settings within Homebridge/HOOBS UI to enter the code fou
 
 ![Example settings screen](https://user-images.githubusercontent.com/43026681/126038631-b73a4cb8-00df-4c60-a1ba-7f3fe9dd6adf.png)
 
-The plugin offers the option for ten different codes with a naming scheme for two music modes, four scenes and four DIY modes. This is just a naming scheme for ease - any code can go in any section.
+The plugin offers the option for ten different codes with a naming scheme for two music modes, four scenes four DIY modes and four segmented light modes. This is just a naming scheme for ease - any code can go in any section.
 
 Save your config and restart the plugin.
 
