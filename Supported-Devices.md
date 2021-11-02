@@ -18,6 +18,7 @@ This plugin allows you to control the on/off state for both channels for the fol
 ### Lights (Wi-Fi)
 
 🛠 You must have your Govee API token in the plugin settings
+
 🛠 For faster connection methods it is also recommended to have your Govee email and password in the plugin settings
 
 This plugin allows you to control the on/off state, brightness and colour for the following Govee RGB strips/bulbs:
