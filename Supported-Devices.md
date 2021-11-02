@@ -9,7 +9,7 @@ This plugin allows you to control the on/off state for the following Govee switc
 
 ### Dual Outlets (Wi-Fi)
 
-🛠 You must have your Govee username and password in the plugin settings
+🛠 You must have your Govee email and password in the plugin settings
 
 This plugin allows you to control the on/off state for both channels for the following Govee switches:
 
@@ -18,6 +18,7 @@ This plugin allows you to control the on/off state for both channels for the fol
 ### Lights (Wi-Fi)
 
 🛠 You must have your Govee API token in the plugin settings
+🛠 For faster connection methods it is also recommended to have your Govee email and password in the plugin settings
 
 This plugin allows you to control the on/off state, brightness and colour for the following Govee RGB strips/bulbs:
 
@@ -31,7 +32,7 @@ There are some light modes in which the plugin is unable to determine the curren
 
 ### Lights (Bluetooth)
 
-🛠 You must have your Govee username and password in the plugin settings
+🛠 You must have your Govee email and password in the plugin settings
 
 This plugin allows you to control the on/off state, brightness and colour for the following Govee RGB strips/bulbs:
 
@@ -44,25 +45,25 @@ This is an incomplete list of confirmed models that work via bluetooth connectio
 
 ### Heaters (Wi-Fi)
 
-🛠 You must have your Govee API token in the plugin settings
+🛠 You must have your Govee email and password in the plugin settings
 
 * `H7030`
 
 ### Humidifiers (Wi-Fi)
 
-🛠 You must have your Govee API token in the plugin settings
+🛠 You must have your Govee email and password in the plugin settings
 
 * `H7141`
 
 ### Leak Sensors (Wi-Fi)
 
-🛠 You must have your Govee username and password in the plugin settings
+🛠 You must have your Govee email and password in the plugin settings
 
 * `H5054`
 
 ### Thermo-Hygrometer Sensors (Wi-Fi)
 
-🛠 You must have your Govee username and password in the plugin settings
+🛠 You must have your Govee email and password in the plugin settings
 
 * `H5051`
 * `H5179`
