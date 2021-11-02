@@ -5,7 +5,7 @@ Add the following to your configuration file in the appropriate place. The follo
 ```json
 {
    "name": "Govee",
-   "username": "your-govee-username",
+   "username": "your-govee-email",
    "password": "your-govee-password",
    "apiKey": "your-govee-api-key",
    "platform": "Govee"
