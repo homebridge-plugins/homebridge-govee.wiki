@@ -81,7 +81,7 @@ See [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-go
 * `H5072` `H5074` `H5075`
 * `H5101` `H5102` `H5179`
 
-### Unsupported
+### Unsupported (& Cannot Be Supported)
 
 * `H5072`
 * `H6001`
