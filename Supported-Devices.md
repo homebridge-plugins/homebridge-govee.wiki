@@ -4,7 +4,8 @@
 
 This plugin allows you to control the on/off state for the following Govee switches:
 
-* `H5001` `H5080` `H5081` `H7014`
+* `H5001` `H5080` `H5081`
+* `H7014`
 
 ### Dual Outlets (Wi-Fi)
 
