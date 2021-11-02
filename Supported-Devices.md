@@ -42,6 +42,18 @@ This plugin allows you to control the on/off state, brightness and colour for th
 
 This is an incomplete list of confirmed models that work via bluetooth connection. If you own a model that isn't on this list, let me know so the model can be tested and added to this list.
 
+### Heaters (Wi-Fi)
+
+🛠 You must have your Govee API token in the plugin settings
+
+* `H7030`
+
+### Humidifiers (Wi-Fi)
+
+🛠 You must have your Govee API token in the plugin settings
+
+* `H7141`
+
 ### Leak Sensors (Wi-Fi)
 
 🛠 You must have your Govee username and password in the plugin settings
