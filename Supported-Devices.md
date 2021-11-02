@@ -34,7 +34,9 @@ There are some light modes in which the plugin is unable to determine the curren
 
 This plugin allows you to control the on/off state, brightness and colour for the following Govee RGB strips/bulbs:
 
-* `H6053` `H6102` `H6125` `H6126` `H6127` `H6138` `H6139` `H613A` `H613C` `H6147` `H6170` `H6171` `H6179` `H617C` `H6181` `H61A0` `H7060`
+* `H6053`
+* `H6102` `H6125` `H6126` `H6127` `H6138` `H6139` `H613A` `H613C` `H6147` `H6170` `H6171` `H6179` `H617C` `H6181` `H61A0`
+* `H7060`
 * If your wifi model is listed in the above section and also has bluetooth support then this should also work with the plugin
 
 This is an incomplete list of confirmed models that work via bluetooth connection. If you own a model that isn't on this list, let me know so the model can be tested and added to this list.
@@ -49,18 +51,22 @@ This is an incomplete list of confirmed models that work via bluetooth connectio
 
 🛠 You must have your Govee username and password in the plugin settings
 
-* `H5051` `H5179`
+* `H5051`
+* `H5179`
 
 These bluetooth models will show in the plugin but may show old information as the plugin does not retrieve updates via bluetooth:
 
-* `H5075` `H5150`
+* `H5075`
+* `H5150`
 
 ### Thermo-Hygrometer Sensors (Bluetooth)
 
 See [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee) for support for the following models:
 
-* `H5072` `H5074` `H5075` `H5101` `H5102` `H5179`
+* `H5072` `H5074` `H5075`
+* `H5101` `H5102` `H5179`
 
 ### Unsupported
 
-* `H5072` `H6001`
+* `H5072`
+* `H6001`
