@@ -23,9 +23,9 @@ This plugin allows you to control the on/off state for both channels for the fol
 
 This plugin allows you to control the on/off state, brightness and colour for the following Govee RGB strips/bulbs:
 
-* `H6002` `H6003` `H6008` `H6050` `H6051` `H6052` `H6054` `H6061` `H6062` `H6071` `H6072` `H6073` `H6075` `H6076` `H6083` `H6085` `H6086` `H6089`
-* `H6104` `H6109` `H611A` `H611B` `H611C` `H611Z` `H6110` `H614A` `H614B` `H614C` `H614D` `H614E` `H6117` `H6121` `H6135` `H6137` `H6141` `H6142` `H6143` `H6144` `H6148` `H615A` `H615B` `H615C` `H615D` `H6154` `H6159` `H6160` `H6163` `H6182` `H6188` `H618A` `H618C` `H618E` `H6195` `H6199` `H619A` `H619C` `H619E`
-* `H7005` `H7021` `H7022` `H7050`
+* `H6002` `H6003` `H6008` `H6049` `H6050` `H6051` `H6052` `H6054` `H6059` `H605B` `H6061` `H6062` `H6071` `H6072` `H6073` `H6075` `H6076` `H6083` `H6085` `H6086` `H6087` `H6089`
+* `H6104` `H6109` `H610A` `H611A` `H611B` `H611C` `H611Z` `H6110` `H614A` `H614B` `H614C` `H614D` `H614E` `H6117` `H6121` `H6135` `H6137` `H6141` `H6142` `H6143` `H6144` `H6148` `H615A` `H615B` `H615C` `H615D` `H6154` `H6159` `H6160` `H6163` `H6172` `H6182` `H6188` `H618A` `H618C` `H618E` `H6195` `H6198` `H6199` `H619A` `H619B` `H619C` `H619D` `H619E` `H619Z` `H61A0` 
+* `H7005` `H7021` `H7022` `H7028` `H7050` `H7060`
 
 Your devices will need have a stable connection to your Wi-Fi as this plugin uses the internet to control your devices.
 
@@ -38,8 +38,7 @@ There are some light modes in which the plugin is unable to determine the curren
 This plugin allows you to control the on/off state, brightness and colour for the following Govee RGB strips/bulbs:
 
 * `H6053`
-* `H6102` `H6125` `H6126` `H6127` `H6138` `H6139` `H613A` `H613C` `H613D` `H6147` `H6170` `H6171` `H6179` `H617C` `H6181` `H61A0`
-* `H7060`
+* `H6102` `H6125` `H6126` `H6127` `H6138` `H6139` `H613A` `H613C` `H613D` `H6147` `H6170` `H6171` `H6179` `H617C` `H6181`
 * If your wifi model is listed in the above section and also has bluetooth support then this should also work with the plugin
 
 This is an incomplete list of confirmed models that work via bluetooth connection. If you own a model that isn't on this list, let me know so the model can be tested and added to this list.
@@ -73,6 +72,7 @@ These bluetooth models will show in the plugin but may show old information as t
 
 * `H5075`
 * `H5150`
+* `H5177`
 
 ### Thermo-Hygrometer Sensors (Bluetooth)
 
