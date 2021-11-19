@@ -53,13 +53,13 @@ This is an incomplete list of confirmed models that work via bluetooth connectio
 
 🛠 You must have your Govee email and password in the plugin settings
 
-* `H7141`
+* `H7141` `H7142`
 
 ### Purifiers (Wi-Fi)
 
 🛠 You must have your Govee email and password in the plugin settings
 
-* `H7121`
+* `H7121` `H7122`
 
 ### Leak Sensors (Wi-Fi)
 
