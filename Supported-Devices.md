@@ -39,6 +39,7 @@ This plugin allows you to control the on/off state, brightness and colour for th
 
 * `H6053`
 * `H6102` `H6125` `H6126` `H6127` `H6138` `H6139` `H613A` `H613C` `H613D` `H6147` `H6170` `H6171` `H6179` `H617C` `H6181`
+* `H7090`
 * If your wifi model is listed in the above section and also has bluetooth support then this should also work with the plugin
 
 This is an incomplete list of confirmed models that work via bluetooth connection. If you own a model that isn't on this list, let me know so the model can be tested and added to this list.
