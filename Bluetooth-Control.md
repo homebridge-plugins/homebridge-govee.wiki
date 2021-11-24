@@ -11,6 +11,9 @@
     sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev pi-bluetooth
     sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
     ```
+
+    The second command may need to be run in a direct SSH terminal to the Pi rather than the terminal in the Homebridge UI. Don't be too concerned if it doesn't work.
+
     #### macOS Systems
 
     Unfortunately the bluetooth control does not work on the latest versions of macOS (even if `noble` is correctly installed)
