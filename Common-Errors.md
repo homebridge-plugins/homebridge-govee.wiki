@@ -4,7 +4,7 @@ Here are some of the common errors you may experience with the plugin and how to
 
 Entries in the log may display as:
 
-* `[Govee] Disabling HTTP client as timeout of 10000ms exceeded at createError (/usr/local/lib/node_modules/homebridge-govee/node_modules/axios/lib/core/createError.js:16:15).`
+* `[Govee] Disabling HTTP client as timeout of 10000ms exceeded at ...`
 * `[Govee] Disabling BLE client as no enabled devices configured.`
 * `[Govee] ***** Disabling plugin. *****`
 * `[Govee] ***** No devices found to initialise. *****`
