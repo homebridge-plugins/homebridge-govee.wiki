@@ -17,7 +17,7 @@ This plugin allows you to control the on/off state for both channels for the fol
 
 ### Lights (Wi-Fi)
 
-🛠 You must have your Govee API token in the plugin settings
+🛠 You must have your Govee API token in the plugin settings, and optionally your Govee email and password for better connection support.
 
 🛠 For faster connection methods it is also recommended to have your Govee email and password in the plugin settings
 
