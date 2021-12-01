@@ -3,7 +3,7 @@
 * Your system running Homebridge/HOOBS must have an available bluetooth module
 * Prerequisites for `noble` bluetooth package:
 
-    #### Homebridge RPi Image
+    #### Raspberry Pi & Homebridge RPi Image
 
     If the bluetooth does not initially work then you may need to run these commands in the Homebridge terminal:
 
@@ -14,11 +14,18 @@
 
     The second command may need to be run in a direct SSH terminal to the Pi rather than the terminal in the Homebridge UI. Don't be too concerned if it doesn't work.
 
+    #### Other Debian Systems
+
+    ```bash
+    sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev
+    sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
+    ```
+
     #### macOS Systems
 
     Unfortunately the bluetooth control does not work on the latest versions of macOS (even if `noble` is correctly installed)
 
-    #### Other Systems
+    #### Windows & Other Systems
 
     See the [noble documentation](https://github.com/abandonware/noble#installation) for instructions specific to your system.
 
