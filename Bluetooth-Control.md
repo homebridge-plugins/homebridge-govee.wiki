@@ -23,7 +23,7 @@
 
     #### macOS Systems
 
-    Unfortunately the bluetooth control does not work on the latest versions of macOS (even if `noble` is correctly installed)
+    Unfortunately the bluetooth control does not work on the latest versions of macOS (even if `noble` is correctly installed). It seems that no discovered devices are reported to the plugin, see [noble issue #225](https://github.com/abandonware/noble/issues/225).
 
     #### Windows & Other Systems
 
