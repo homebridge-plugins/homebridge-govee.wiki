@@ -3,7 +3,7 @@
 * Your system running Homebridge/HOOBS must have an available bluetooth module
 * Prerequisites for `noble` bluetooth package:
 
-    #### Raspberry Pi & Homebridge RPi Image
+    #### Raspberry Pi/Homebridge RPi Image/HOOBS Box
 
     If the bluetooth does not initially work then you may need to run these commands in the Homebridge terminal:
 
