@@ -34,6 +34,10 @@
 * You need to enter your Govee username and password into the configuration
 * You need to add an entry for your device in the 'Light Devices' configuration section with at least the device id and the 'Enable BLE Control' ticked
 
+## Finding the Bluetooth Address
+
+TBW
+
 ## Limitations
 
 * Since bluetooth modules on a raspberry pi can only connect to a small number of devices at the same time, the plugin has been designed to make as 'little' use of the module as possible. Each time a device is updated in HomeKit, the plugin will attempt to connect via bluetooth to the device, apply the update, and disconnect again. The plugin does not maintain a long term bluetooth connection with a device.
