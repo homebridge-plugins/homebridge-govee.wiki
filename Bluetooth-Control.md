@@ -42,7 +42,7 @@
 * The log will show all bluetooth devices in range, log entries are marked with `[noble]` followed by the bluetooth address and an identifying name.
 * The tricky part is finding the right entry. The light strip should show up as `[ihoment_HXXXX_XXXX]` or `[govee_HXXXX_XXXX]`.
 * Copy the bluetooth address and paste it in the light setup dialog in the plugin settings.
-* After that restart Homebridge and everything should word flawlessly.
+* After that restart Homebridge and everything should work flawlessly.
 
 ## Limitations
 
