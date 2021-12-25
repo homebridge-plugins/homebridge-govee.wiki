@@ -36,7 +36,11 @@
 
 ## Finding the Bluetooth Address
 
-* The following steps assume that the unresponsive lights were setup following the guide on GitHub and show up in the Homebridge interface and the Home app.
+In most cases the plugin is able to determine the BLE address of your device from the configured device ID. However if you are having issues with the plugin not connecting to the lights, you may need to find and configure the BLE address manually.
+
+⚠️ Note the Device ID is **not** the same as the BLE address of your device
+
+* The following steps assume that the lights were setup following the guide on GitHub and show up in the Homebridge interface and the Home app.
 * To find the correct bluetooth address you have to enable the debug log option in the plugin settings.
 * After enabling the setting and restarting Homebridge try to change the state of the connected light (for example: try turning on the unresponsive LED light strip).
 * The log will show all bluetooth devices in range, log entries are marked with `[noble]` followed by the bluetooth address and an identifying name.
