@@ -72,8 +72,8 @@ This is an incomplete list of confirmed models that work via bluetooth connectio
 
 🛠 You must have your Govee email and password in the plugin settings
 
-* `H5051`
-* `H5179`
+* `H5051` `H5053` `H5071`
+* `H5179` 
 
 ### Thermo-Hygrometer Sensors (Bluetooth)
 
