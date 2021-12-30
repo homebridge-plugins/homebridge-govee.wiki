@@ -40,13 +40,13 @@ In most cases the plugin is able to determine the BLE address of your device fro
 
 ⚠️ Note the Device ID is **not** the same as the BLE address of your device
 
-* The following steps assume that the lights were setup following the guide on GitHub and show up in the Homebridge interface and the Home app.
+* The following steps assume that the light was setup following the guide on GitHub and shows up in the Homebridge interface and the Home app.
 * To find the correct bluetooth address you have to enable the debug log option in the plugin settings.
-* After enabling the setting and restarting Homebridge try to change the state of the connected light (for example: try turning on the unresponsive LED light strip).
+* After enabling the setting and restarting Homebridge, try to change the state of the light (for example: try turning it on/off).
 * The log will show all bluetooth devices in range, log entries are marked with `[noble]` followed by the bluetooth address and an identifying name.
-* The tricky part is finding the right entry. The light strip should show up as `[ihoment_HXXXX_XXXX]` or `[govee_HXXXX_XXXX]`.
+* The tricky part is finding the right entry - the light should show up as `[ihoment_HXXXX_XXXX]` or `[govee_HXXXX_XXXX]`.
 * Copy the bluetooth address and paste it in the light setup dialog in the plugin settings.
-* After that restart Homebridge and everything should work flawlessly.
+* After that restart Homebridge and everything should work!
 
 ## Limitations
 
