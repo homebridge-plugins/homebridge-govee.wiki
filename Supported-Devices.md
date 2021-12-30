@@ -84,5 +84,4 @@ This plugin does not support bluetooth-only sensors. See [homebridge-plugin-gove
 
 ### Unsupported (& Cannot Be Supported)
 
-* `H5072`
-* `H6001`
+* `H6001` (bluetooth commands do not seem to work, can be retried if you let me know in an issue)
