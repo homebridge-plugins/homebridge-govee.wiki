@@ -80,7 +80,12 @@ This is an incomplete list of confirmed models that work via bluetooth connectio
 This plugin does not support bluetooth-only sensors. See [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee) for support for the following models:
 
 * `H5072` `H5074` `H5075`
-* `H5101` `H5102` `H5174` `H5179`
+* `H5101` `H5102` `H5174`
+
+This other plugin may or may not work with other bluetooth-only sensors, including:
+
+* `H5052`
+* `H5100` `H5177`
 
 ### Unsupported (& Cannot Be Supported)
 
