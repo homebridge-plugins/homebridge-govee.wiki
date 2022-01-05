@@ -69,6 +69,8 @@ Finding a bluetooth code can be a little more challenging as the plugin cannot f
 
 I am unable to help finding other scenes or modes that aren't in this list. You can experiment with these codes or find an exact code yourself with some reverse engineering.
 
+Some more bluetooth codes for various models can be seen at [this repo](https://github.com/egold555/Govee-Reverse-Engineering#products).
+
 ### Step 2: Configure The Code
 
 You can use the plugin settings within Homebridge/HOOBS UI to enter the code found above. Within the 'Light Devices' section you should setup an entry for your device and then configure your code as shown:
