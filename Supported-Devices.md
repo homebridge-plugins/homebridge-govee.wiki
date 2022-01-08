@@ -37,7 +37,7 @@ There are some light modes in which the plugin is unable to determine the curren
 
 This plugin allows you to control the on/off state, brightness and colour for the following Govee RGB strips/bulbs:
 
-* `H6053` `H6055`
+* `H6001` `H6005` `H6053` `H6055`
 * `H6102` `H6125` `H6126` `H6127` `H6138` `H6139` `H613A` `H613C` `H613D` `H613E` `H6145` `H6146` `H6147` `H6170` `H6171` `H6179` `H617C` `H6181` `H6196`
 * `H7001` `H7002` `H7010` `H7011` `H7015` `H7016` `H7023` `H7024` `H7090`
 * If your wifi model is listed in the above section and also has bluetooth support then this should also work with the plugin
@@ -86,7 +86,3 @@ This other plugin may or may not work with other bluetooth-only sensors, includi
 
 * `H5052`
 * `H5100` `H5177`
-
-### Unsupported (& Cannot Be Supported)
-
-* `H6001` (bluetooth commands do not seem to work, can be retried if you let me know in an issue)
