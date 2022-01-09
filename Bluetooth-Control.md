@@ -3,7 +3,7 @@
 * Your system running Homebridge/HOOBS must have an available bluetooth module
 * Prerequisites for `noble` bluetooth package:
 
-    #### Raspberry Pi/Homebridge RPi Image/HOOBS Box
+    #### Raspberry Pi/Homebridge RPi Image/HOOBS Box (Raspbian)
 
     If the bluetooth does not initially work then you may need to run these commands in the Homebridge terminal:
 
@@ -12,14 +12,16 @@
     sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
     ```
 
-    The second command may need to be run in a direct SSH terminal to the Pi rather than the terminal in the Homebridge UI. Don't be too concerned if it doesn't work.
+    The second command may need to be run in a direct SSH terminal to the Pi rather than the terminal in the Homebridge/HOOBS UI. Don't be too concerned if it doesn't work.
 
-    #### Other Debian Systems
+    #### HOOBS Box (Debian)/Other Debian Systems
 
     ```bash
     sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev
     sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
     ```
+
+    The second command may need to be run in a direct SSH terminal to the Pi rather than the terminal in the Homebridge/HOOBS UI. Don't be too concerned if it doesn't work.
 
     #### macOS Systems
 
