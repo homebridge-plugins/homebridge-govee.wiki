@@ -48,7 +48,7 @@ This is an incomplete list of confirmed models that work via bluetooth connectio
 
 🛠 You must have your Govee email and password in the plugin settings
 
-* `H7030`
+* `H7130`
 
 ### Humidifiers (Wi-Fi)
 
