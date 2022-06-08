@@ -44,6 +44,12 @@ This plugin allows you to control the on/off state, brightness and colour for th
 
 This is an incomplete list of confirmed models that work via bluetooth connection. If you own a model that isn't on this list, let me know so the model can be tested and added to this list.
 
+### Fans (Wi-Fi)
+
+🛠 You must have your Govee email and password in the plugin settings
+
+* `H7101` `H7111`
+
 ### Heaters (Wi-Fi)
 
 🛠 You must have your Govee email and password in the plugin settings
@@ -54,13 +60,13 @@ This is an incomplete list of confirmed models that work via bluetooth connectio
 
 🛠 You must have your Govee email and password in the plugin settings
 
-* `H7141` `H7142`
+* `H7141` `H7142` `H7160`
 
 ### Purifiers (Wi-Fi)
 
 🛠 You must have your Govee email and password in the plugin settings
 
-* `H7121` `H7122`
+* `H7121` `H7122` `H7123`
 
 ### Leak Sensors (Wi-Fi)
 
