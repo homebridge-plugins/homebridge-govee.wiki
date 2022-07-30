@@ -74,6 +74,8 @@ This is an incomplete list of confirmed models that work via bluetooth connectio
 
 * `H5054`
 
+⚠️ Leak sensors may not current work properly, still in development
+
 ### Thermo-Hygrometer Sensors (Wi-Fi)
 
 🛠 You must have your Govee email and password in the plugin settings
