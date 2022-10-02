@@ -5,9 +5,10 @@
 <th>API Support</th>
 <th>AWS Support</th>
 <th>BLE Support</th>
+<th>HTTP Support</th>
 </thead>
 <tr>
-<td colspan="5">
+<td colspan="6">
 
 ## Switches/Outlets
 
@@ -19,12 +20,14 @@
 <td align="center">🟢</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H5080</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 <td align="center">❓</td>
+<td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -33,6 +36,7 @@
 <td align="center">🟢</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H7014</td>
@@ -40,9 +44,10 @@
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
-<td colspan="5">
+<td colspan="6">
 
 ## Fans
 
@@ -54,6 +59,7 @@
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H7111</td>
@@ -61,9 +67,10 @@
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
-<td colspan="5">
+<td colspan="6">
 
 ## Heaters
 
@@ -75,12 +82,14 @@
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H7131</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
+<td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -89,9 +98,10 @@
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
-<td colspan="5">
+<td colspan="6">
 
 ## Dehumidifiers
 
@@ -103,9 +113,10 @@
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
-<td colspan="5">
+<td colspan="6">
 
 ## Humidifiers
 
@@ -117,12 +128,14 @@
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H7142</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
+<td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -131,9 +144,10 @@
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
-<td colspan="5">
+<td colspan="6">
 
 ## Purifiers
 
@@ -145,12 +159,14 @@
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H7121</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
+<td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -159,6 +175,7 @@
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H7123</td>
@@ -166,6 +183,148 @@
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td colspan="6">
+
+## Kettles
+
+</td>
+</tr>
+<tr>
+<td>H7170</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td colspan="6">
+
+## Leak Sensors
+
+</td>
+</tr>
+<tr>
+<td>H5054</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">⚠️</td>
+</tr>
+<tr>
+<td colspan="6">
+
+## Thermo-Hygrometer Sensors
+
+</td>
+</tr>
+<tr>
+<td>H5051</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>H5052</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">⚠️</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5053</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>H5071</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>H5072</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">⚠️</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5074</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">⚠️</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5075</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">⚠️</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5072</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">⚠️</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5100</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">⚠️</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5102</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">⚠️</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5174</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">⚠️</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5177</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">⚠️</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5179</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 </table>
 
@@ -198,29 +357,3 @@ This plugin allows you to control the on/off state, brightness and colour for th
 
 This is an incomplete list of confirmed models that work via bluetooth connection. If you own a model that isn't on this list, let me know so the model can be tested and added to this list.
 
-### Leak Sensors (Wi-Fi)
-
-🛠 You must have your Govee email and password in the plugin settings
-
-* `H5054`
-
-⚠️ Leak sensors may not current work properly, still in development
-
-### Thermo-Hygrometer Sensors (Wi-Fi)
-
-🛠 You must have your Govee email and password in the plugin settings
-
-* `H5051` `H5053` `H5071`
-* `H5179` 
-
-### Thermo-Hygrometer Sensors (Bluetooth)
-
-This plugin does not support bluetooth-only sensors. See [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee) for support for the following models:
-
-* `H5072` `H5074` `H5075`
-* `H5101` `H5102` `H5174`
-
-This other plugin may or may not work with other bluetooth-only sensors, including:
-
-* `H5052`
-* `H5100` `H5177`
