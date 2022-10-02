@@ -102,18 +102,26 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
-<td>H6046</td>
+<td>H601A</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6046</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
 <td>H6047</td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -135,6 +143,22 @@
 </tr>
 <tr>
 <td>H604B</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H604C</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H604D</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -192,8 +216,24 @@
 <tr>
 <td>H6056</td>
 <td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6057</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6058</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -207,6 +247,14 @@
 </tr>
 <tr>
 <td>H605B</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H605C</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -240,8 +288,8 @@
 <tr>
 <td>H6065</td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -296,6 +344,14 @@
 <tr>
 <td>H6076</td>
 <td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6078</td>
+<td align="center">🔴</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -400,8 +456,8 @@
 <tr>
 <td>H610B</td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -766,6 +822,14 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H6168</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H6170</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
@@ -1000,8 +1064,24 @@
 <tr>
 <td>H61A3</td>
 <td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
+</tr>
+<tr>
+<td>H61A5</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H61A8</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -1016,8 +1096,16 @@
 <tr>
 <td>H61E1</td>
 <td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6601</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -1046,6 +1134,30 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H7006</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7007</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7008</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H7010</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
@@ -1062,6 +1174,22 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H7012</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7013</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H7015</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
@@ -1075,6 +1203,14 @@
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7020</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -1166,6 +1302,30 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H7055</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H705A</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H705B</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H7060</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -1192,8 +1352,8 @@
 <tr>
 <td>H7065</td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -1203,6 +1363,14 @@
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H70B1</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
