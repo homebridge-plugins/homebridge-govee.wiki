@@ -1,3 +1,9 @@
+- LAN Support: No Credentials Needed
+- API Support: Govee API Token Needed
+- AWS Support: Govee Username & Password Needed
+- BLE Support: Govee Username & Password Needed
+- HTTP Support: Govee Username & Password Needed
+
 <table>
 <thead>
 <th>Device</th>
