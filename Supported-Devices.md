@@ -374,6 +374,14 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H6107</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H6109</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
@@ -403,6 +411,14 @@
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6114</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -551,6 +567,14 @@
 </tr>
 <tr>
 <td>H613E</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H613F</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
@@ -726,6 +750,14 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H6161</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H6163</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -791,6 +823,14 @@
 </tr>
 <tr>
 <td>H617C</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H617E</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
