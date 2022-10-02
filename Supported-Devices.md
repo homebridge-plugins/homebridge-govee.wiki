@@ -1,19 +1,173 @@
-### Outlets (Wi-Fi)
+<table>
+<thead>
+<th>Device</th>
+<th>LAN Support</th>
+<th>API Support</th>
+<th>AWS Support</th>
+<th>BLE Support</th>
+</thead>
+<tr>
+<td colspan="5">
 
-🛠 You must have your Govee API token in the plugin settings
+## Switches/Outlets
 
-This plugin allows you to control the on/off state for the following Govee switches:
+</td>
+</tr>
+<tr>
+<td>H5001</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5080</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5081</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7014</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td colspan="5">
 
-* `H5001` `H5080` `H5081`
-* `H7014`
+## Fans
 
-### Dual Outlets (Wi-Fi)
+</td>
+</tr>
+<tr>
+<td>H7101</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7111</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td colspan="5">
 
-🛠 You must have your Govee email and password in the plugin settings
+## Heaters
 
-This plugin allows you to control the on/off state for both channels for the following Govee switches:
+</td>
+</tr>
+<tr>
+<td>H7130</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7131</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7132</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td colspan="5">
 
-* `H5082`
+## Dehumidifiers
+
+</td>
+</tr>
+<tr>
+<td>H7150</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td colspan="5">
+
+## Humidifiers
+
+</td>
+</tr>
+<tr>
+<td>H7141</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7142</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7160</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td colspan="5">
+
+## Purifiers
+
+</td>
+</tr>
+<tr>
+<td>H7120</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7121</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7122</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7123</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+</table>
 
 ### Lights (Wi-Fi)
 
@@ -43,30 +197,6 @@ This plugin allows you to control the on/off state, brightness and colour for th
 * If your wifi model is listed in the above section and also has bluetooth support then this should also work with the plugin
 
 This is an incomplete list of confirmed models that work via bluetooth connection. If you own a model that isn't on this list, let me know so the model can be tested and added to this list.
-
-### Fans (Wi-Fi)
-
-🛠 You must have your Govee email and password in the plugin settings
-
-* `H7101` `H7111`
-
-### Heaters (Wi-Fi)
-
-🛠 You must have your Govee email and password in the plugin settings
-
-* `H7130`
-
-### Humidifiers (Wi-Fi)
-
-🛠 You must have your Govee email and password in the plugin settings
-
-* `H7141` `H7142` `H7160`
-
-### Purifiers (Wi-Fi)
-
-🛠 You must have your Govee email and password in the plugin settings
-
-* `H7121` `H7122` `H7123`
 
 ### Leak Sensors (Wi-Fi)
 
