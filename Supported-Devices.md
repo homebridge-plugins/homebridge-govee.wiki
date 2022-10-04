@@ -60,6 +60,9 @@
 </td>
 </tr>
 <tr>
+<td colspan="6">This list may incorrectly mark some models that are marked as AWS/API compatible as not BLE compatible. Certain wi-fi models are also BLE compatible in which the plugin should be able to control these too.</td>
+</tr>
+<tr>
 <td>H6001</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
