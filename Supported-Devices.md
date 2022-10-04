@@ -1544,6 +1544,9 @@
 </td>
 </tr>
 <tr>
+<td colspan="6">Leak sensors are under construction (again).</td>
+</tr>
+<tr>
 <td>H5054</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
@@ -1557,6 +1560,9 @@
 ## Thermo-Hygrometer Sensors
 
 </td>
+</tr>
+<tr>
+<td colspan="6">See <a href="https://www.npmjs.com/package/homebridge-plugin-govee">homebridge-plugin-govee</a> for BLE-only devices marked with a warning below.</td>
 </tr>
 <tr>
 <td>H5051</td>
