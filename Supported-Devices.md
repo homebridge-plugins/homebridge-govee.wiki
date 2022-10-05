@@ -1544,15 +1544,12 @@
 </td>
 </tr>
 <tr>
-<td colspan="6">Leak sensors are under construction (again).</td>
-</tr>
-<tr>
 <td>H5054</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">⚠️</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td colspan="6">
