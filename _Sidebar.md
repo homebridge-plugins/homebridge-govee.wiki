@@ -11,7 +11,7 @@
   * [[LAN Control]]
   * [[API Control]]
   * [[AWS Control]]
-  * [[BLE Control]]
+  * [BLE Control](https://github.com/bwp91/homebridge-govee/wiki/Bluetooth-Control)
 * [[Scene, Music, DIY Modes]]
 
 **Help/About**
