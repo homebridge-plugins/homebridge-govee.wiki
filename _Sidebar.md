@@ -11,7 +11,7 @@
   * [[LAN Control]]
   * [[API Control]]
   * [[AWS Control]]
-  * [[LE Control]]
+  * [[BLE Control]]
 * [[Scene, Music, DIY Modes]]
 
 **Help/About**
