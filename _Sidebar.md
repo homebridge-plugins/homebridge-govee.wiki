@@ -8,9 +8,10 @@
 **Features**
 * [[Supported Devices]]
 * [[Connection Methods]]
+  * [[LAN Control]]
   * [[API Control]]
   * [[AWS Control]]
-  * [[Bluetooth Control]]
+  * [[LE Control]]
 * [[Scene, Music, DIY Modes]]
 
 **Help/About**
