@@ -1559,9 +1559,6 @@
 </td>
 </tr>
 <tr>
-<td colspan="6">See <a href="https://www.npmjs.com/package/homebridge-plugin-govee">homebridge-plugin-govee</a> for BLE-only devices marked with a warning below.</td>
-</tr>
-<tr>
 <td>H5051</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
@@ -1573,7 +1570,7 @@
 <td>H5052</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">⚠️</td>
+<td align="center">❓</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -1597,7 +1594,7 @@
 <td>H5072</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">⚠️</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -1605,7 +1602,7 @@
 <td>H5074</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">⚠️</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -1613,15 +1610,7 @@
 <td>H5075</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">⚠️</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
-</tr>
-<tr>
-<td>H5072</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
-<td align="center">⚠️</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -1629,7 +1618,15 @@
 <td>H5100</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">⚠️</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5101</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -1637,7 +1634,15 @@
 <td>H5102</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">⚠️</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5103</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -1645,7 +1650,7 @@
 <td>H5174</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">⚠️</td>
+<td align="center">❓</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -1653,7 +1658,7 @@
 <td>H5177</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">⚠️</td>
+<td align="center">❓</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -1661,7 +1666,7 @@
 <td>H5179</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 </tr>
