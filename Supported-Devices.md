@@ -1655,6 +1655,14 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H5106</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H5174</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
