@@ -40,7 +40,7 @@
 <td>H5081</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
-<td align="center">❓</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
