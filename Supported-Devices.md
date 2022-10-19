@@ -45,6 +45,22 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H5082</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5160</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H7014</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
