@@ -28,7 +28,7 @@ Homebridge plugin to integrate Govee devices into HomeKit
 ### Prerequisites
 
 - To use this plugin, you will need to already have [Homebridge](https://homebridge.io) (at least v1.4) or [HOOBS](https://hoobs.org) (at least v4.2) installed. Refer to the links for more information and installation instructions.
-- Whilst it is recommended to use [Node](https://nodejs.org/en/) v16, the plugin supports v14 as per the [Homebridge guidelines](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js).
+- The plugin supports [Node](https://nodejs.org/en/) v14, v16 (recommended) and v18 as per the [Homebridge plugin guidelines](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js).
 - For bluetooth connectivity, it may be necessary to install extra packages on your system, see [Bluetooth Control](https://github.com/bwp91/homebridge-govee/wiki/Bluetooth-Control). Bluetooth works best when using a Raspberry Pi, not been tested on Windows and Mac devices are unsupported.
 
 ### Setup
@@ -63,6 +63,7 @@ Homebridge plugin to integrate Govee devices into HomeKit
 - To the creator/owner of the [govee_api](https://github.com/towlerj/govee_api) library which made the AWS connection possible.
 - To [@alboiuvlad29](https://github.com/alboiuvlad29) who made the LAN connection possible.
 - To [@JeremyDunn](https://github.com/JeremyDunn) for his code from [homebridge-govee-water-detectors](https://github.com/JeremyDunn/homebridge-govee-water-detectors) for leak sensor support.
+- To the creator/owner of the [govee-bt-client](https://www.npmjs.com/package/govee-bt-client) library which made the BLE connection to sensors possible.
 - To the creator of the awesome plugin header logo: [Keryan Belahcene](https://www.instagram.com/keryan.me).
 - To the creators/contributors of [Homebridge](https://homebridge.io) who make this plugin possible.
 
