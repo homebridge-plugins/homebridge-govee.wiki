@@ -1,3 +1,9 @@
+*This page is being updated to reference the new version of the plugin*
+
+*Please see https://github.com/bwp91/homebridge-govee/issues/347#issuecomment-1298005258*
+
+---
+
 If your Govee light supports AWS or bluetooth control, it is possible to setup HomeKit scenes to use different scenes and modes that you have setup in the Govee app. This includes scenes, music mode and DIY modes that you have created.
 
 ### Requirements
