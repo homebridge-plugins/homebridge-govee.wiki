@@ -32,7 +32,7 @@
 <td>H5080</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
-<td align="center">❓</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -46,6 +46,14 @@
 </tr>
 <tr>
 <td>H5082</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5083</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
