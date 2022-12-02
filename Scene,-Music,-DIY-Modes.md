@@ -39,6 +39,8 @@ Finding a BLE code is more challenging as the plugin cannot find this for you.
 
 I am unable to help find scenes or modes that aren't on this list. You can experiment with these codes or find an exact code yourself with some reverse engineering/sniffing.
 
+⚠️ Note that scene codes for a specific mode may vary between different models.
+
 ### Step 2: Configure The Code
 
 You can use the plugin settings within Homebridge/HOOBS UI to enter the code found above. Within the 'Light Devices' section you should set up an entry for your device and then configure your code as shown:
