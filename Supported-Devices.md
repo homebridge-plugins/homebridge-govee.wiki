@@ -1,4 +1,4 @@
-- LAN Support: No Credentials Needed
+- LAN Support: No Credentials Needed (requires compatible model hardware version)
 - API Support: Govee API Token Needed
 - AWS Support: Govee Username & Password Needed
 - BLE Support: Govee Username & Password Needed
@@ -208,7 +208,7 @@
 </tr>
 <tr>
 <td>H6051</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -272,7 +272,7 @@
 </tr>
 <tr>
 <td>H6059</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -360,7 +360,7 @@
 </tr>
 <tr>
 <td>H6073</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -472,7 +472,7 @@
 </tr>
 <tr>
 <td>H6109</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -680,7 +680,7 @@
 </tr>
 <tr>
 <td>H6142</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -776,7 +776,7 @@
 </tr>
 <tr>
 <td>H6154</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td>H615B</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -808,7 +808,7 @@
 </tr>
 <tr>
 <td>H615C</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -832,7 +832,7 @@
 </tr>
 <tr>
 <td>H6160</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -944,7 +944,7 @@
 </tr>
 <tr>
 <td>H6182</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -984,7 +984,7 @@
 </tr>
 <tr>
 <td>H618F</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -992,7 +992,7 @@
 </tr>
 <tr>
 <td>H6195</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -1240,7 +1240,7 @@
 </tr>
 <tr>
 <td>H7020</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
