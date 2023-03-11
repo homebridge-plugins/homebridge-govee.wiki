@@ -3,7 +3,6 @@
 * [[Configuration]]
 * [[Beta Version]]
 * [[Node Version]]
-* [[Uninstallation]]
 
 **Features**
 * [[Supported Devices]]
