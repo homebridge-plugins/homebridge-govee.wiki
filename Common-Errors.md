@@ -1,5 +1,26 @@
 Here are some of the common errors you may experience with the plugin and how to resolve.
 
+## Brightness Issues
+
+For some Govee light models, they may be a scaling issue with the brightness. You may find that turning the brightness to 100% shows as 39% in the Home app. To fix:
+
+- In the plugin settings in the 'Light Devices' section, enter the device ID and label for the device (this can be found in the Homebridge log when the plugin starts (this can be found in the Homebridge log when the plugin starts (skip this step if you already have an entry for your light configured)
+- Check the 'AWS Brightness No Scale' option (note this option will not appear until the step above has been completed)
+- Restart the plugin (or Homebridge)
+
+## Colour Issues
+
+Different Govee light models use different commands to send colour updates. The plugin default is a command called `colorwc` which seems to be used by most newer models. Some older models use a different command. You need to use the plugin settings to change which mode is used per device.
+
+- In the plugin settings in the 'Light Devices' section, enter the device ID and label for the device (this can be found in the Homebridge log when the plugin starts (skip this step if you already have an entry for your light configured)
+- Find the 'AWS Colour Mode' option and choose the `{r, g, b}` option
+- Restart the plugin (or Homebridge)
+- Try and control colour from the Home app - if this works then great!
+- If the above step still does not control colour properly, return to the settings and try the `{red, green, blue}` option
+- Restart the plugin (or Homebridge)
+- Try and control colour from the Home app - if this works then great!
+- If after trying all the options and colour control still does not work, please create an issue on this repository
+
 ## No Devices Error
 
 Entries in the log may display as:
@@ -10,25 +31,3 @@ Entries in the log may display as:
 * `[Govee] ***** No devices found to initialise. *****`
 
 It has been reported that simply changing your Govee password in the Govee app, then updating your password in the plugin configuration can solve this error. It is unknown why this happens.
-
-## Refresh Error
-
-Entries in the log may display as:
-
-* `[Device] could not be refreshed as a problem occurred with the Govee server, will try again.`
-
-This message appears in the log when the plugin (i.e. your Homebridge instance) has difficulty communicating with the Govee servers for the device sync that occurs in the background every 15 seconds (unless configured differently). It is very normal to see this message every now and then in the log, and is of no concern, since the plugin will try the connection and device sync on the next 'run'.
-
-If you see this message appear multiple times in a short period of time it could be due to:
-
-* Your internet connection being down or for some reason not being able to access the Govee server
-* The Govee server having an temporary issue
-
-## 401 Error
-
-Entries in the log may display as:
-
-* `Request failed with status code 401`
-* `Invalid Govee API key`
-
-This error is due to an invalid Govee API key. To resolve, you should verify you have entered the correct API key from your email from Govee, and if you no longer have this email you can use the Govee app to request a new API key at any time.
