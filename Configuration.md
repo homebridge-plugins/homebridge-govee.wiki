@@ -7,20 +7,10 @@ Add the following to your configuration file in the appropriate place. The follo
    "name": "Govee",
    "username": "your-govee-email",
    "password": "your-govee-password",
-   "apiKey": "your-govee-api-key",
    "platform": "Govee"
 }
 ```
 * ⚠️ The `"platform": "Govee"` line **must not** be changed
-* both `username` and `password` are required for most device models and AWS/BLE connections
-* `apiKey` is required for certain light models
-* See [[Supported Devices]] to see what is required for your device model
-
-### Obtaining Your API Key
-You will need to retrieve an API key which you can obtain through the Govee mobile app.
-* Go to your account tab → "About us" → "Apply for API key"
-* Fill out your name and your reason - I'm sure "Control through Homebridge" would be sufficient
-* You'll receive your API key to your Govee registered email address normally within minutes
 
 ## Optional Settings
 
