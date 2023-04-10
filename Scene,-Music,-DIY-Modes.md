@@ -1,6 +1,6 @@
 If your Govee light supports AWS or BLE control, it is possible to set up HomeKit scenes to use different scenes and modes that you have set up in the Govee app. This includes scenes, music mode and DIY modes that you have created.
 
-⚠️ Note that this guide refers to plugin v7.4.0 or later. I can help with converting 'old-style' AWS and BLE codes to the new format - please open an issue.
+⚠️ This does not currently work for all models.
 
 ### Requirements
 
