@@ -42,9 +42,10 @@
 - This 'Tap to Run' action is now saved and you can exit the Govee app
 - Restart the `homebridge-govee` plugin and watch the logs as it restarts - you should see an entry with the accessory name and the 'Tap to Run' name from the earlier step:
     ```
-    [Govee] [Desk Lamp] [Sunrise Scene] owABCwcJAGQAAAAIDIsA/0hJSvg=,owFLTE1OT1BRUlMMABKJbG1ub34=,owJwcXJzdHV2dwz/GfRgYWJjZNs=,owNlZmdoaWprDN400lRVVldYWfE=,owRaW1xdXl8Y/wAAAAECAwQFBkY=,owUHCAkKCwwNDg8QERITFBUWF6E=,owYY/38AGBkaGxwdHh8gISIjJBk=,owclJicoKSorLC0uLxj//wAwMZk=,owgyMzQ1Njc4OTo7PD0+P0BBQuk=,owlDREVGRwwAAP94eXp7fH1+fxo=,o/+AgYKDAAAAAAAAAAAAAAAAAFw=,MwUELAEAAAAAAAAAAAAAAAAAAB8=
+    [Govee] [Desk Lamp] [Sunrise Scene] [AWS] owABCwcJAGQAAAAIDIsA/0hJSvg=,owFLTE1OT1BRUlMMABKJbG1ub34=,owJwcXJzdHV2dwz/GfRgYWJjZNs=,owNlZmdoaWprDN400lRVVldYWfE=,owRaW1xdXl8Y/wAAAAECAwQFBkY=,owUHCAkKCwwNDg8QERITFBUWF6E=,owYY/38AGBkaGxwdHh8gISIjJBk=,owclJicoKSorLC0uLxj//wAwMZk=,owgyMzQ1Njc4OTo7PD0+P0BBQuk=,owlDREVGRwwAAP94eXp7fH1+fxo=,o/+AgYKDAAAAAAAAAAAAAAAAAFw=,MwUELAEAAAAAAAAAAAAAAAAAAB8=
     ```
-- Copy the scene code - in the example above it is everything from the first `o` to the last `=`
+- Copy the scene code from the `[AWS]` line - in the example above it is everything from the first `o` to the last `=`
+  - The `[BLE]` line may show for future purposes, but is currently unused by the plugin
 - Paste this code into one of the configuration boxes as per the [guide below](https://github.com/bwp91/homebridge-govee/wiki/Scene%2C-Music%2C-DIY-Modes/_edit#step-2-configure-the-code) starting at `Step 2: Configure The Code` and continue in this section
 - Once the scene is working via the Eve app, you can delete the 'Tap to Run' you made in the Govee app
 - You can repeat this process for different scenes you wish to set up
