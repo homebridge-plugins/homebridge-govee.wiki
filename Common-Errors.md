@@ -21,6 +21,22 @@ Different Govee light models use different commands to send colour updates. The 
 - Try and control colour from the Home app - if this works then great!
 - If after trying all the options and colour control still does not work, please create an issue on this repository
 
+## Bluetooth Module Not Found Error
+
+Entry in the log may display as:
+
+```
+[Govee] [BLE] disabling client as Cannot find package '@abandonware/bluetooth-hci-socket' imported from /.../platform.js at new NodeError (node:internal/errors:399:5).
+```
+
+Solution:
+
+* SSH into your system, enter into the root plugin directory (where it is installed - the folder with a `package.json` file) and run the following command:
+
+    ```bash
+    sudo npm i -g @abandonware/bluetooth-hci-socket
+    ```
+
 ## No Devices Error
 
 Entries in the log may display as:
