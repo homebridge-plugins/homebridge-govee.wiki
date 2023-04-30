@@ -1,6 +1,6 @@
-### v9 Beta Version
+## v9 Beta Version
 
-The upcoming v9 of the plugin changes how scene codes are found and configured. This is to:
+⚠️ The upcoming v9 of the plugin changes how scene codes are found and configured. This is to:
 
 - make finding scene codes straightforward and reliable
 - allow scene codes to be sent via LAN mode
@@ -8,7 +8,7 @@ The upcoming v9 of the plugin changes how scene codes are found and configured. 
 
 Instructions coming soon
 
-### v8 Current Version
+## v8 Current Version
 
 If your Govee light supports AWS or BLE control, it is possible to set up HomeKit scenes to use different scenes and modes that you have set up in the Govee app. This includes scenes, music mode and DIY modes that you have created.
 
