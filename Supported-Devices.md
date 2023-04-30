@@ -1,4 +1,4 @@
-- LAN Support: No Credentials Needed (requires compatible model hardware version)
+- LAN Support: No Credentials Needed (but easier with Govee username & password, requires compatible model hardware version)
 - AWS Support: Govee Username & Password Needed
 - BLE Support: Govee Username & Password Needed
 - HTTP Support: Govee Username & Password Needed
