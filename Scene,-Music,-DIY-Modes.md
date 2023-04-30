@@ -7,6 +7,8 @@
 - bring some consistency to how the plugin handles scenes
 - the method allows for finding bluetooth codes too which could eventually be implemented into the plugin
 
+---
+
 > **Note**
 > The steps in the Govee app are to create a 'Tap to Run' command for the scene you wish to integrate. Once you have found the scene code within the Homebridge log, you can delete the 'Tap to Run' command in the Govee app
 
