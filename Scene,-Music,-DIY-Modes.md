@@ -4,8 +4,8 @@
 
 - make finding scene codes straightforward and reliable
 - allow scene codes to be sent via LAN mode
+- allow scene codes to be sent via BLE mode (separate scene code required - see docs)
 - bring some consistency to how the plugin handles scenes
-- the method allows for finding bluetooth codes too which could eventually be implemented into the plugin
 
 ---
 
@@ -40,13 +40,16 @@
     <img src="https://user-images.githubusercontent.com/43026681/235348258-1406111d-bf7b-4c1d-bf36-f6c2f923d795.jpeg" width="400">
 
 - This 'Tap to Run' action is now saved and you can exit the Govee app
-- Restart the `homebridge-govee` plugin and watch the logs as it restarts - you should see an entry with the accessory name and the 'Tap to Run' name from the earlier step:
+- Restart the `homebridge-govee` plugin and watch the logs as it restarts - you should see an entry (or entries) with the accessory name and the 'Tap to Run' name from the earlier step:
     ```
     [Govee] [Desk Lamp] [Sunrise Scene] [AWS] owABCwcJAGQAAAAIDIsA/0hJSvg=,owFLTE1OT1BRUlMMABKJbG1ub34=,owJwcXJzdHV2dwz/GfRgYWJjZNs=,owNlZmdoaWprDN400lRVVldYWfE=,owRaW1xdXl8Y/wAAAAECAwQFBkY=,owUHCAkKCwwNDg8QERITFBUWF6E=,owYY/38AGBkaGxwdHh8gISIjJBk=,owclJicoKSorLC0uLxj//wAwMZk=,owgyMzQ1Njc4OTo7PD0+P0BBQuk=,owlDREVGRwwAAP94eXp7fH1+fxo=,o/+AgYKDAAAAAAAAAAAAAAAAAFw=,MwUELAEAAAAAAAAAAAAAAAAAAB8=
+    [Govee] [Desk Lamp] [Sunrise Scene] [BLE] MwUELAEAAAAAAAAAAAAAAAAAAB8=
     ```
-- Copy the scene code from the `[AWS]` line - in the example above it is everything from the first `o` to the last `=`
-  - The `[BLE]` line may show for future purposes, but is currently unused by the plugin
-- Paste this code into one of the configuration boxes as per the [guide below](https://github.com/bwp91/homebridge-govee/wiki/Scene%2C-Music%2C-DIY-Modes/_edit#step-2-configure-the-code) starting at `Step 2: Configure The Code` and continue in this section
+- Depending on what modes your model supports, you may only see one of these lines.
+  - The `[AWS]` line is the scene code for the cloud - in the example above it is everything from the first `o` to the last `=`
+  - The `[BLE]` line is the scene code for bluetooth - in the example above it is much shorter than the cloud code
+- Paste one or both of these codes into the configuration boxes as per the [guide below](https://github.com/bwp91/homebridge-govee/wiki/Scene%2C-Music%2C-DIY-Modes/_edit#step-2-configure-the-code) starting at `Step 2: Configure The Code` and continue in this section
+  - Note, since the screenshot, the UI has been updated to make it clear where to put the AWS and BLE code for a single Govee mode
 - Once the scene is working via the Eve app, you can delete the 'Tap to Run' you made in the Govee app
 - You can repeat this process for different scenes you wish to set up
 
