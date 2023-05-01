@@ -1,19 +1,24 @@
-## v9 Beta Version
+If your Govee light supports AWS or BLE control, it is possible to set up HomeKit scenes to use different scenes and modes that you have set up in the Govee app. This includes scenes, music mode and DIY modes that you have created.
 
-⚠️ The upcoming v9 of the plugin changes how scene codes are found and configured. This is to:
+⚠️ This does not currently work for all models.
+### 
+
+## (Plugin v9) Step 1: Finding The Code
+
+The new v9 of the plugin changes how scene codes are found and configured. This is to:
 
 - make finding scene codes straightforward and reliable
 - allow scene codes to be sent via LAN mode
 - allow scene codes to be sent via BLE mode (separate scene code required - see docs)
 - bring some consistency to how the plugin handles scenes
 
----
-
 > **Note**
 > The steps in the Govee app are to create a 'Tap to Run' command for the scene you wish to integrate. Once you have found the scene code within the Homebridge log, you can delete the 'Tap to Run' command in the Govee app
 
 > **Note**
 > You must have your Govee username and password in the plugin configuration for this to work
+
+Instructions:
 
 - Make sure you have the latest version of the Govee app installed on your mobile
 - Open the Govee app and navigate to the home icon in the bottom menu and then the 'Home' tab at the very top (next to 'Device' and 'Automation')
@@ -48,23 +53,12 @@
 - Depending on what modes your model supports, you may only see one of these lines.
   - The `[AWS]` line is the scene code for the cloud - in the example above it is everything from the first `o` to the last `=`
   - The `[BLE]` line is the scene code for bluetooth - in the example above it is much shorter than the cloud code
-- Paste one or both of these codes into the configuration boxes as per the [guide below](https://github.com/bwp91/homebridge-govee/wiki/Scene%2C-Music%2C-DIY-Modes/_edit#step-2-configure-the-code) starting at `Step 2: Configure The Code` and continue in this section
+- Paste one or both of these codes into the configuration boxes as per the [guide below](https://github.com/bwp91/homebridge-govee/wiki/Scene%2C-Music%2C-DIY-Modes/#step-2-configure-the-code) starting at `Step 2: Configure The Code` and continue in this section
   - Note, since the screenshot, the UI has been updated to make it clear where to put the AWS and BLE code for a single Govee mode
 - Once the scene is working via the Eve app, you can delete the 'Tap to Run' you made in the Govee app
 - You can repeat this process for different scenes you wish to set up
 
-## v8 Current Version
-
-If your Govee light supports AWS or BLE control, it is possible to set up HomeKit scenes to use different scenes and modes that you have set up in the Govee app. This includes scenes, music mode and DIY modes that you have created.
-
-⚠️ This does not currently work for all models.
-
-### Requirements
-
-* A model that supports AWS or BLE control (for BLE control you will need to enable this in the plugin configuration)
-* The Eve app on your iPhone to create the scenes that will then appear in the Home app
-
-### Step 1: Finding The Code
+## (Plugin v8) Step 1: Finding The Code
 
 You will need to find a specific code that you can enter into the configuration for each scene that you want to create. The code is the same for AWS and BLE control, however, finding the code is much easier if the model supports AWS (wifi).
 
@@ -98,7 +92,7 @@ I am unable to help find scenes or modes that aren't on this list. You can exper
 
 ⚠️ Note that scene codes for a specific mode may vary between different models.
 
-### Step 2: Configure The Code
+## Step 2: Configure The Code
 
 You can use the plugin settings within Homebridge/HOOBS UI to enter the code found above. Within the 'Light Devices' section you should set up an entry for your device and then configure your code as shown:
 
@@ -108,7 +102,7 @@ The plugin offers the option for ten different codes with a naming scheme for tw
 
 Save your config and restart the plugin.
 
-### Step 3: The Eve App
+## Step 3: The Eve App
 
 When the plugin restarts, it will add buttons for each of the codes that you have entered in the configuration. These buttons are **only** visible in the Eve app and can be seen when clicking on the corresponding accessory.
 
@@ -118,7 +112,7 @@ The plugin will also add an extra button called 'Colour Mode' that can be used t
 
 These buttons are **stateless** which means they do not reflect the current state of the device. Turning one of the buttons ON will simply send a command to the device to switch to this mode. After three seconds, the button will revert back to OFF (although this only seems apparent when refreshing the accessory page).
 
-### Step 4: Creating HomeKit scenes
+## Step 4: Creating HomeKit scenes
 
 You can create scenes within the Eve app so you can access these Govee modes from within the Home app itself. From the Eve app:
 
