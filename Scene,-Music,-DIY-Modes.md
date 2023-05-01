@@ -52,6 +52,7 @@ Instructions:
     ```
 - Depending on what modes your model supports, you may only see one of these lines.
   - The `[AWS]` line is the scene code for the cloud - in the example above it is everything from the first `o` to the last `=`
+    - If multiple `[AWS]` lines appear, please follow this guide for one of the codes, and if it doesn't work then try another one
   - The `[BLE]` line is the scene code for bluetooth - in the example above it is much shorter than the cloud code
 - Paste one or both of these codes into the configuration boxes as per the [guide below](https://github.com/bwp91/homebridge-govee/wiki/Scene%2C-Music%2C-DIY-Modes/#step-2-configure-the-code) starting at `Step 2: Configure The Code` and continue in this section
   - Note, since the screenshot, the UI has been updated to make it clear where to put the AWS and BLE code for a single Govee mode
