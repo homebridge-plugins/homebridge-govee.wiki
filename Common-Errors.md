@@ -37,6 +37,10 @@ Solution:
     sudo npm i -g @abandonware/bluetooth-hci-socket
     ```
 
+## OpenSSL Errors
+
+This plugin requires OpenSSL to be installed to be able to create certificate files to access the AWS connection method. A separate wiki page exists for OpenSSL issues - see [[OpenSSL]].
+
 ## No Devices Error
 
 Entries in the log may display as:
