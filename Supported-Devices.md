@@ -1514,8 +1514,8 @@
 <tr>
 <td>H5177</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
 <td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
