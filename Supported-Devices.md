@@ -1149,6 +1149,13 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H7033</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H7041</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
@@ -1302,6 +1309,13 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H7135</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td colspan="6">
 
 ## Dehumidifiers
@@ -1321,6 +1335,13 @@
 ## Humidifiers
 
 </td>
+</tr>
+<tr>
+<td>H7140</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H7141</td>
