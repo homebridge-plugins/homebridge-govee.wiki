@@ -3,3 +3,13 @@
 ### Windows
 
 https://github.com/bwp91/homebridge-govee/issues/405#issuecomment-1513506027
+
+### Docker (Alpine Linux)
+
+Run this within your container:
+
+```bash
+$ apk add openssl
+```
+
+Source: https://github.com/bwp91/homebridge-govee/issues/386#issuecomment-1346748638
