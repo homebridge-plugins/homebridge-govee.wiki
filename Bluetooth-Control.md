@@ -1,44 +1,17 @@
-## System Requirements
+## Bluetooth Requirements
 
-* Your system running Homebridge/HOOBS must have an available bluetooth module
-* Prerequisites for `noble` bluetooth package:
+See the `Bluetooth Plugins` wiki article in the Homebridge wiki for more information about setting up BLE control on your system:
 
-    #### Raspberry Pi/Homebridge RPi Image/HOOBS Box (Raspbian)
-
-    If the bluetooth does not initially work then you may need to run these commands in the Homebridge terminal:
-
-    ```bash
-    sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev pi-bluetooth
-    sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
-    ```
-
-    The second command may need to be run in a direct SSH terminal to the Pi rather than the terminal in the Homebridge/HOOBS UI. Don't be too concerned if it doesn't work.
-
-    #### HOOBS Box (Debian)/Other Debian Systems
-
-    ```bash
-    sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev
-    sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
-    ```
-
-    The second command may need to be run in a direct SSH terminal to the Pi rather than the terminal in the Homebridge/HOOBS UI. Don't be too concerned if it doesn't work.
-
-    #### macOS Systems
-
-    Unfortunately the bluetooth control does not work on the latest versions of macOS (even if `noble` is correctly installed). It seems that no discovered devices are reported to the plugin, see [noble issue #225](https://github.com/abandonware/noble/issues/225).
-
-    #### Windows & Other Systems
-
-    See the [noble documentation](https://github.com/abandonware/noble#installation) for instructions specific to your system.
+- https://github.com/homebridge/homebridge/wiki/Bluetooth-Plugins
 
 ## Plugin Setup
 
 * You need to enter your Govee username and password into the configuration
 * You need to add an entry for your device in the 'Light Devices' configuration section with at least the device id and the 'Enable BLE Control' ticked
 
-## Finding the Bluetooth Address
+### Finding the Bluetooth Address
 
-In most cases the plugin is able to determine the BLE address of your device from the configured device ID. However if you are having issues with the plugin not connecting to the lights, you may need to find and configure the BLE address manually.
+In most cases, the plugin is able to determine the BLE address of your device from the configured device ID. However if you are having issues with the plugin not connecting to the lights, you may need to find and configure the BLE address manually.
 
 ⚠️ Note the Device ID is **not** the same as the BLE address of your device
 
@@ -50,7 +23,7 @@ In most cases the plugin is able to determine the BLE address of your device fro
 * Copy the bluetooth address and paste it in the light setup dialog in the plugin settings.
 * After that restart Homebridge and everything should work!
 
-## Limitations
+### Limitations
 
 * Since bluetooth modules on a raspberry pi can only connect to a small number of devices at the same time, the plugin has been designed to make as 'little' use of the module as possible. Each time a device is updated in HomeKit, the plugin will attempt to connect via bluetooth to the device, apply the update, and disconnect again. The plugin does not maintain a long term bluetooth connection with a device.
 * Bluetooth control can be temperamental - sometimes the connection can be ended before any update is applied.
