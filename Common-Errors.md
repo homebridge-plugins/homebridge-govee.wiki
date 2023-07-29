@@ -23,9 +23,9 @@ Different Govee light models use different commands to send colour updates. The 
 
 ## No Connection Method
 
-Entry in the log may display as:
+Coming soon
 
-## Coming soon
+## Bluetooth Module Not Found Error
 
 Entry in the log may display as:
 
