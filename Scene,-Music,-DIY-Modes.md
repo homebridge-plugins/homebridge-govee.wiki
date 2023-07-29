@@ -63,11 +63,17 @@ Instructions:
 
 You can use the plugin settings within Homebridge/HOOBS UI to enter the code found above. Within the 'Light Devices' section you should set up an entry for your device and then configure your code as shown:
 
-![Example settings screen](https://user-images.githubusercontent.com/43026681/205326763-c456012b-9e64-4c8f-a5e0-f2b6f67bd26f.png)
+![Example settings screen](https://github.com/bwp91/homebridge-govee/assets/43026681/597d78a6-4b06-407f-be2c-07872be8001d)
+
+You can enter an AWS code and/or a BLE code for each scene. You can also choose whether to expose this scene as:
+- an Eve button which can be used to create HomeKit scenes (see next section)
+- an Accessory (HomeKit) switch within the accessory
 
 The plugin offers the option for ten different codes with a naming scheme for two music modes, four scenes four DIY modes and four segmented light modes. This is just a naming scheme for ease - any code can go in any section.
 
 Save your config and restart the plugin.
+
+The next two steps are only needed if you do not expose the scene as an `Accessory Switch`.
 
 ## Step 3: The Eve App
 
