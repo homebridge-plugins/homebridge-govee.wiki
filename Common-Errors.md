@@ -31,9 +31,9 @@ Entry in the log may display as:
 
 The plugin uses different connection methods to try and control any accessory, depending on your configuration and what the device supports. The plugin will try in the following order:
 
-- [[LAN Control|LAN-Control]]: (local control) if the device supports it, the device has it enabled, and the option has not been disabled in the config
-- [[AWS Control|AWS-Control]]: (cloud control) if the device supports it, and the option has not been disabled in the config
-- [[BLE Control|Bluetooth-Control]]: (bluetooth control) if the device supports it, BLE is set up on your platform correctly, and the option has been enabled in the config
+- [[LAN (local) Control|LAN-Control]]: if the device supports it, the device has it enabled, and the option has not been disabled in the config
+- [[AWS (cloud) Control|AWS-Control]]: if the device supports it, and the option has not been disabled in the config
+- [[BLE (bluetooth) Control|Bluetooth-Control]]: if the device supports it, BLE is set up on your platform correctly, and the option has been enabled in the config
 
 Receiving this connection error means that none of these were successful when you tried to control the device.
 
