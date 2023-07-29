@@ -23,7 +23,29 @@ Different Govee light models use different commands to send colour updates. The 
 
 ## No Connection Method
 
-Coming soon
+Entry in the log may display as:
+
+```
+[Govee] [Device] could not be updated as no connection method available, see https://shorturl.at/eCN04 for more info.
+```
+
+The plugin uses different connection methods to try and control any accessory, depending on your configuration and what the device supports. The plugin will try in the following order:
+
+- [[LAN Control|LAN-Control]]: if the device supports it, the device has it enabled, and the option has not been disabled in the config
+- [[AWS Control|AWS-Control]]: if the device supports it, and the option has not been disabled in the config
+- [[BLE Control|BLE-Control]]: if the device supports it, BLE is set up on your platform correctly, and the option has been enabled in the config
+
+Receiving this connection error means that none of these were successful when you tried to control the device.
+
+The best way to debug this is to restart the plugin and watch the plugin setup logs, especially around these entries:
+
+```
+[Govee] [HTTP] client enabled and found X device(s).
+[Govee] [AWS] client enabled.
+[Govee] [BLE] client enabled.
+```
+
+You will likely see some sort of error here instead, which will most likely be the reason why controlling devices is not working.
 
 ## Bluetooth Module Not Found Error
 
