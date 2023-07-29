@@ -988,6 +988,13 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H61BE</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H61C3</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -1087,6 +1094,13 @@
 </tr>
 <tr>
 <td>H7016</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7019</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
