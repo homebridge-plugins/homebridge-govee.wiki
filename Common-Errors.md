@@ -21,7 +21,11 @@ Different Govee light models use different commands to send colour updates. The 
 - Try and control colour from the Home app - if this works then great!
 - If after trying all the options and colour control still does not work, please create an issue on this repository
 
-## Bluetooth Module Not Found Error
+## No Connection Method
+
+Entry in the log may display as:
+
+## Coming soon
 
 Entry in the log may display as:
 
