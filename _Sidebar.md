@@ -1,7 +1,7 @@
 **Setup**
 * [[Installation]]
 * [[Configuration]]
-* [[Beta Version]]
+* [Beta Version](https://github.com/homebridge/homebridge/wiki/How-to-Install-Alternate-Plugin-Versions)
 * [[Node Version]]
 
 **Features**
