@@ -1739,13 +1739,6 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
-<td>H7105</td>
-<td align="center">🔴</td>
-<td align="center">🟢</td>
-<td align="center">❓</td>
-<td align="center">🔴</td>
-</tr>
-<tr>
 <td>H805A</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
