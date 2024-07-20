@@ -1,7 +1,10 @@
-- LAN Support: No Credentials Needed (but easier with Govee username & password, requires compatible model hardware version)
-- AWS Support: Govee Username & Password Needed
-- BLE Support: Govee Username & Password Needed
-- HTTP Support: Govee Username & Password Needed
+- This is a list of models that the plugin currently supports (last updated 2024-07-20)
+- New light models can normally be added easily, other device types may take a bit longer to implement (you must already own the model)
+- Guide to connection methods:
+  - `LAN` Support: No Credentials Needed (but easier with Govee username & password, requires compatible model hardware version)
+  - `AWS` Support: Govee Username & Password Needed
+  - `BLE` Support: Govee Username & Password Needed
+  - `HTTP` Support: Govee Username & Password Needed
 
 <table>
 <thead>
