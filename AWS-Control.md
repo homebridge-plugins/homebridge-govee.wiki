@@ -29,7 +29,7 @@ You will see the following warning in your Homebridge logs:
    }
    ```
 
-   If using the Homebridge UI, you can enter the code in the **Code** field in the plugin settings, just under the username and password settings.
+   If using the Homebridge UI, you can enter the code in the **Govee 2FA Code** field in the plugin settings, just under the username and password settings.
 
 3. **Restart Homebridge** - The plugin will include the verification code in the login request. If the code is valid, authentication will succeed and the session token will be cached for future use.
 
