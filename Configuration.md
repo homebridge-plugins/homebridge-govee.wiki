@@ -1,7 +1,11 @@
-⚠️ It is recommended (and easier) to use the Homebridge/HOOBS UI plugin settings screen to configure the plugin
+⚠️ It is recommended (and easier) to use the Homebridge UI plugin settings screen to configure the plugin. The settings screen is generated from the same source as this page, and always reflects the full, current set of options.
+
+This page is for reference and for users who edit their configuration JSON manually.
 
 ## Required Settings
-Add the following to your configuration file in the appropriate place. The following are the basic required fields.
+
+Add the following to your configuration file inside the `platforms` array.
+
 ```json
 {
    "name": "Govee",
@@ -10,172 +14,186 @@ Add the following to your configuration file in the appropriate place. The follo
    "platform": "Govee"
 }
 ```
-* ⚠️ The `"platform": "Govee"` line **must not** be changed
+
+- ⚠️ The `"platform": "Govee"` line **must not** be changed
+- Your Govee credentials are required for most device models and for the AWS/BLE connection methods. If you only use LAN-supported devices, the plugin can run without credentials - see the [[LAN Control|LAN-Control]] page.
 
 ## Optional Settings
 
-<table>
-<thead>
-<th>Entry</th>
-<th>Type</th>
-<th>Default</th>
-<th>Explanation</th>
-</thead>
-<tr>
-<td><code>refreshTime</code></td>
-<td align="center"><code>integer</code></td>
-<td align="center"><code>15</code></td>
-<td>An interval (in seconds) in which your cloud devices will refresh with Govee. Must be <code>15</code> or more.</td>
-</tr>
-<tr>
-<td><code>controlInterval</code></td>
-<td align="center"><code>integer</code></td>
-<td align="center"><code>500</code></td>
-<td>A minimum delay (in milliseconds) between cloud device updates being sent. Increasing this may help if you find device updates are not working or if you use HomeKit scenes/groupings. Must be <code>500</code> or more.</td>
-</tr>
-<tr>
-<td><code>disableDeviceLogging</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>Global logging setting for accessory status changes. If <code>true</code> then accessory status changes will not be logged. This can also be set per accessory later in the config.</td>
-</tr>
-<tr>
-<td><code>debug</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>Global logging setting for the plugin. If <code>true</code> then debug information will be added to the log. This can also be set per accessory later in the config.</td>
-</tr>
-<tr>
-<td><code>debugFakegato</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, the included Fakegato library will debug to the log.</td>
-</tr>
-<tr>
-<td><code>disablePlugin</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, the plugin will remove all accessories and not load the plugin on restart.</td>
-</tr>
-<tr>
-<td><code>lightDevices</code></td>
-<td align="center"><code>array</code></td>
-<td align="center"><code>[]</code></td>
-<td>
+| Setting | Type | Default | Explanation |
+| --- | :---: | :---: | --- |
+| `code` | `string` | - | The first time the plugin tries to login, it might send a code to your email address. The code is valid for 15 minutes. [Read more →](https://github.com/homebridge-plugins/homebridge-govee/wiki/AWS-Control) |
+| `apiKey` | `string` | - | Optional. Used for Govee OpenAPI discovery/state/control when available. This is separate from the app login used for AWS/BLE connections. |
+| `ignoreMatter` | `boolean` | - | If enabled, the plugin will not set up Matter-enabled models. |
+| `httpRefreshTime` | `number` | - | An interval (in seconds) in which your HTTP devices will refresh with the plugin. Must be 30 or more. |
+| `awsDisable` | `boolean` | - | If enabled, the plugin will not set up AWS discovery and control. |
+| `bleDisable` | `boolean` | - | If enabled, the plugin will not set up BLE discovery and control. |
+| `bleRefreshTime` | `number` | - | An interval (in seconds) in which your BLE devices will refresh with the plugin. Must be 60 or more. |
+| `lanDisable` | `boolean` | - | If enabled, the plugin will not set up LAN discovery and control. |
+| `lanRefreshTime` | `number` | - | An interval (in seconds) in which your LAN devices will refresh with the plugin. Must be 10 or more. |
+| `lanScanInterval` | `number` | - | An interval (in seconds) in which a the plugin will scan your network for devices. Must be 30 or more. |
+| `openApiDisable` | `boolean` | - | If enabled, the plugin will not set up OpenAPI discovery and control. |
+| `openApiRefreshTime` | `number` | - | An interval (in seconds) in which your OpenAPI devices will refresh with the plugin. Must be 30 or more. Only applies to devices without an active AWS connection. |
+| `bleControlInterval` | `number` | - | A minimum delay (in seconds) between device updates being sent. Increasing this may help if you find device updates are not working or if you use HomeKit scenes/groupings. Must be 5 or more. |
+| `colourSafeMode` | `boolean` | - | If true then the plugin will not add colour temperature characteristic to lights. |
+| `disableDeviceLogging` | `boolean` | - | Global logging setting for accessory status changes. If true then accessory status changes will not be logged. This can also be set per accessory later in the config. |
 
-An array of objects to define custom options for your Govee light devices.
-* `label` - This setting has no effect except to help identify this device
-* `deviceId` - Govee Device ID
-* `ignoreDevice` - If <code>true</code>, this accessory will be removed and ignored from HomeKit
-* `disableAWS` - If <code>true</code>, the plugin will disable the AWS connection for this device
-* `enableBT` - If <code>true</code>, the plugin will try and control this device via bluetooth connection
-* `brightnessStep` - A minimum step for the brightness slider in the Home app. Must be <code>1</code> or more
-* `adaptiveLightingShift` - The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Set to <code>-1</code> to remove Adaptive Lighting feature. Must be <code>-1</code> or more
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
+## Device Settings
 
-Example:
+These sections are arrays: each entry is an object defining custom options for one device (or one group of settings). In the Homebridge UI these appear as their own sections in the plugin settings.
 
-```json
-"lightDevices": [
-   {
-      "label": "TV LED Strip",
-      "deviceId": "12:AB:A1:C5:A8:99:D2:17",
-      "ignoreDevice": false,
-      "enableBT": true,
-      "brightnessStep": 10,
-      "adaptiveLightingShift": 15,
-      "overrideLogging": "default"
-   }
-]
-```
+### Light Devices (`lightDevices`)
 
-</td>
-</tr>
-<tr>
-<td><code>switchDevices</code></td>
-<td align="center"><code>array</code></td>
-<td align="center"><code>[]</code></td>
-<td>
+Optional settings for Govee Light devices.
 
-An array of objects to define custom options for your Govee switch devices.
-* `label` - This setting has no effect except to help identify this device
-* `deviceId` - Govee Device ID
-* `ignoreDevice` - If <code>true</code>, this accessory will be removed and ignored from HomeKit
-* `showAs` - Expose this device as an 'Outlet' (<code>default</code>), 'Switch' (<code>switch</code>) or 'Air Purifier' (<code>purifier</code>)
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
+| Setting | Type | Default | Explanation |
+| --- | :---: | :---: | --- |
+| `label` | `string` | - | This setting is only used for naming LAN-only accessories and config identification. |
+| `deviceId` | `string` | - | Enter the 23 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
+| `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
+| `showAs` | `string` | - | Show As |
+| `customAddress` | `string` | - | The plugin may not be able to determine the bluetooth address of some older models. [Read more →](https://github.com/homebridge-plugins/homebridge-govee/wiki/Bluetooth-Control#finding-the-bluetooth-address) |
+| `customIPAddress` | `string` | - | A fixed IP address for LAN mode, if the plugin cannot auto-discover this device. |
+| `brightnessStep` | `number` | - | A minimum step for the brightness slider in the Home app. Must be 1 or more. |
+| `awsBrightnessNoScale` | `boolean` | - | If true, the brightness value sent to/from via AWS will not be scaled to 0-100. |
+| `adaptiveLightingShift` | `number` | - | The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Set to -1 to remove Adaptive Lighting feature. Must be -1 or more. |
+| `awsColourMode` | `string` | - | AWS Colour Mode |
+| `scene` | `object` | - | Scene |
+| `sceneTwo` | `object` | - | Scene 2 |
+| `sceneThree` | `object` | - | Scene 3 |
+| `sceneFour` | `object` | - | Scene 4 |
+| `musicMode` | `object` | - | Music Mode |
+| `musicModeTwo` | `object` | - | Music Mode 2 |
+| `videoMode` | `object` | - | Video Mode |
+| `videoModeTwo` | `object` | - | Video Mode 2 |
+| `diyMode` | `object` | - | DIY Mode |
+| `diyModeTwo` | `object` | - | DIY Mode 2 |
+| `diyModeThree` | `object` | - | DIY Mode 3 |
+| `diyModeFour` | `object` | - | DIY Mode 4 |
+| `segmented` | `object` | - | Segmented |
+| `segmentedTwo` | `object` | - | Segmented 2 |
+| `segmentedThree` | `object` | - | Segmented 3 |
+| `segmentedFour` | `object` | - | Segmented 4 |
 
-Example:
+### Outlet Devices (`switchDevices`)
 
-```json
-"switchDevices": [
-   {
-      "label": "Kitchen Lights",
-      "deviceId": "12:AB:A1:C5:A8:99:D2:17",
-      "ignoreDevice": false,
-      "showAsType": "outlet",
-      "overrideLogging": "debug"
-   }
-]
-```
+Optional settings for Govee Outlet devices.
 
-</td>
-</tr>
-<tr>
-<td><code>leakDevices</code></td>
-<td align="center"><code>array</code></td>
-<td align="center"><code>[]</code></td>
-<td>
+| Setting | Type | Default | Explanation |
+| --- | :---: | :---: | --- |
+| `label` | `string` | - | This setting is only used for config identification. |
+| `deviceId` | `string` | - | Enter the 23 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
+| `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
+| `showAs` | `string` | - | Show As |
+| `temperatureSource` | `string` | - | Enter a Govee, eWeLink or Meross device ID which provides a current temperature reading. |
 
-An array of objects to define custom options for your Govee leak sensor devices.
-* `label` - This setting has no effect except to help identify this device
-* `deviceId` - Govee Device ID
-* `ignoreDevice` - If <code>true</code>, this accessory will be removed and ignored from HomeKit
-* `lowBattThreshold` - HomeKit will set the low battery status for this device when the battery reaches this percentage level. Must be `1` or more
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
+### Leak Sensor Devices (`leakDevices`)
 
-Example:
+Optional settings for Govee Leak Sensor devices.
 
-```json
-"leakDevices": [
-   {
-      "label": "Bathroom Sensor",
-      "deviceId": "12AB34CD56EF78009F",
-      "ignoreDevice": false,
-      "lowBattThreshold": 15,
-      "overrideLogging": "default"
-   }
-]
-```
+| Setting | Type | Default | Explanation |
+| --- | :---: | :---: | --- |
+| `label` | `string` | - | This setting is only used for config identification. |
+| `deviceId` | `string` | - | Enter the 18 digit Govee Device ID to begin (e.g. 12AB34CD56EF78009F). |
+| `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
+| `lowBattThreshold` | `number` | - | HomeKit will set the low battery status for this device when the battery reaches this percentage level. Must be 1 or more. |
 
-</td>
-</tr>
-<tr>
-<td><code>thermoDevices</code></td>
-<td align="center"><code>array</code></td>
-<td align="center"><code>[]</code></td>
-<td>
+### Thermo Sensor Devices (`thermoDevices`)
 
-An array of objects to define custom options for your Govee thermo-hygrometer devices.
-* `label` - This setting has no effect except to help identify this device
-* `deviceId` - Govee Device ID
-* `ignoreDevice` - If <code>true</code>, this accessory will be removed and ignored from HomeKit
-* `lowBattThreshold` - HomeKit will set the low battery status for this device when the battery reaches this percentage level. Must be `1` or more
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
+Optional settings for Govee Thermo-Hygrometer devices.
 
-Example:
+| Setting | Type | Default | Explanation |
+| --- | :---: | :---: | --- |
+| `label` | `string` | - | This setting is only used for config identification. |
+| `deviceId` | `string` | - | Enter the 23/26 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
+| `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
+| `lowBattThreshold` | `number` | - | HomeKit will set the low battery status for this device when the battery reaches this percentage level. Must be 1 or more. |
+| `showExtraSwitch` | `boolean` | - | If true, a dummy switch will be added so that the temperature appears as a full icon in the Home app, not in the Climate section. |
 
-```json
-"thermoDevices": [
-   {
-      "label": "Garden Sensor",
-      "deviceId": "12:AB:A1:C5:A8:99:D2:17",
-      "ignoreDevice": false,
-      "lowBattThreshold": 20,
-      "overrideLogging": "standard"
-   }
-]
-```
+### Fan Devices (`fanDevices`)
 
-</td>
-</tr>
-</table>
+Optional settings for Govee Fan devices.
+
+| Setting | Type | Default | Explanation |
+| --- | :---: | :---: | --- |
+| `label` | `string` | - | This setting is only used for config identification. |
+| `deviceId` | `string` | - | Enter the 23 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
+| `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
+| `hideLight` | `boolean` | - | Enable this to not expose the light service in Homebridge/Homekit if your fan has one. |
+
+### Heater Devices (`heaterDevices`)
+
+Optional settings for Govee Heater devices.
+
+| Setting | Type | Default | Explanation |
+| --- | :---: | :---: | --- |
+| `label` | `string` | - | This setting is only used for config identification. |
+| `deviceId` | `string` | - | Enter the 23 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
+| `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
+| `tempReporting` | `boolean` | - | Enable this if your H7130 device reports ambient temperature. |
+
+### Humidifier Devices (`humidifierDevices`)
+
+Optional settings for Govee Humidifier devices.
+
+| Setting | Type | Default | Explanation |
+| --- | :---: | :---: | --- |
+| `label` | `string` | - | This setting is only used for config identification. |
+| `deviceId` | `string` | - | Enter the 23 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
+| `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
+
+### Dehumidifier Devices (`dehumidifierDevices`)
+
+Optional settings for Govee Dehumidifier devices.
+
+| Setting | Type | Default | Explanation |
+| --- | :---: | :---: | --- |
+| `label` | `string` | - | This setting is only used for config identification. |
+| `deviceId` | `string` | - | Enter the 23 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
+| `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
+
+### Purifier Devices (`purifierDevices`)
+
+Optional settings for Govee Purifier devices.
+
+| Setting | Type | Default | Explanation |
+| --- | :---: | :---: | --- |
+| `label` | `string` | - | This setting is only used for config identification. |
+| `deviceId` | `string` | - | Enter the 23 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
+| `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
+
+### Diffuser Devices (`diffuserDevices`)
+
+Optional settings for Govee Diffuser devices.
+
+| Setting | Type | Default | Explanation |
+| --- | :---: | :---: | --- |
+| `label` | `string` | - | This setting is only used for config identification. |
+| `deviceId` | `string` | - | Enter the 23 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
+| `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
+
+### Kettle Devices (`kettleDevices`)
+
+Optional settings for Govee Kettle devices.
+
+| Setting | Type | Default | Explanation |
+| --- | :---: | :---: | --- |
+| `label` | `string` | - | This setting is only used for config identification. |
+| `deviceId` | `string` | - | Enter the 23 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
+| `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
+| `hideModeGreenTea` | `boolean` | - | If true, the Green Tea mode switch will be hidden in HomeKit. |
+| `hideModeOolongTea` | `boolean` | - | If true, the Oolong Tea mode switch will be hidden in HomeKit. |
+| `hideModeCoffee` | `boolean` | - | If true, the Coffee mode switch will be hidden in HomeKit. |
+| `hideModeBlackTea` | `boolean` | - | If true, the Black Tea/Boil mode switch will be hidden in HomeKit. |
+| `showCustomMode1` | `boolean` | - | Enable Custom Mode 1 |
+| `showCustomMode2` | `boolean` | - | Enable Custom Mode 2 |
+
+### Ice Maker Devices (`iceMakerDevices`)
+
+Optional settings for Govee Ice Maker devices.
+
+| Setting | Type | Default | Explanation |
+| --- | :---: | :---: | --- |
+| `label` | `string` | - | This setting is only used for config identification. |
+| `deviceId` | `string` | - | Enter the 23 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
+| `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |

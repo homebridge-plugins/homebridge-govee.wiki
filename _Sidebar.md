@@ -1,7 +1,7 @@
 **Setup**
 * [[Installation]]
 * [[Configuration]]
-* [Beta Version](https://github.com/homebridge/homebridge/wiki/How-to-Install-Alternate-Plugin-Versions)
+* [[Beta Version]]
 * [[Node Version]]
 
 **Features**
@@ -9,11 +9,11 @@
 * [[Connection Methods]]
   * [[LAN Control]]
   * [[AWS Control]]
-  * [BLE Control](https://github.com/bwp91/homebridge-govee/wiki/Bluetooth-Control)
+  * [BLE Control](https://github.com/homebridge-plugins/homebridge-govee/wiki/Bluetooth-Control)
 * [[Scene, Music, DIY Modes]]
 
 **Help/About**
 * [[Common Errors]]
-* [Support Request](https://github.com/bwp91/homebridge-govee/issues/new/choose)
-* [Changelog](https://github.com/bwp91/homebridge-govee/blob/latest/CHANGELOG.md)
+* [Support Request](https://github.com/homebridge-plugins/homebridge-govee/issues/new/choose)
+* [Changelog](https://github.com/homebridge-plugins/homebridge-govee/blob/latest/CHANGELOG.md)
 * [About Me](https://github.com/sponsors/bwp91)

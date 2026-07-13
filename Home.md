@@ -1,5 +1,5 @@
 <p align="center">
-   <a href="https://github.com/bwp91/homebridge-govee"><img src="https://user-images.githubusercontent.com/43026681/101324574-5e997d80-3862-11eb-81b0-932330f6e242.png" width="600px"></a>
+   <a href="https://github.com/homebridge-plugins/homebridge-govee"><img src="https://user-images.githubusercontent.com/43026681/101324574-5e997d80-3862-11eb-81b0-932330f6e242.png" width="600px"></a>
 </p>
 <span align="center">
   
@@ -21,36 +21,36 @@ Homebridge plugin to integrate Govee devices into HomeKit
 - This plugin allows you to view and control your Govee devices within HomeKit. The plugin:
   - requires your Govee credentials for most device models and Cloud/BLE connections
   - can control certain models locally via LAN control without any Govee credentials
-  - does **not** make use of the Govee API key
+  - can optionally use a Govee API key to discover and control additional models via the Govee OpenAPI
 
 ### Prerequisites
 
 - To use this plugin, you will need to already have:
-  - [Node](https://nodejs.org): latest version of `v18` or `v20` - any other major version is not supported.
-  - [Homebridge](https://homebridge.io): `v1.6` - refer to link for more information and installation instructions.
-  - For bluetooth connectivity, it may be necessary to install extra packages on your system, see [Bluetooth Control](https://github.com/bwp91/homebridge-govee/wiki/Bluetooth-Control). Bluetooth works best when using a Raspberry Pi, not been tested on Windows, and Mac devices are unsupported.
+  - [Node](https://nodejs.org): latest version of `v22` or `v24` - any other major version is not supported.
+  - [Homebridge](https://homebridge.io): `v1.6` or `v2` - refer to link for more information and installation instructions.
+  - For bluetooth connectivity, it may be necessary to install extra packages on your system, see [Bluetooth Control](https://github.com/homebridge-plugins/homebridge-govee/wiki/Bluetooth-Control). Bluetooth works best when using a Raspberry Pi, not been tested on Windows, and Mac devices are unsupported.
 
 ### Setup
 
-- [Installation](https://github.com/bwp91/homebridge-govee/wiki/Installation)
-- [Configuration](https://github.com/bwp91/homebridge-govee/wiki/Configuration)
-- [Beta Version](https://github.com/homebridge/homebridge/wiki/How-to-Install-Alternate-Plugin-Versions)
-- [Node Version](https://github.com/bwp91/homebridge-govee/wiki/Node-Version)
+- [Installation](https://github.com/homebridge-plugins/homebridge-govee/wiki/Installation)
+- [Configuration](https://github.com/homebridge-plugins/homebridge-govee/wiki/Configuration)
+- [Beta Version](https://github.com/homebridge-plugins/homebridge-govee/wiki/Beta-Version)
+- [Node Version](https://github.com/homebridge-plugins/homebridge-govee/wiki/Node-Version)
 
 ### Features
 
-- [Supported Devices](https://github.com/bwp91/homebridge-govee/wiki/Supported-Devices)
-- [Connection Methods](https://github.com/bwp91/homebridge-govee/wiki/Connection-Methods)
-  - [LAN Control](https://github.com/bwp91/homebridge-govee/wiki/LAN-Control)
-  - [AWS Control](https://github.com/bwp91/homebridge-govee/wiki/AWS-Control)
-  - [BLE Control](https://github.com/bwp91/homebridge-govee/wiki/Bluetooth-Control)
-- [Scene, Music, DIY Modes](https://github.com/bwp91/homebridge-govee/wiki/Scene%2C-Music%2C-DIY-Modes)
+- [Supported Devices](https://github.com/homebridge-plugins/homebridge-govee/wiki/Supported-Devices)
+- [Connection Methods](https://github.com/homebridge-plugins/homebridge-govee/wiki/Connection-Methods)
+  - [LAN Control](https://github.com/homebridge-plugins/homebridge-govee/wiki/LAN-Control)
+  - [AWS Control](https://github.com/homebridge-plugins/homebridge-govee/wiki/AWS-Control)
+  - [BLE Control](https://github.com/homebridge-plugins/homebridge-govee/wiki/Bluetooth-Control)
+- [Scene, Music, DIY Modes](https://github.com/homebridge-plugins/homebridge-govee/wiki/Scene%2C-Music%2C-DIY-Modes)
 
 ### Help/About
 
-- [Common Errors](https://github.com/bwp91/homebridge-govee/wiki/Common-Errors)
-- [Support Request](https://github.com/bwp91/homebridge-govee/issues/new/choose)
-- [Changelog](https://github.com/bwp91/homebridge-govee/blob/latest/CHANGELOG.md)
+- [Common Errors](https://github.com/homebridge-plugins/homebridge-govee/wiki/Common-Errors)
+- [Support Request](https://github.com/homebridge-plugins/homebridge-govee/issues/new/choose)
+- [Changelog](https://github.com/homebridge-plugins/homebridge-govee/blob/latest/CHANGELOG.md)
 - [About Me](https://github.com/sponsors/bwp91)
 
 ### Credits

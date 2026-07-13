@@ -2,7 +2,7 @@
 
 ### Windows
 
-https://github.com/bwp91/homebridge-govee/issues/405#issuecomment-1513506027
+https://github.com/homebridge-plugins/homebridge-govee/issues/405#issuecomment-1513506027
 
 ### Docker (Alpine Linux)
 
@@ -12,4 +12,4 @@ Run this within your container:
 $ apk add openssl
 ```
 
-Source: https://github.com/bwp91/homebridge-govee/issues/386#issuecomment-1346748638
+Source: https://github.com/homebridge-plugins/homebridge-govee/issues/386#issuecomment-1346748638

@@ -54,7 +54,7 @@ Instructions:
   - The `[AWS]` line is the scene code for the cloud - in the example above it is everything from the first `o` to the last `=`
     - If multiple `[AWS]` lines appear, please follow this guide for one of the codes, and if it doesn't work then try another one
   - The `[BLE]` line is the scene code for bluetooth - in the example above it is much shorter than the cloud code
-- Paste one or both of these codes into the configuration boxes as per the [guide below](https://github.com/bwp91/homebridge-govee/wiki/Scene%2C-Music%2C-DIY-Modes/#step-2-configure-the-code) starting at `Step 2: Configure The Code` and continue in this section
+- Paste one or both of these codes into the configuration boxes as per the [guide below](https://github.com/homebridge-plugins/homebridge-govee/wiki/Scene%2C-Music%2C-DIY-Modes/#step-2-configure-the-code) starting at `Step 2: Configure The Code` and continue in this section
   - Note, since the screenshot, the UI has been updated to make it clear where to put the AWS and BLE code for a single Govee mode
 - Once the scene is working via the Eve app, you can delete the 'Tap to Run' you made in the Govee app
 - You can repeat this process for different scenes you wish to set up
@@ -63,7 +63,7 @@ Instructions:
 
 You can use the plugin settings within Homebridge/HOOBS UI to enter the code found above. Within the 'Light Devices' section you should set up an entry for your device and then configure your code as shown:
 
-![Example settings screen](https://github.com/bwp91/homebridge-govee/assets/43026681/597d78a6-4b06-407f-be2c-07872be8001d)
+![Example settings screen](https://github.com/homebridge-plugins/homebridge-govee/assets/43026681/597d78a6-4b06-407f-be2c-07872be8001d)
 
 You can enter an AWS code and/or a BLE code for each scene. You can also choose whether to expose this scene as:
 - an Eve button which can be used to create HomeKit scenes (see next section)
