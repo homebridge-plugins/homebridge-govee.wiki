@@ -1,9 +1,9 @@
 <p align="center">
-   <a href="https://github.com/homebridge-plugins/homebridge-govee"><img src="https://user-images.githubusercontent.com/43026681/101324574-5e997d80-3862-11eb-81b0-932330f6e242.png" width="600px"></a>
+   <a href="https://github.com/homebridge-plugins/homebridge-govee"><img src="https://raw.githubusercontent.com/homebridge-plugins/homebridge-govee/latest/branding/Homebridge_x_Govee.png" width="600px" alt="Plugin Logo"></a>
 </p>
 <span align="center">
-  
-# homebridge-govee
+
+## homebridge-govee
 
 Homebridge plugin to integrate Govee devices into HomeKit
 
@@ -19,15 +19,16 @@ Homebridge plugin to integrate Govee devices into HomeKit
 ### Plugin Information
 
 - This plugin allows you to view and control your Govee devices within HomeKit. The plugin:
-  - requires your Govee credentials for most device models and Cloud/BLE connections
+  - supports Govee OpenAPI discovery/state/control when an OpenAPI key is provided
+  - requires your Govee credentials for most Cloud/AWS/BLE connections
   - can control certain models locally via LAN control without any Govee credentials
-  - can optionally use a Govee API key to discover and control additional models via the Govee OpenAPI
+  - may use different connection methods depending on device model and account capabilities
 
 ### Prerequisites
 
 - To use this plugin, you will need to already have:
   - [Node](https://nodejs.org): latest version of `v22` or `v24` - any other major version is not supported.
-  - [Homebridge](https://homebridge.io): `v1.6` or `v2` - refer to link for more information and installation instructions.
+  - [Homebridge](https://homebridge.io): `v1.6` or above - refer to link for more information and installation instructions.
   - For bluetooth connectivity, it may be necessary to install extra packages on your system, see [Bluetooth Control](https://github.com/homebridge-plugins/homebridge-govee/wiki/Bluetooth-Control). Bluetooth works best when using a Raspberry Pi, not been tested on Windows, and Mac devices are unsupported.
 
 ### Setup
@@ -41,6 +42,7 @@ Homebridge plugin to integrate Govee devices into HomeKit
 
 - [Supported Devices](https://github.com/homebridge-plugins/homebridge-govee/wiki/Supported-Devices)
 - [Connection Methods](https://github.com/homebridge-plugins/homebridge-govee/wiki/Connection-Methods)
+  - OpenAPI Control
   - [LAN Control](https://github.com/homebridge-plugins/homebridge-govee/wiki/LAN-Control)
   - [AWS Control](https://github.com/homebridge-plugins/homebridge-govee/wiki/AWS-Control)
   - [BLE Control](https://github.com/homebridge-plugins/homebridge-govee/wiki/Bluetooth-Control)
