@@ -4,6 +4,45 @@ See the `Bluetooth Plugins` wiki article in the Homebridge wiki for more informa
 
 - https://github.com/homebridge/homebridge/wiki/Bluetooth-Plugins
 
+### Adapter reported as `poweredOff` on Linux
+
+This is the most common Bluetooth problem on a Raspberry Pi, and the log for it
+looks like this:
+
+```
+[BLE] failed to power on adapter: timeout waiting for bluetooth adapter.
+[Light 1] not using BLE connection as BLE adapter not in correct state [poweredOff]
+```
+
+It usually does **not** mean your adapter is off. Checking the service will
+often show everything as healthy:
+
+```
+systemctl status bluetooth      # active (running)
+```
+
+The two are answering different questions. The service being up says the
+system's Bluetooth works. The plugin additionally has to open a *raw* Bluetooth
+socket as the user Homebridge runs as - `homebridge` on the Raspberry Pi image,
+which is not root. That needs a privilege ordinary users do not have, and when
+it is refused the Bluetooth library cannot see the adapter at all and reports
+it as `poweredOff`.
+
+Grant the Node binary that privilege:
+
+```
+sudo setcap cap_net_raw+eip $(eval readlink -f $(which node))
+sudo hb-service restart
+```
+
+> [!IMPORTANT]
+> The privilege is attached to the Node binary, so it is **lost whenever Node is
+> updated**. If Bluetooth stops working after a Node upgrade, re-run the same
+> command - that is almost always the reason.
+
+Moving the device closer to the Pi will not help with this particular error, as
+it happens before any device is contacted.
+
 ## Plugin Setup
 
 * You need to enter your Govee username and password into the configuration
