@@ -1,6 +1,6 @@
 ## Supported Node Versions
 
-- This plugin officially supports Node `v22` and `v24` - any other major version is not supported
+- This plugin officially supports Node `v22`, `v24` and `v26` - any other major version is not supported
 - The recommended version is the latest release of `v24`:
 
     ![node version](https://badgen.net/homebrew/v/node?label=nodejs&color=green)
