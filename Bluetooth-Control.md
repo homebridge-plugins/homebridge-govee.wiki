@@ -43,6 +43,33 @@ sudo hb-service restart
 Moving the device closer to the Pi will not help with this particular error, as
 it happens before any device is contacted.
 
+### Adapter reported as `unauthorized` on macOS
+
+macOS support is new, and its own permission system gets in the way first. The
+log for it looks like this:
+
+```
+[BLE] failed to power on adapter: Timeout waiting for Noble to be powered on.
+[Light 1] could not be updated as BLE adapter not in correct state [unauthorized]
+```
+
+macOS requires each application to be granted Bluetooth access, and for
+Homebridge the application it asks about is the **Node binary**, not Homebridge
+itself. Running as a background service, nothing is on screen to click, so the
+request is refused silently and the adapter reads as `unauthorized`.
+
+Grant it under **System Settings → Privacy & Security → Bluetooth**, then
+restart Homebridge. If `node` is not listed, starting Homebridge in the
+foreground once will usually make macOS raise the prompt.
+
+> [!NOTE]
+> macOS never reveals the Bluetooth address of a device - Apple hides it behind
+> a per-machine identifier. The plugin therefore finds your device by the name
+> it advertises (`Govee_HXXXX_XXXX` / `ihoment_HXXXX_XXXX`), whose last four
+> characters are the end of its address. This happens automatically and needs no
+> configuration, but it does mean the steps below for finding a Bluetooth
+> address by hand do not apply on a Mac - the log there shows empty addresses.
+
 ## Plugin Setup
 
 * You need to enter your Govee username and password into the configuration
