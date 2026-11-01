@@ -2,4 +2,5 @@ The plugin uses different connection methods to try and control any accessory, d
 
 - [[LAN (local) Control|LAN-Control]]: if the device supports it, the device has it enabled, and the option has not been disabled in the config
 - [[AWS (cloud) Control|AWS-Control]]: if the device supports it, and the option has not been disabled in the config
-- [[BLE (bluetooth) Control|Bluetooth-Control]]: if the device supports it, BLE is set up on your platform correctly, and the option has been enabled in the config
+- [[OpenAPI (cloud) Control|OpenAPI-Control]]: if you have entered a Govee API key, the device supports it, and the option has not been disabled in the config
+- [[BLE (bluetooth) Control|Bluetooth-Control]]: if the device supports it, BLE is set up on your platform correctly, and the option has not been disabled in the config (BLE is on by default)
