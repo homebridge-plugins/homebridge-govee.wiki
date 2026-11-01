@@ -32,6 +32,7 @@ Add the following to your configuration file inside the `platforms` array.
 | `lanDisable` | `boolean` | - | If enabled, the plugin will not set up LAN discovery and control. |
 | `lanRefreshTime` | `number` | - | An interval (in seconds) in which your LAN devices will refresh with the plugin. Must be 10 or more. |
 | `lanScanInterval` | `number` | - | An interval (in seconds) in which a the plugin will scan your network for devices. Must be 30 or more. |
+| `lanScanSubnets` | `string` | - | Optional. Only needed if your Govee devices are on a different subnet/VLAN from Homebridge. LAN discovery normally uses multicast, which routers do not pass between subnets. Enter one or more subnets in CIDR form (e.g. 192.168.20.0/24), separated by commas, and the plugin will also scan those directly. Requires the devices to have LAN control enabled. |
 | `openApiDisable` | `boolean` | - | If enabled, the plugin will not set up OpenAPI discovery and control. |
 | `openApiRefreshTime` | `number` | - | An interval (in seconds) in which your OpenAPI devices will refresh with the plugin. Must be 30 or more. Only applies to devices without an active AWS connection. |
 | `bleControlInterval` | `number` | - | A minimum delay (in seconds) between device updates being sent. Increasing this may help if you find device updates are not working or if you use HomeKit scenes/groupings. Must be 5 or more. |
@@ -55,7 +56,8 @@ Optional settings for Govee Light devices.
 | `customAddress` | `string` | - | The plugin may not be able to determine the bluetooth address of some older models. [Read more →](https://github.com/homebridge-plugins/homebridge-govee/wiki/Bluetooth-Control#finding-the-bluetooth-address) |
 | `customIPAddress` | `string` | - | A fixed IP address for LAN mode, if the plugin cannot auto-discover this device. |
 | `brightnessStep` | `number` | - | A minimum step for the brightness slider in the Home app. Must be 1 or more. |
-| `awsBrightnessNoScale` | `boolean` | - | If true, the brightness value sent to/from via AWS will not be scaled to 0-100. |
+| `awsBrightnessScale` | `boolean` | - | Only for a light that reaches full brightness at about 39% in Home: it counts to 254 over AWS rather than 100, so tick this to scale the value. |
+| `awsBrightnessNoScale` | `boolean` | - | Only for a light the plugin scales to 254 by default but which drops to a few percent at full: tick this to send 0-100 as is. |
 | `adaptiveLightingShift` | `number` | - | The mired for each Adaptive Lighting update will be increased by this value, making the light appear warmer. Set to -1 to remove Adaptive Lighting feature. Must be -1 or more. |
 | `awsColourMode` | `string` | - | AWS Colour Mode |
 | `scene` | `object` | - | Scene |
@@ -74,6 +76,9 @@ Optional settings for Govee Light devices.
 | `segmentedTwo` | `object` | - | Segmented 2 |
 | `segmentedThree` | `object` | - | Segmented 3 |
 | `segmentedFour` | `object` | - | Segmented 4 |
+| `sceneSelector` | `boolean` | - | Offer this device's preset scenes in a scene selector dropdown - a separate TV-style accessory added to HomeKit manually using the bridge's setup code. The accessory appears when any Scene Selector option is enabled. Needs a Govee API key. |
+| `sceneSelectorSnapshots` | `boolean` | - | Offer this device's snapshots in the scene selector dropdown - can be enabled on its own, without the preset scenes. |
+| `sceneSelectorDiy` | `boolean` | - | Offer this device's diy scenes in the scene selector dropdown - can be enabled on its own, without the preset scenes. |
 
 ### Outlet Devices (`switchDevices`)
 
@@ -108,7 +113,8 @@ Optional settings for Govee Thermo-Hygrometer devices.
 | `deviceId` | `string` | - | Enter the 23/26 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
 | `lowBattThreshold` | `number` | - | HomeKit will set the low battery status for this device when the battery reaches this percentage level. Must be 1 or more. |
-| `showExtraSwitch` | `boolean` | - | If true, a dummy switch will be added so that the temperature appears as a full icon in the Home app, not in the Climate section. |
+| `openApiTempUnit` | `string` | `auto` | Govee's OpenAPI reports the temperature in whatever unit your Govee app is set to, without saying which. Leave this on Auto and the plugin will work it out. Only set it manually if the reported temperature is wrong. |
+| `showExtraSwitch` | `boolean` | - | If true, the temperature is shown as a thermostat, which gives it a full tile in the Home app rather than a small reading. Humidity and battery stay on the same accessory. |
 
 ### Fan Devices (`fanDevices`)
 
@@ -130,7 +136,7 @@ Optional settings for Govee Heater devices.
 | `label` | `string` | - | This setting is only used for config identification. |
 | `deviceId` | `string` | - | Enter the 23 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
-| `tempReporting` | `boolean` | - | Enable this if your H7130 device reports ambient temperature. |
+| `tempReporting` | `boolean` | - | Only needed to override the plugin. It works out on its own whether this heater reports the room temperature, and picks the right tile. |
 
 ### Humidifier Devices (`humidifierDevices`)
 
@@ -197,3 +203,6 @@ Optional settings for Govee Ice Maker devices.
 | `label` | `string` | - | This setting is only used for config identification. |
 | `deviceId` | `string` | - | Enter the 23 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
+| `sceneSelector` | `boolean` | - | Offer this device's night light scenes in a scene selector dropdown - a separate TV-style accessory added to HomeKit manually using the bridge's setup code. The accessory appears when any Scene Selector option is enabled. Needs a Govee API key. |
+| `sceneSelectorSnapshots` | `boolean` | - | Offer this device's snapshots in the scene selector dropdown - can be enabled on its own, without the night light scenes. |
+| `sceneSelectorDiy` | `boolean` | - | Offer this device's diy scenes in the scene selector dropdown - can be enabled on its own, without the night light scenes. |
