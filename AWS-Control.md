@@ -11,7 +11,7 @@ Govee may require two-factor authentication when logging in. When this happens, 
 You will see the following warning in your Homebridge logs:
 
 ```
-[Govee] [HTTP] client disabled as 2FA verification required - a code has been sent to your email, please add it to the "code" field in your plugin config and restart Homebridge
+[Govee] [HTTP] disabling client as 2FA verification required - a code has been sent to your email, please add it to the "code" field in your plugin config and restart Homebridge.
 ```
 
 ### Steps to resolve
