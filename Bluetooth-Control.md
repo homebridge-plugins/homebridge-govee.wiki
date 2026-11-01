@@ -4,29 +4,48 @@ See the `Bluetooth Plugins` wiki article in the Homebridge wiki for more informa
 
 - https://github.com/homebridge/homebridge/wiki/Bluetooth-Plugins
 
-### Adapter reported as `poweredOff` on Linux
+### Adapter reported as `poweredOff` or `unauthorized` on Linux
 
-This is the most common Bluetooth problem on a Raspberry Pi, and the log for it
-looks like this:
+This is the most common Bluetooth problem on a Raspberry Pi. The log names the
+state the adapter is in, at the end of the line, and gives advice for it:
 
 ```
-[BLE] failed to power on adapter: timeout waiting for bluetooth adapter.
-[Light 1] not using BLE connection as BLE adapter not in correct state [poweredOff]
+[BLE] failed to power on adapter: the bluetooth adapter is switched off or blocked - check `rfkill list`, and `sudo rfkill unblock bluetooth` if it is blocked [poweredOff].
+[BLE] failed to power on adapter: not allowed to use the bluetooth adapter - node needs raw network access, which a node upgrade wipes: `sudo setcap cap_net_raw+eip $(readlink -f $(which node))`, then fully restart homebridge [unauthorized].
 ```
 
-It usually does **not** mean your adapter is off. Checking the service will
-often show everything as healthy:
+It usually does **not** mean the Bluetooth service is broken. Checking the
+service will often show everything as healthy:
 
 ```
 systemctl status bluetooth      # active (running)
 ```
 
-The two are answering different questions. The service being up says the
-system's Bluetooth works. The plugin additionally has to open a *raw* Bluetooth
-socket as the user Homebridge runs as - `homebridge` on the Raspberry Pi image,
-which is not root. That needs a privilege ordinary users do not have, and when
-it is refused the Bluetooth library cannot see the adapter at all and reports
-it as `poweredOff`.
+There are two common causes. Check them in this order.
+
+**1. The Bluetooth radio is blocked**
+
+Run:
+
+```
+rfkill list
+bluetoothctl show
+```
+
+If `rfkill list` shows `Soft blocked: yes` for Bluetooth, or `bluetoothctl show`
+shows `PowerState: off-blocked`, the radio is blocked. Unblock it and restart:
+
+```
+sudo rfkill unblock bluetooth
+sudo hb-service restart
+```
+
+**2. Node is not allowed to use the adapter**
+
+The plugin has to open a *raw* Bluetooth socket as the user Homebridge runs
+as - `homebridge` on the Raspberry Pi image, which is not root. That needs a
+privilege ordinary users do not have, and without it the Bluetooth library
+cannot use the adapter.
 
 Grant the Node binary that privilege:
 
@@ -40,8 +59,8 @@ sudo hb-service restart
 > updated**. If Bluetooth stops working after a Node upgrade, re-run the same
 > command - that is almost always the reason.
 
-Moving the device closer to the Pi will not help with this particular error, as
-it happens before any device is contacted.
+Moving the device closer to the Pi will not help with either of these, as they
+happen before any device is contacted.
 
 ### Adapter reported as `unauthorized` on macOS
 
@@ -49,10 +68,11 @@ macOS support is new, and its own permission system gets in the way first. The
 log for it looks like this:
 
 ```
-[BLE] failed to power on adapter: Timeout waiting for Noble to be powered on.
+[BLE] failed to power on adapter: not allowed to use the bluetooth adapter - ... [unauthorized].
 [Light 1] could not be updated as BLE adapter not in correct state [unauthorized]
 ```
 
+The `setcap` advice in that log line is for Linux only - ignore it on a Mac.
 macOS requires each application to be granted Bluetooth access, and for
 Homebridge the application it asks about is the **Node binary**, not Homebridge
 itself. Running as a background service, nothing is on screen to click, so the
@@ -73,7 +93,7 @@ foreground once will usually make macOS raise the prompt.
 ## Plugin Setup
 
 * You need to enter your Govee username and password into the configuration
-* You need to add an entry for your device in the 'Light Devices' configuration section with at least the device id and the 'Enable BLE Control' ticked
+* BLE control is used automatically for devices that support it, unless 'Disable BLE' is ticked in the plugin settings
 
 ### Finding the Bluetooth Address
 
@@ -82,19 +102,19 @@ In most cases, the plugin is able to determine the BLE address of your device fr
 ⚠️ Note the Device ID is **not** the same as the BLE address of your device
 
 * The following steps assume that the light was set up following the guide on GitHub and shows up in the Homebridge interface and the Home app.
-* Debug logging is needed for this, which is enabled via Homebridge debug mode (Homebridge UI → Settings → Log Settings → debug level), followed by a restart
-* After installing the beta version and restarting Homebridge, try to change the state of the light (for example: try turning it on/off).
-* The log will show all bluetooth devices in range, log entries are marked with `[noble]` followed by the bluetooth address and an identifying name.
-* The tricky part is finding the right entry - the light should show up as `[ihoment_HXXXX_XXXX]`, `[govee_HXXXX_XXXX]` or `[Minger_HXXXX_XXXX]`.
-* Copy the bluetooth address and paste it in the light setup dialog in the plugin settings.
+* Use a Bluetooth scanner to list the Bluetooth devices in range. For example:
+  * a Bluetooth scanner app on your phone (close the Govee app first), or
+  * on the Homebridge machine, run `bluetoothctl`, then type `scan on` (type `scan off` and `exit` when done)
+* The tricky part is finding the right entry - the light should show up with a name like `ihoment_HXXXX_XXXX`, `Govee_HXXXX_XXXX` or `Minger_HXXXX_XXXX`. The last four characters of the name are the end of its address.
+* Copy the bluetooth address and paste it into the 'Custom Bluetooth Address' field for the light in the plugin settings.
 * After that restart Homebridge and everything should work!
 
 ### Limitations
 
 * Since bluetooth modules on a raspberry pi can only connect to a small number of devices at the same time, the plugin has been designed to make as 'little' use of the module as possible. Each time a device is updated in HomeKit, the plugin will attempt to connect via bluetooth to the device, apply the update, and disconnect again. The plugin does not maintain a long term bluetooth connection with a device.
 * Bluetooth control can be temperamental - sometimes the connection can be ended before any update is applied.
-  * For models that also support cloud control, the plugin will try once to control via bluetooth, and if the attempt fails, the command will be sent via the cloud.
-  * For models that don’t support cloud control, the plugin will try three times to control via bluetooth, and unfortunately if all attempts fail, then a 'No Response' message will be shown in HomeKit.
+  * Bluetooth is only used when LAN, AWS and OpenAPI control are not available for the device or have failed - see [[Connection Methods]].
+  * The plugin tries once to control the device via bluetooth, and if that attempt fails, a 'No Response' message will be shown in HomeKit.
 * Bluetooth control seems more likely to fail when multiple commands are sent in a short space of time.
   * For example, setting a HomeKit scene involving 2 devices means sending 6 commands in a short space of time (state/brightness/colour for both devices)
 * The plugin cannot determine the current state of your device via the bluetooth connection
