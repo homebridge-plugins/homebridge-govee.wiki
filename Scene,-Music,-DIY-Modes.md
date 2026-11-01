@@ -1,16 +1,15 @@
-If your Govee light supports AWS or BLE control, it is possible to set up HomeKit scenes to use different scenes and modes that you have set up in the Govee app. This includes scenes, music mode and DIY modes that you have created.
+If your Govee light supports AWS, LAN or BLE control, it is possible to set up HomeKit scenes to use different scenes and modes that you have set up in the Govee app. This includes scenes, music mode and DIY modes that you have created.
 
 ⚠️ This does not currently work for all models.
 ### 
 
 ## Step 1: Finding The Code
 
-The new v9 of the plugin changes how scene codes are found and configured. This is to:
+Scene codes are found using a 'Tap to Run' command in the Govee app. This:
 
-- make finding scene codes straightforward and reliable
-- allow scene codes to be sent via LAN mode
-- allow scene codes to be sent via BLE mode (separate scene code required - see docs)
-- bring some consistency to how the plugin handles scenes
+- makes finding scene codes straightforward and reliable
+- allows scene codes to be sent via LAN mode
+- allows scene codes to be sent via BLE mode (separate scene code required - see below)
 
 > **Note**
 > The steps in the Govee app are to create a 'Tap to Run' command for the scene you wish to integrate. Once you have found the scene code within the Homebridge log, you can delete the 'Tap to Run' command in the Govee app
@@ -69,7 +68,7 @@ You can enter an AWS code and/or a BLE code for each scene. You can also choose 
 - an Eve button which can be used to create HomeKit scenes (see next section)
 - an Accessory (HomeKit) switch within the accessory
 
-The plugin offers the option for ten different codes with a naming scheme for two music modes, four scenes four DIY modes and four segmented light modes. This is just a naming scheme for ease - any code can go in any section.
+The plugin offers the option for sixteen different codes with a naming scheme for four scenes, two music modes, two video modes, four DIY modes and four segmented light modes. This is just a naming scheme for ease - any code can go in any section.
 
 Save your config and restart the plugin.
 
@@ -83,7 +82,7 @@ The plugin will also add an extra button called 'Colour Mode' that can be used t
 
 ![Eve App](https://user-images.githubusercontent.com/43026681/129170922-466a296b-b098-4cfc-9164-3ef45f48242e.jpg)
 
-These buttons are **stateless** which means they do not reflect the current state of the device. Turning one of the buttons ON will simply send a command to the device to switch to this mode. After three seconds, the button will revert back to OFF (although this only seems apparent when refreshing the accessory page).
+Turning one of the buttons ON sends a command to the device to switch to this mode. The button you pressed stays ON to show the active mode, and the other buttons switch OFF about a second later. Changing the colour of the light switches all the buttons OFF and turns the 'Colour Mode' button ON.
 
 ## Step 4: Creating HomeKit scenes
 
@@ -96,3 +95,16 @@ You can create scenes within the Eve app so you can access these Govee modes fro
 * Click on 'Next' at the top of the screen
 * Enter a name for the scene (and an icon!) and click on 'Done' at the top of the screen
 * The scene should now be created and if you open the Home app the scene should be visible in the room where the device is located
+
+## Scene Selector (Govee API key needed)
+
+As well as the codes above, the plugin can offer a device's scenes in a dropdown list in the Home app, without needing any scene codes:
+
+- This needs a Govee API key in the plugin settings - see [[OpenAPI Control|OpenAPI-Control]]
+- In the plugin settings, add an entry for your device in the 'Light Devices' section (or the 'Ice Maker Devices' section), then tick one or more of:
+  - 'Scene Selector: Scenes' - the device's preset scenes
+  - 'Scene Selector: Snapshots' - the snapshots you have saved in the Govee app
+  - 'Scene Selector: DIY Scenes' - the DIY scenes you have made in the Govee app
+- Restart Homebridge
+- The scene selector is a separate TV-style accessory. It does not appear in the Home app by itself - you add it manually, using the setup code of the bridge
+- HomeKit allows a limited number of entries in one dropdown. If the device has more scenes than this, the plugin keeps the first ones, with snapshots and DIY scenes first, and says so in the log
