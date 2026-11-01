@@ -1,15 +1,3 @@
-🔧 This page is being written, for now I will post links to helpful content from other users:
+From v11.39.1 the plugin no longer needs OpenSSL. It now reads the Govee certificate file itself, so nothing extra needs to be installed on your system.
 
-### Windows
-
-https://github.com/homebridge-plugins/homebridge-govee/issues/405#issuecomment-1513506027
-
-### Docker (Alpine Linux)
-
-Run this within your container:
-
-```bash
-$ apk add openssl
-```
-
-Source: https://github.com/homebridge-plugins/homebridge-govee/issues/386#issuecomment-1346748638
+If you see an OpenSSL error in your log, update the plugin to the latest version and restart Homebridge.
