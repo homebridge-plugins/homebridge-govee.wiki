@@ -4,7 +4,7 @@ LAN control lets the plugin discover and control supported Govee devices directl
 
 - Your device model must support Govee's LAN API - see [Govee's official list of LAN-supported models](https://app-h5.govee.com/user-manual/wlan-guide)
 - You must turn on the **LAN Control** toggle for the device in the Govee Home app (device settings page)
-- Your Homebridge instance must be on the same network (or VLAN) as the device, with multicast traffic allowed between them
+- Your Homebridge instance must be on the same network (or VLAN) as the device, with multicast traffic allowed between them - or you can list the device's subnet in `lanScanSubnets` (see below)
 
 ## How it works
 
@@ -15,7 +15,7 @@ LAN control lets the plugin discover and control supported Govee devices directl
 
 ## What you can control
 
-- Power on/off, brightness and colour
+- Power on/off, brightness, colour and colour temperature
 - Scene codes can also be sent via LAN - see [[Scene, Music, DIY Modes]]
 
 ## Configuration
@@ -27,6 +27,7 @@ All of these are optional - LAN control works out of the box for supported devic
 | `lanDisable` | Turn off LAN discovery and control completely |
 | `lanRefreshTime` | How often (seconds) LAN devices refresh their status |
 | `lanScanInterval` | How often (seconds) the plugin scans the network for devices |
+| `lanScanSubnets` | One or more subnets in CIDR form, separated by commas (e.g. `192.168.20.0/24`), that the plugin scans directly - only needed for devices on a different subnet/VLAN from Homebridge |
 | `customIPAddress` | Per-device setting: a fixed IP address, useful if auto-discovery cannot find the device |
 
 ## Using the plugin with LAN devices only
@@ -39,5 +40,5 @@ If **all** your devices support LAN control, you can leave the Govee username an
 ## Troubleshooting
 
 - **Device not found**: check the LAN Control toggle is on in the Govee app, and that your router allows multicast (look for 'IGMP snooping' settings). If Homebridge runs in Docker, host networking mode is usually needed for multicast discovery.
-- **Device on a different VLAN**: multicast does not usually cross VLANs; either move the device/Homebridge to the same VLAN or set the device's `customIPAddress` in the plugin settings so the plugin can reach it directly.
+- **Device on a different VLAN**: multicast does not usually cross VLANs. Add the device's subnet to `lanScanSubnets` (e.g. `192.168.20.0/24`) so the plugin scans it directly. You can also set the device's `customIPAddress` in the plugin settings, or move the device/Homebridge to the same VLAN.
 - **Control works but updates are slow**: external changes (e.g. via the Govee app) are picked up on the next LAN refresh; you can lower `lanRefreshTime` if needed.
