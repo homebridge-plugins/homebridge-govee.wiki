@@ -9,6 +9,7 @@
 * [[Connection Methods]]
   * [[LAN Control]]
   * [[AWS Control]]
+  * [[OpenAPI Control]]
   * [BLE Control](https://github.com/homebridge-plugins/homebridge-govee/wiki/Bluetooth-Control)
 * [[Scene, Music, DIY Modes]]
 
