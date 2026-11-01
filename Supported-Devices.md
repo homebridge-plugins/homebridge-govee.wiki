@@ -4,13 +4,14 @@
 
 <br>
 
-- This is a list of models that the plugin currently supports (last updated 2024-07-20)
+- This is a list of models that the plugin currently supports (last updated 2026-11-01)
 - New light models can normally be added easily; other device types may take a bit longer to implement (you must already own the model)
 - Guide to connection methods:
   - `LAN` Support: No Credentials Needed (but easier with Govee username & password, requires compatible model hardware version)
   - `AWS` Support: Govee Username & Password Needed
   - `BLE` Support: Govee Username & Password Needed
   - `HTTP` Support: Govee Username & Password Needed
+  - `OpenAPI` Support: Govee API Key Needed - not shown as a column, see [[OpenAPI Control|OpenAPI-Control]]
 
 <br>
 
@@ -66,9 +67,44 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H5085</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5086</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5089</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H5160</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5161</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5901 (water timer - Govee API key needed)</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 </tr>
@@ -85,6 +121,356 @@
 ## Light Strips/Bulbs
 
 </td>
+</tr>
+<tr>
+<td>B7080</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>B7081</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>B7082</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1161</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1163</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1168</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1232</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1250</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1252</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1270</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H12D0</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1401</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H14A1</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H14C0</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H14C1</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H14C2</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1630</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H16B0</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H16C0</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1741</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1771</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1811</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1A42</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1A43</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1A44</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1A45</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1AA2</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1AA5</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1AB1</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1AB2</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1AB3</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1B6A</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H2800</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H2A40</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H2A41</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H3001</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H30D0</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H30D1</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H3200</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H3351</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H3401</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H3500</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H3501</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H3510</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H3511</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H3751</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H3860</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H3A51</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H3A52</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H3A53</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H6001</td>
@@ -129,6 +515,13 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H6007</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H6008</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
@@ -150,6 +543,20 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H600B</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H600C</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H600D</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
@@ -160,6 +567,20 @@
 <td>H6010</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6011</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6013</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
@@ -192,6 +613,48 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H601E</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H601F</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6020</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6022</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6038</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6039</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H6042</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -216,6 +679,13 @@
 <td>H6047</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6048</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
@@ -395,6 +865,13 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H6069</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H606A</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -542,6 +1019,34 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H6093</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6094</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6095</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6097</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H6098</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
@@ -556,6 +1061,13 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H609D</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H60A0</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -566,6 +1078,55 @@
 <td>H60A1</td>
 <td align="center">❓</td>
 <td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H60A4</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H60A6</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H60B0</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H60B1</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H60B2</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H60B3</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H60C1</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
@@ -587,6 +1148,13 @@
 <td>H6104</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6105</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
@@ -626,6 +1194,13 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H6113</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H6114</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
@@ -643,6 +1218,20 @@
 <td>H6117</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6118</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6119</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
@@ -700,6 +1289,55 @@
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6129</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H612A</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H612B</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H612C</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H612D</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H612E</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H612F</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -770,6 +1408,13 @@
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H613G</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -913,6 +1558,13 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H615F</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H6160</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
@@ -934,6 +1586,20 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H6165</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6166</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H6167</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -944,6 +1610,20 @@
 <td>H6168</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6169</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H616B</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
@@ -1053,6 +1733,13 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H617G</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H6181</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
@@ -1063,6 +1750,13 @@
 <td>H6182</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6184</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
@@ -1105,6 +1799,27 @@
 <td>H618F</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H618G</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6192</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6194</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
@@ -1242,9 +1957,37 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H61B3</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H61B5</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H61B6</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H61B8</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H61B9</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
@@ -1291,6 +2034,13 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H61D2</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H61D3</td>
 <td align="center">❓</td>
 <td align="center">🟢</td>
@@ -1301,6 +2051,13 @@
 <td>H61D5</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H61D6</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
@@ -1319,6 +2076,55 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H61E5</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H61E6</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H61F2</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H61F5</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H61F6</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6350</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6351</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H6601</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
@@ -1333,9 +2139,44 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H6603</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6604</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6608</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H6609</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6630</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6631</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
@@ -1354,6 +2195,132 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H6671</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6672</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6690</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H66A0</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H66A1</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6800</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6810</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6811</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6821</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6840</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6841</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6842</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6843</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6850</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6860</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6861</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6870</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H6871</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H7001</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
@@ -1365,6 +2332,13 @@
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7004</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -1438,6 +2412,13 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H7017</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H7019</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
@@ -1480,6 +2461,27 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H7025</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7026</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7027</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H7028</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -1491,6 +2493,27 @@
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H702A</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H702B</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H702C</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -1515,6 +2538,13 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H7037</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H7038</td>
 <td align="center">❓</td>
 <td align="center">🟢</td>
@@ -1529,6 +2559,27 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H703A</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H703B</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7040</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H7041</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -1539,6 +2590,20 @@
 <td>H7042</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7045</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7046</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
@@ -1574,6 +2639,27 @@
 <td>H7055</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7056</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7057</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7058</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
@@ -1662,6 +2748,27 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H7067</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7068</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7069</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H706A</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -1683,9 +2790,86 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H7070</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7071</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7072</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7073</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H7075</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7076</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7078</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H707A</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H707B</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H707C</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7086</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7087</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
@@ -1694,6 +2878,34 @@
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7092</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7093</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7094</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7095</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -1711,9 +2923,51 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H70A3</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H70B1</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H70B3</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H70B4</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H70B5</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H70B6</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H70B8</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
@@ -1739,6 +2993,209 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H70C4</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H70C5</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H70C7</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H70C9</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H70CB</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H70D1</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H70D2</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H70D3</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7308</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7309</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7310</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7311</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7312</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7313</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7315</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7317</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7318</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H800B</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8015</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H801A</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H801B</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H801C</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H801D</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8022</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8025</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8026</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H802A</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8048</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8057</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H805A</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -1760,11 +3217,340 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H805D</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8066</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8067</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8069</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H806A</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H806C</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8072</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8076</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H807C</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H808A</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8098</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H80A1</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H80A4</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H80B5</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H80C4</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H80C5</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H80D1</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8604</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8630</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8811</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8840</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8841</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R1250</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R1401</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R14A1</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R14C0</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R14C1</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R14C2</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R1501</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R1630</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R16D0</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R1741</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R1810</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R2A80</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R2A81</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R3A51</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R60B3</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R617G</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R618D</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R6842</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R6861</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R6871</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R707A</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R707B</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R707C</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td colspan="6">
 
 ## Fans
 
 </td>
+</tr>
+<tr>
+<td>H1310</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H1370</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H7100</td>
@@ -1788,6 +3574,13 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H7103 (power only for now)</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H7105</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
@@ -1802,10 +3595,31 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H7107</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H7111</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7112 (power only for now)</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>R1310</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -1820,6 +3634,13 @@
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7137</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -1841,6 +3662,13 @@
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H713E</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -1900,6 +3728,13 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H7152</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td colspan="6">
 
 ## Humidifiers
@@ -1932,6 +3767,48 @@
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7145</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7146 (power only for now)</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7147</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7148</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7149</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H714E</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -1977,10 +3854,45 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H7124</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>H7126</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7127</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7128</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H7129</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H712C</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -2040,6 +3952,13 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>H717A</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td colspan="6">
 
 ## Ice Makers
@@ -2051,6 +3970,62 @@
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H717D</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8102 (power only for now)</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8120</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8121</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8122</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H8131 (power only for now)</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td colspan="6">
+
+## Composters
+
+</td>
+</tr>
+<tr>
+<td>H7184 (power only for now)</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
@@ -2066,6 +4041,41 @@
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
+</tr>
+<tr>
+<td>H5058</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5059</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5830</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td colspan="6">
+
+## Presence Sensors
+
+</td>
+</tr>
+<tr>
+<td>H5127</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 </tr>
 <tr>
 <td colspan="6">
@@ -2180,17 +4190,52 @@
 <td align="center">❓</td>
 </tr>
 <tr>
-<td>H5106</td>
+<td>H5107</td>
 <td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 </tr>
 <tr>
 <td>H5108</td>
 <td align="center">🔴</td>
 <td align="center">❓</td>
 <td align="center">🔴</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5109</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5110</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5111</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5112</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5171</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 <td align="center">❓</td>
 </tr>
 <tr>
@@ -2229,10 +4274,131 @@
 <td align="center">❓</td>
 </tr>
 <tr>
+<td>H5220</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5310</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>R5112</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td colspan="6">
+
+## Air Quality/CO2 Monitors
+
+</td>
+</tr>
+<tr>
+<td>H5106</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5140</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td colspan="6">
+
+## Meat Thermometers
+
+⚠️ The readings from these models are not understood yet, so they do not show any tiles in HomeKit. The plugin writes what the device sends to the log - please share these lines in a GitHub issue to help add support.
+
+</td>
+</tr>
+<tr>
+<td>H5181</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5182</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5184</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5185</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5191</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5192</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5194</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5196</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
 <td>H5198</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
+</tr>
+<tr>
+<td>H5199</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+</tr>
+<tr>
+<td>H5610</td>
+<td align="center">🔴</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
+<td align="center">❓</td>
 </tr>
 </table>
