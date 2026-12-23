@@ -22,9 +22,11 @@ Add the following to your configuration file inside the `platforms` array.
 
 | Setting | Type | Default | Explanation |
 | --- | :---: | :---: | --- |
+| `passwordFile` | `string` | - | Optional, instead of Govee Password: the full path of a file holding only your Govee password, e.g. ~/.secrets/govee-password. Keeps it out of config.json, this page and backups. The file must be readable by the user Homebridge runs as and is read when the plugin starts; only a final line ending is ignored. A file set here is always used; one that can't be read turns the account login off rather than falling back to Govee Password. |
 | `code` | `string` | - | The first time the plugin tries to login, it might send a code to your email address. The code is valid for 15 minutes. [Read more →](https://github.com/homebridge-plugins/homebridge-govee/wiki/AWS-Control) |
 | `apiKey` | `string` | - | Optional. Used for Govee OpenAPI discovery/state/control when available. This is separate from the app login used for AWS/BLE connections. |
 | `ignoreMatter` | `boolean` | - | If enabled, the plugin will not set up Matter-enabled models. |
+| `tapToRunSwitches` | `boolean` | - | Create a HomeKit switch accessory for each user-created Govee Tap-to-Run with scene/DIY/music commands, firing all target lights over LAN/AWS. Requires your Govee account login. |
 | `httpRefreshTime` | `number` | - | An interval (in seconds) in which your HTTP devices will refresh with the plugin. Must be 30 or more. |
 | `awsDisable` | `boolean` | - | If enabled, the plugin will not set up AWS discovery and control. |
 | `bleDisable` | `boolean` | - | If enabled, the plugin will not set up BLE discovery and control. |
@@ -76,9 +78,12 @@ Optional settings for Govee Light devices.
 | `segmentedTwo` | `object` | - | Segmented 2 |
 | `segmentedThree` | `object` | - | Segmented 3 |
 | `segmentedFour` | `object` | - | Segmented 4 |
-| `sceneSelector` | `boolean` | - | Offer this device's preset scenes in a scene selector dropdown - a separate TV-style accessory added to HomeKit manually using the bridge's setup code. The accessory appears when any Scene Selector option is enabled. Needs a Govee API key. |
+| `sceneSelector` | `boolean` | - | Offer this device's preset scenes in a scene selector dropdown - a separate TV-style accessory added to HomeKit manually using the bridge's setup code. The accessory appears when any Scene Selector option is enabled. Works over LAN/AWS using Govee's preset scene library, or via a Govee API key. |
 | `sceneSelectorSnapshots` | `boolean` | - | Offer this device's snapshots in the scene selector dropdown - can be enabled on its own, without the preset scenes. |
 | `sceneSelectorDiy` | `boolean` | - | Offer this device's diy scenes in the scene selector dropdown - can be enabled on its own, without the preset scenes. |
+| `sceneSelectorTapToRun` | `boolean` | - | Offer this device's Govee Tap-to-Run scenes (including DIY, DreamView, and music modes) in the scene selector dropdown over LAN/AWS - requires your Govee account login, and can be enabled on its own without preset scenes or a Govee API key. |
+| `sceneSelectorVideoModes` | `boolean` | - | Offer Movie and Game TV Sync modes (Smooth, Solid, Vivid) in the scene selector dropdown. Currently supported on H2A41 over AWS (requires your Govee account login), and can be enabled on its own without preset scenes or a Govee API key. Disclaimer: choosing a TV Sync mode sends fixed captured settings and may reset custom Video saturation, relative brightness, or white balance configured in the Govee app. |
+| `sceneSelectorScenes` | `array` | - | Optional allowlist of preset or Tap-to-Run scene names to expose in the Scene Selector (leave empty to include all scenes). Personal snapshots, DIY scenes, and TV Sync modes are not filtered by this list. |
 
 ### Outlet Devices (`switchDevices`)
 
@@ -91,6 +96,7 @@ Optional settings for Govee Outlet devices.
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
 | `showAs` | `string` | - | Show As |
 | `temperatureSource` | `string` | - | Enter a Govee, eWeLink or Meross device ID which provides a current temperature reading. |
+| `awsPolling` | `boolean` | - | If true, the plugin asks this outlet for its status over the AWS connection every minute, instead of waiting for the outlet to send updates. This keeps power readings fresh on outlets that measure power, like the H5086. Needs the AWS connection. |
 
 ### Leak Sensor Devices (`leakDevices`)
 
@@ -110,7 +116,7 @@ Optional settings for Govee Thermo-Hygrometer devices.
 | Setting | Type | Default | Explanation |
 | --- | :---: | :---: | --- |
 | `label` | `string` | - | This setting is only used for config identification. |
-| `deviceId` | `string` | - | Enter the 23/26 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
+| `deviceId` | `string` | - | Enter the 23, 26 or 47 character Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
 | `lowBattThreshold` | `number` | - | HomeKit will set the low battery status for this device when the battery reaches this percentage level. Must be 1 or more. |
 | `openApiTempUnit` | `string` | `auto` | Govee's OpenAPI reports the temperature in whatever unit your Govee app is set to, without saying which. Leave this on Auto and the plugin will work it out. Only set it manually if the reported temperature is wrong. |
@@ -125,6 +131,7 @@ Optional settings for Govee Fan devices.
 | `label` | `string` | - | This setting is only used for config identification. |
 | `deviceId` | `string` | - | Enter the 23 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
+| `hideFan` | `boolean` | - | Ceiling fans only (H1310, H1370, R1310). Enable this to show only the light, for a fan whose motor has failed or that is only used as a light. Ignored if Hide Light is on. |
 | `hideLight` | `boolean` | - | Enable this to not expose the light service in Homebridge/Homekit if your fan has one. |
 
 ### Heater Devices (`heaterDevices`)
@@ -147,6 +154,7 @@ Optional settings for Govee Humidifier devices.
 | `label` | `string` | - | This setting is only used for config identification. |
 | `deviceId` | `string` | - | Enter the 23 digit Govee Device ID to begin (e.g. 12:AB:A1:C5:A8:99:D2:17). |
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
+| `showAutoMode` | `boolean` | - | If true, an extra switch puts the humidifier into auto mode. Setting a mist level turns it off again. Currently for the H7143, H7145, H7147, H7148, H7149 and H714E. |
 
 ### Dehumidifier Devices (`dehumidifierDevices`)
 
