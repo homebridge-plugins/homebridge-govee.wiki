@@ -68,11 +68,11 @@ macOS support is new, and its own permission system gets in the way first. The
 log for it looks like this:
 
 ```
-[BLE] failed to power on adapter: not allowed to use the bluetooth adapter - ... [unauthorized].
+[BLE] failed to power on adapter: not allowed to use the bluetooth adapter - allow bluetooth for the app that runs homebridge in System Settings → Privacy & Security → Bluetooth, then fully restart homebridge [unauthorized].
 [Light 1] could not be updated as BLE adapter not in correct state [unauthorized]
 ```
 
-The `setcap` advice in that log line is for Linux only - ignore it on a Mac.
+Before v11.40.0 this line gave `setcap` advice instead, which is for Linux only.
 macOS requires each application to be granted Bluetooth access, and for
 Homebridge the application it asks about is the **Node binary**, not Homebridge
 itself. Running as a background service, nothing is on screen to click, so the
