@@ -1,6 +1,7 @@
 ## Plugin Setup
 
 * You need to enter your Govee username and password into the configuration
+* Instead of the password, you can set **Govee Password File** to the full path of a file that holds only your password (v11.42.0 or later)
 
 ## Two-Factor Authentication (2FA)
 
@@ -33,7 +34,7 @@ You will see the following warning in your Homebridge logs:
 
 3. **Restart Homebridge** - The plugin will include the verification code in the login request. If the code is valid, authentication will succeed and the session token will be cached for future use.
 
-4. **Remove the code (optional)** - Once the login is successful and the token is cached, the verification code is no longer needed. You can remove the `code` field from your config if you wish. The plugin will continue to use the cached token until it expires or the cache is cleared.
+4. **Remove the code** - Once the login works, remove the `code` field from your config and save. The plugin keeps using the cached token. If you leave an old code there and Govee asks for 2FA again, the plugin tries the old code and does not ask for a new one.
 
 ### Troubleshooting
 
