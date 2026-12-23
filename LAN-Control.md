@@ -3,7 +3,9 @@ LAN control lets the plugin discover and control supported Govee devices directl
 ## Requirements
 
 - Your device model must support Govee's LAN API - see [Govee's official list of LAN-supported models](https://app-h5.govee.com/user-manual/wlan-guide)
-- You must turn on the **LAN Control** toggle for the device in the Govee Home app (device settings page)
+- You must turn on **LAN Control** for the device, in one of two ways:
+  - in the Govee Home app (device settings page), or
+  - for lights, with the **Turn On LAN Control** button in the plugin's **My Devices** tab (v11.42.0 or later, needs your Govee username and password)
 - Your Homebridge instance must be on the same network (or VLAN) as the device, with multicast traffic allowed between them - or you can list the device's subnet in `lanScanSubnets` (see below)
 
 ## How it works
@@ -11,7 +13,7 @@ LAN control lets the plugin discover and control supported Govee devices directl
 - Devices with LAN Control enabled join the multicast group `239.255.255.250` and listen on port `4001`
 - The plugin sends a scan request to this group and each device replies with its details (to port `4002`)
 - The plugin then sends commands directly to the device on port `4003`
-- The plugin re-scans the network periodically to find new devices and refresh existing ones
+- The plugin re-scans the network periodically to find new devices and refresh existing ones. In v11.42.0 and earlier, restart Homebridge if a LAN-only device was off when Homebridge started
 
 ## What you can control
 
