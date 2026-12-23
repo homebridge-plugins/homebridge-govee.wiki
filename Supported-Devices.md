@@ -12,6 +12,7 @@
   - `BLE` Support: Govee Username & Password Needed
   - `HTTP` Support: Govee Username & Password Needed
   - `OpenAPI` Support: Govee API Key Needed - not shown as a column, see [[OpenAPI Control|OpenAPI-Control]]
+- ❓ means it is not known yet - if you have the device, let me know
 
 <br>
 
@@ -4046,22 +4047,22 @@
 <td>H5058</td>
 <td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5059</td>
 <td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5830</td>
 <td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td colspan="6">
@@ -4074,225 +4075,227 @@
 <td>H5127</td>
 <td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td colspan="6">
 
 ## Thermo-Hygrometer Sensors
 
+- `HTTP` readings only arrive if the sensor has its own Wi-Fi or is connected to a Govee gateway. A Bluetooth-only sensor needs [[Bluetooth Control|Bluetooth-Control]] to be working.
+
 </td>
 </tr>
 <tr>
 <td>B5178</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5051</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5052</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5053</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5055</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5071</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5072</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5074</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5075</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5100</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5101</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5102</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5103</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5104</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
 <td align="center">🔴</td>
 <td align="center">❓</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5105</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
 <td align="center">🔴</td>
 <td align="center">❓</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5107</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5108</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
 <td align="center">🔴</td>
 <td align="center">❓</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5109</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5110</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5111</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5112</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5171</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5174</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">🔴</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5177</td>
 <td align="center">🔴</td>
 <td align="center">🔴</td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5179</td>
 <td align="center">🔴</td>
-<td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5183</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5190</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5220</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5310</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>R5112</td>
 <td align="center">🔴</td>
+<td align="center">🔴</td>
 <td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td colspan="6">
@@ -4304,16 +4307,16 @@
 <tr>
 <td>H5106</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>H5140</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td colspan="6">
@@ -4328,78 +4331,78 @@
 <tr>
 <td>H5181</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H5182</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H5184</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H5185</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H5191</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H5192</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H5194</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H5196</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H5198</td>
 <td align="center">🔴</td>
-<td align="center">🟢</td>
 <td align="center">🔴</td>
+<td align="center">🟢</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
 <td>H5199</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
 </tr>
 <tr>
 <td>H5610</td>
 <td align="center">🔴</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
-<td align="center">❓</td>
+<td align="center">🔴</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
 </tr>
 </table>
