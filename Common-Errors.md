@@ -6,8 +6,7 @@ For some Govee light models, there may be a scaling issue with the brightness wh
 
 - In the plugin settings in the 'Light Devices' section, enter the device ID and label for the device (this can be found in the Homebridge log when the plugin starts) - skip this step if you already have an entry for your light configured
 - Choose the option that matches what you see (note these options will not appear until the step above has been completed):
-  - If 100% in the Home app only gets the light to about 39%, check the 'AWS Brightness Scale To 254' option
-    (needs the next plugin release - in v11.39.1 this option has no effect)
+  - If 100% in the Home app only gets the light to about 39%, check the 'AWS Brightness Scale To 254' option (needs v11.40.0 or later)
   - If 100% in the Home app makes the light drop to a few percent, check the 'AWS Brightness No Scale' option
 - Restart the plugin (or Homebridge)
 
