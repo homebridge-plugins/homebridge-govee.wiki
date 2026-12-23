@@ -96,15 +96,18 @@ You can create scenes within the Eve app so you can access these Govee modes fro
 * Enter a name for the scene (and an icon!) and click on 'Done' at the top of the screen
 * The scene should now be created and if you open the Home app the scene should be visible in the room where the device is located
 
-## Scene Selector (Govee API key needed)
+## Scene Selector
 
 As well as the codes above, the plugin can offer a device's scenes in a dropdown list in the Home app, without needing any scene codes:
 
-- This needs a Govee API key in the plugin settings - see [[OpenAPI Control|OpenAPI-Control]]
 - In the plugin settings, add an entry for your device in the 'Light Devices' section (or the 'Ice Maker Devices' section), then tick one or more of:
-  - 'Scene Selector: Scenes' - the device's preset scenes
-  - 'Scene Selector: Snapshots' - the snapshots you have saved in the Govee app
-  - 'Scene Selector: DIY Scenes' - the DIY scenes you have made in the Govee app
+  - 'Scene Selector: Scenes' - the device's preset scenes. For lights, this works over LAN or AWS, or with a Govee API key. For ice makers, it needs a Govee API key
+  - 'Scene Selector: Snapshots' - the snapshots you have saved in the Govee app. Needs a Govee API key
+  - 'Scene Selector: DIY Scenes' - the DIY scenes you have made in the Govee app. Needs a Govee API key
+  - 'Scene Selector: Tap-to-Run' - the device's scenes from your 'Tap to Run' commands in the Govee app. Lights only. Needs your Govee username and password
+  - 'Scene Selector: TV Sync / Video Modes' - the Movie and Game modes. H2A41 only for now. Needs your Govee username and password
+- See [[OpenAPI Control|OpenAPI-Control]] for how to get a Govee API key
+- For lights, you can use 'Scene Selector: Selected Scenes' to list only the preset and Tap-to-Run scenes that you want in the dropdown
 - Restart Homebridge
 - The scene selector is a separate TV-style accessory. It does not appear in the Home app by itself - you add it manually, using the setup code of the bridge
 - HomeKit allows a limited number of entries in one dropdown. If the device has more scenes than this, the plugin keeps the first ones, with snapshots and DIY scenes first, and says so in the log

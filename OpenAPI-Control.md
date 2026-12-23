@@ -14,7 +14,7 @@ The API key is separate from your Govee username and password. The username and 
 - Devices that only the API key can see are still added to Homebridge, even without a Govee username and password
 - When a device has an active AWS connection, the plugin uses AWS first - see [[Connection Methods]] for the order the plugin tries
 - Some features need the API key, for example:
-  - the scene selector dropdown - see [Scene, Music, DIY Modes](https://github.com/homebridge-plugins/homebridge-govee/wiki/Scene%2C-Music%2C-DIY-Modes#scene-selector-govee-api-key-needed)
+  - snapshots and DIY scenes in the scene selector dropdown - see [Scene, Music, DIY Modes](https://github.com/homebridge-plugins/homebridge-govee/wiki/Scene%2C-Music%2C-DIY-Modes#scene-selector)
   - the H5901 water timer, which can only be controlled through the OpenAPI
 
 ## Configuration
