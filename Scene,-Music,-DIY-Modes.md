@@ -53,18 +53,18 @@ Instructions:
   - The `[AWS]` line is the scene code for the cloud - in the example above it is everything from the first `o` to the last `=`
     - If multiple `[AWS]` lines appear, please follow this guide for one of the codes, and if it doesn't work then try another one
   - The `[BLE]` line is the scene code for bluetooth - in the example above it is much shorter than the cloud code
-- Paste one or both of these codes into the configuration boxes as per the [guide below](https://github.com/homebridge-plugins/homebridge-govee/wiki/Scene%2C-Music%2C-DIY-Modes/#step-2-configure-the-code) starting at `Step 2: Configure The Code` and continue in this section
+- Paste the AWS code (and the BLE code, if you have one) into the configuration boxes as per the [guide below](https://github.com/homebridge-plugins/homebridge-govee/wiki/Scene%2C-Music%2C-DIY-Modes/#step-2-configure-the-code) starting at `Step 2: Configure The Code` and continue in this section
   - Note, since the screenshot, the UI has been updated to make it clear where to put the AWS and BLE code for a single Govee mode
 - Once the scene is working via the Eve app, you can delete the 'Tap to Run' you made in the Govee app
 - You can repeat this process for different scenes you wish to set up
 
 ## Step 2: Configure The Code
 
-You can use the plugin settings within Homebridge/HOOBS UI to enter the code found above. Within the 'Light Devices' section you should set up an entry for your device and then configure your code as shown:
+You can use the plugin settings within Homebridge/HOOBS UI to enter the code found above. Within the 'Light Devices' section you should set up an entry for your device, open the 'Custom Scenes/Modes' section inside the entry, and then configure your code as shown:
 
 ![Example settings screen](https://github.com/homebridge-plugins/homebridge-govee/assets/43026681/597d78a6-4b06-407f-be2c-07872be8001d)
 
-You can enter an AWS code and/or a BLE code for each scene. You can also choose whether to expose this scene as:
+Enter the AWS code for each scene. You can also add the BLE code for the same scene - a BLE code on its own does not create a button or switch. You can also choose whether to expose this scene as:
 - an Eve button which can be used to create HomeKit scenes (see next section)
 - an Accessory (HomeKit) switch within the accessory
 
@@ -101,13 +101,22 @@ You can create scenes within the Eve app so you can access these Govee modes fro
 As well as the codes above, the plugin can offer a device's scenes in a dropdown list in the Home app, without needing any scene codes:
 
 - In the plugin settings, add an entry for your device in the 'Light Devices' section (or the 'Ice Maker Devices' section), then tick one or more of:
-  - 'Scene Selector: Scenes' - the device's preset scenes. For lights, this works over LAN or AWS, or with a Govee API key. For ice makers, it needs a Govee API key
+  - 'Scene Selector: Scenes' - the device's preset scenes. For lights, this needs either your Govee username and password (the scenes are then sent over LAN or AWS), or a Govee API key. For ice makers, it needs a Govee API key
   - 'Scene Selector: Snapshots' - the snapshots you have saved in the Govee app. Needs a Govee API key
   - 'Scene Selector: DIY Scenes' - the DIY scenes you have made in the Govee app. Needs a Govee API key
   - 'Scene Selector: Tap-to-Run' - the device's scenes from your 'Tap to Run' commands in the Govee app. Lights only. Needs your Govee username and password
   - 'Scene Selector: TV Sync / Video Modes' - the Movie and Game modes. H2A41 only for now. Needs your Govee username and password
 - See [[OpenAPI Control|OpenAPI-Control]] for how to get a Govee API key
-- For lights, you can use 'Scene Selector: Selected Scenes' to list only the preset and Tap-to-Run scenes that you want in the dropdown
+- For lights, the easy way to choose scenes is the **Scene Picker** tab in the plugin settings (v11.42.0 or later). Pick a light, tick the scenes you want, then press **Save**. This also turns on the scene selector for that light. If you tick nothing, all scenes are shown
 - Restart Homebridge
 - The scene selector is a separate TV-style accessory. It does not appear in the Home app by itself - you add it manually, using the setup code of the bridge
 - HomeKit allows a limited number of entries in one dropdown. If the device has more scenes than this, the plugin keeps the first ones, with snapshots and DIY scenes first, and says so in the log
+
+## Tap-to-Run Switches
+
+Turn on 'Tap-to-Run Switches' in the 'Advanced Settings' section to get a HomeKit switch for each 'Tap to Run' you made in the Govee app (v11.42.0 or later).
+
+- It works for a 'Tap to Run' that sets a scene, DIY or music mode on a light. Ones that only turn a light on or off are skipped
+- No scene codes are needed
+- It needs your Govee username and password, and LAN or AWS control
+- The switch turns itself off after about a second
