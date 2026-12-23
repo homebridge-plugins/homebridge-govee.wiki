@@ -4,7 +4,7 @@
 
 <br>
 
-- This is a list of models that the plugin currently supports (last updated 2026-11-01)
+- This is a list of models that the plugin currently supports (last updated 2026-12-23)
 - New light models can normally be added easily; other device types may take a bit longer to implement (you must already own the model)
 - Guide to connection methods:
   - `LAN` Support: No Credentials Needed (but easier with Govee username & password, requires compatible model hardware version)
@@ -4320,7 +4320,8 @@
 
 ## Meat Thermometers
 
-⚠️ The readings from these models are not understood yet, so they do not show any tiles in HomeKit. The plugin writes what the device sends to the log - please share these lines in a GitHub issue to help add support.
+- **H5191, H5192, H5194, H5196, H5198, H5199 and H5610**: each probe shows as its own temperature sensor. The plugin reads them over Bluetooth, so this needs [[Bluetooth Control|Bluetooth-Control]] to be working. A probe's tile is added the first time the plugin sees that probe plugged in. Needs v11.42.0 or later.
+- **H5181, H5182, H5184 and H5185**: ⚠️ the readings from these models are not understood yet, so they do not show any tiles in HomeKit. The plugin writes what the device sends to the log - please share these lines in a GitHub issue to help add support.
 
 </td>
 </tr>
